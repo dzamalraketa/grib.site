@@ -36,4 +36,4 @@ About **95% of fatal mushroom poisonings** are caused by amatoxins — and the g
 
 ## Why it matters
 
-The same approach as Mycologia-2023 for gyromitrin: "genus = toxin" is a convenient but inaccurate formula. The paper refines our `lepiota-burorozovaya` card: the danger is specifically it and its closest relatives — not "any little parasol". The practical rule stands — small lepiotas are never eaten — but now we know exactly which ones are proven to carry amatoxin.
+The same approach as Mycologia-2023 for gyromitrin: "genus = toxin" is a convenient but inaccurate formula. The paper refines our [fatal dapperling](/en/griby/lepiota-korichnevo-krasnaya/) card: the danger is specifically it and its closest relatives — not "any little parasol". The practical rule stands — small lepiotas are never eaten — but now we know exactly which ones are proven to carry amatoxin.

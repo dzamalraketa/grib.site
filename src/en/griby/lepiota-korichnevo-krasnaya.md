@@ -6,7 +6,7 @@ latin_name: Lepiota brunneoincarnata
 status: poisonous
 ecology: soil
 date: 2026-10-05T00:00:00.000Z
-verification_date: 2026-10-05T00:00:00.000Z
+verification_date: 2026-11-16T00:00:00.000Z
 verified: true
 image: /assets/img/mushrooms/lepiota-korichnevo-krasnaya.jpg
 image_author: 'User:Strobilomyces'
@@ -14,6 +14,7 @@ image_license: CC BY-SA 3.0
 image_source_url: >-
   https://commons.wikimedia.org/wiki/File:Lepiota%20brunneoincarnata%20060823w.jpg
 months:
+  - 7
   - 8
   - 9
   - 10
@@ -22,12 +23,14 @@ tags:
   - deadly
   - amatoxins
   - lookalike
-habitat: 'Parks, gardens, roadsides, forest edges — right next to habitation.'
+habitat: 'Parks, gardens, lawns, roadsides, woodland edges — often right next to housing.'
 season: 'July–October'
 image_alt: 'Fatal dapperling (Lepiota brunneoincarnata) — beige cap with red-brown scales'
 sources:
-  - title: 'First Nature: Lepiota brunneoincarnata'
+  - title: 'First Nature: Lepiota brunneoincarnata — Fatal Dapperling'
     url: 'https://www.first-nature.com/fungi/lepiota-brunneoincarnata.php'
+  - title: 'GBIF: Lepiota brunneoincarnata'
+    url: 'https://www.gbif.org/species/2535390'
   - title: 'Amanita phalloides-Associated Liver Failure: mechanisms (PMC11640968)'
     url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC11640968/'
   - title: 'Wikipedia: Lepiota brunneoincarnata'
@@ -37,13 +40,14 @@ summary: 'A small ‘parasol’ with red-brown scaling growing right beside hous
 
 ## Identification
 
-Cap 3–6 cm, pinkish-beige with concentric red-brown scales; ring on the stem; white gills. Its silhouette resembles a young [parasol mushroom](/en/griby/grib-zontik/) and a champignon — that is exactly why it is dangerous.
+Cap 3–7 cm, pinkish-beige with a darker centre and concentric red-brown scales; thin stem with a pinkish ring and brownish flocci below; white free gills; white spore print. Its silhouette resembles a young [parasol mushroom](/en/griby/grib-zontik/) or a small field mushroom on lawns — which is why beginners and children confuse them.
 
 ## Why it is dangerous
 
-Like the [death cap](/en/griby/blednaya-poganka/), it contains **α-amanitin** — a toxin that suppresses RNA polymerase II in liver cells. Fatal poisonings by this species are documented; the toxin is heat-stable, cooking does not help. The picture is the same as the death cap's: latent phase 6–12 h → gastrointestinal phase → liver failure.
+Unlike most mildly toxic or inedible small dapperlings, *L. brunneoincarnata* (like the [death cap](/en/griby/blednaya-poganka/)) contains **α-amanitin** at lethal doses — suppressing RNA polymerase II in liver cells. Fatal poisonings in Europe are documented; the toxin is heat-stable. Clinical course: 6–24 h latency → severe GI phase → false recovery → acute liver failure.
 
-## In practice
+## Lookalikes & practice
 
-- **The mycologists' rule: parasols are picked only large** — cap 10 cm+, scales on a white background, movable ring, flesh that blushes. Anything small "looking like a parasol" is passed by.
-- Late (>6 h) vomiting after any forest mushrooms — call emergency services immediately.
+- **Small *Agaricus* mushrooms:** pink to brown gills, brown spore print, often yellowing on bruising — *L. brunneoincarnata* has white gills and a white print.
+- **True parasols (*Macrolepiota*):** picked only when large (cap 10 cm+) with a movable double ring. Small lepiotas are never eaten anywhere.
+- Late (>6 h) vomiting after any mushrooms → emergency services immediately.
