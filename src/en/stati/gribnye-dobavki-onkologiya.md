@@ -2,7 +2,7 @@
 layout: layouts/article.njk
 lang: en
 title: "Mushroom supplements in integrative oncology: a 2026 evidence review"
-date: 2025-07-27
+date: 2026-03-20
 author: "Research review"
 summary: "A review of Mohammed et al. (2026, The American Journal of Medicine) on mushroom supplements in oncology: reishi, trametes, cordyceps, maitake, agarikon, lion's mane, psilocybin. Which species have human evidence and where the base stays weak."
 tags:
@@ -10,7 +10,7 @@ tags:
   - oncology
   - immunity
 verified: true
-verification_date: 2025-07-27
+verification_date: 2026-11-16
 permalink: "/en/stati/gribnye-dobavki-onkologiya/"
 sources:
   - title: "MushroomReferences.com: Fungal-derived supplements in integrative oncology"

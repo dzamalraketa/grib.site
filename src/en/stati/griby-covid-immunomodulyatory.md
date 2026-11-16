@@ -2,7 +2,7 @@
 layout: layouts/article.njk
 lang: en
 title: "Mushrooms as immunomodulators in the context of COVID-19: what 2020–2026 clinical studies show"
-date: 2025-07-27
+date: 2026-06-15
 author: "Research review"
 summary: "A consolidated review of clinical data on mushroom preparations in COVID-19: the FoTv mycelial blend (Fomitopsis + Trametes), agarikon, reishi, cordyceps, shiitake. From preclinical models to double-blind human RCTs."
 tags:
@@ -10,7 +10,7 @@ tags:
   - immunity
   - covid
 verified: true
-verification_date: 2025-07-27
+verification_date: 2026-11-16
 permalink: "/en/stati/griby-covid-immunomodulyatory/"
 sources:
   - title: "MushroomReferences.com: COVID, Mushrooms, & Immune Modulators"

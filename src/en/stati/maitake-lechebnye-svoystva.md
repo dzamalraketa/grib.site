@@ -10,7 +10,7 @@ tags:
   - immunity
   - metabolism
 verified: true
-verification_date: 2025-07-27
+verification_date: 2026-11-16
 permalink: "/en/stati/maitake-lechebnye-svoystva/"
 sources:
   - title: "MushroomReferences.com: Maitake, the Dancing Mushroom"

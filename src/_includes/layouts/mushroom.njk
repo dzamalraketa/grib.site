@@ -42,11 +42,14 @@ wide: true
     <div class="mushroom-header__media">
       {% if image %}
         {% set wSrcset = image | webpSrcset %}
+        {% set fullWebp = image | replace('.jpg', '.webp') %}
         {% set imgMeta = imageMetadata[image] %}
-        <picture>
-          {% if wSrcset %}<source srcset="{{ wSrcset }}" sizes="(max-width: 767px) 92vw, 480px" type="image/webp">{% endif %}
-          <img src="{{ image | url }}"{% if imgMeta %} width="{{ imgMeta.width }}" height="{{ imgMeta.height }}"{% endif %} alt="{{ image_alt or title }}" loading="eager" fetchpriority="high" decoding="async">
-        </picture>
+        <button type="button" class="mushroom-header__zoom" data-lightbox-src="{{ (fullWebp if wSrcset else image) | url }}" data-lightbox-alt="{{ (image_alt or title) | escape }}" data-lightbox-caption="{{ (image_alt or title) | escape }}" aria-label="{{ 'Enlarge photo' if lang == 'en' else 'Увеличить фото' }}">
+          <picture>
+            {% if wSrcset %}<source srcset="{{ wSrcset }}" sizes="(max-width: 767px) 92vw, 480px" type="image/webp">{% endif %}
+            <img src="{{ image | url }}"{% if imgMeta %} width="{{ imgMeta.width }}" height="{{ imgMeta.height }}"{% endif %} alt="{{ image_alt or title }}" loading="eager" fetchpriority="high" decoding="async">
+          </picture>
+        </button>
       {% else %}
         <img src="{{ '/assets/img/fallback-illustration.svg' | url }}" alt="" aria-hidden="true">
       {% endif %}
@@ -70,6 +73,39 @@ wide: true
       </dl>
     </div>
   </header>
+
+  {% if gallery and gallery.length > 0 %}
+    <section class="mushroom-gallery" aria-label="{{ 'Identification views' if lang == 'en' else 'Ракурсы для определения' }}">
+      <h2 class="mushroom-gallery__title">{{ "Ракурсы для определения" if lang != "en" else "Identification views" }}</h2>
+      <div class="mushroom-gallery__grid">
+        {% for gItem in gallery %}
+          {% set gWebp = gItem.image | webpSrcset %}
+          {% set gThumb = gItem.image | webpThumb %}
+          {% set gMeta = imageMetadata[gItem.image] %}
+          <figure class="mushroom-gallery__item">
+            <button type="button" class="mushroom-gallery__trigger" data-lightbox-src="{{ (gItem.image | replace('.jpg', '.webp') if gWebp else gItem.image) | url }}" data-lightbox-alt="{{ (gItem.alt or gItem.caption or title) | escape }}" data-lightbox-caption="{{ (gItem.caption or gItem.alt or title) | escape }}" aria-label="{{ ('Enlarge: ' + (gItem.caption or gItem.alt or title)) if lang == 'en' else ('Увеличить: ' + (gItem.caption or gItem.alt or title)) }}">
+              <picture>
+                {% if gThumb %}<source srcset="{{ gThumb | url }}" type="image/webp">{% endif %}
+                <img src="{{ gItem.image | url }}"{% if gMeta %} width="{{ gMeta.width }}" height="{{ gMeta.height }}"{% endif %} alt="{{ gItem.alt or gItem.caption or title }}" loading="lazy" decoding="async">
+              </picture>
+            </button>
+            <figcaption class="mushroom-gallery__body">
+              {% if gItem.caption %}<p class="mushroom-gallery__caption">{{ gItem.caption }}</p>{% endif %}
+              {% if gItem.author or gItem.license %}
+                <p class="mushroom-gallery__credit">
+                  {% if gItem.source_url %}
+                    <a href="{{ gItem.source_url }}" rel="noopener noreferrer" target="_blank">{{ gItem.author or "Wikimedia Commons" }}{% if gItem.license %} · {{ gItem.license }}{% endif %}</a>
+                  {% else %}
+                    {{ gItem.author }}{% if gItem.license %} · {{ gItem.license }}{% endif %}
+                  {% endif %}
+                </p>
+              {% endif %}
+            </figcaption>
+          </figure>
+        {% endfor %}
+      </div>
+    </section>
+  {% endif %}
 
   {% set divider_opacity = 0.10 %}
   {% set divider_lines = 28 %}
@@ -122,4 +158,37 @@ wide: true
   {% endif %}
 
   {% include "partials/sources-block.njk" %}
+
+  {% if image or (gallery and gallery.length > 0) %}
+    <dialog class="mushroom-lightbox" id="mushroom-lightbox" aria-label="{{ 'Photo preview' if lang == 'en' else 'Просмотр фото' }}">
+      <div class="mushroom-lightbox__inner">
+        <button type="button" class="mushroom-lightbox__close" data-lightbox-close aria-label="{{ 'Close' if lang == 'en' else 'Закрыть' }}">×</button>
+        <img class="mushroom-lightbox__img" src="" alt="">
+        <p class="mushroom-lightbox__caption"></p>
+      </div>
+    </dialog>
+    <script>
+      (function () {
+        var dlg = document.getElementById("mushroom-lightbox");
+        if (!dlg || typeof dlg.showModal !== "function") return;
+        var img = dlg.querySelector(".mushroom-lightbox__img");
+        var cap = dlg.querySelector(".mushroom-lightbox__caption");
+        document.addEventListener("click", function (e) {
+          var btn = e.target.closest("[data-lightbox-src]");
+          if (btn) {
+            img.src = btn.getAttribute("data-lightbox-src");
+            img.alt = btn.getAttribute("data-lightbox-alt") || "";
+            var text = btn.getAttribute("data-lightbox-caption") || "";
+            cap.textContent = text;
+            cap.hidden = !text;
+            dlg.showModal();
+            return;
+          }
+          if (e.target === dlg || e.target.closest("[data-lightbox-close]")) {
+            dlg.close();
+          }
+        });
+      })();
+    </script>
+  {% endif %}
 </article>

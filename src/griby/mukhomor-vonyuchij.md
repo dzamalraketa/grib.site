@@ -5,15 +5,19 @@ latin_name: Amanita virosa
 slug: mukhomor-vonyuchij
 status: poisonous
 ecology: mycorrhiza
-months: [7, 8, 9, 10]
+months:
+  - 7
+  - 8
+  - 9
+  - 10
 tags:
   - ядовитые
   - смертельно опасные
   - аматоксины
   - микориза
 habitat: >-
-  Хвойные и смешанные леса на кислых почвах; образует микоризу с елью,
-  сосной и берёзой. Теплолюбивее бледной поганки — лето и начало осени.
+  Хвойные и смешанные леса на кислых почвах; образует микоризу с елью, сосной и
+  берёзой. Теплолюбивее бледной поганки — лето и начало осени.
 season: Июль — октябрь
 date: 2025-10-05T00:00:00.000Z
 verified: true
@@ -31,12 +35,31 @@ sources:
     url: 'https://en.wikipedia.org/wiki/Amanita_virosa'
 summary: >-
   Чисто-белый смертельно опасный мухомор. Как и бледная поганка, содержит
-  аматоксины (аманитины), которые не разрушаются при варке. Белый цвет делает его похожим на
-  молодые шампиньоны и зонтики.
+  аматоксины (аманитины), которые не разрушаются при варке. Белый цвет делает
+  его похожим на молодые шампиньоны и зонтики.
 image: /assets/img/mushrooms/mukhomor-vonyuchij.jpg
 image_author: 'en:User:Ben DeRoy'
 image_license: Public domain
 image_source_url: 'https://commons.wikimedia.org/wiki/File:Destroying%20Angel%2002.jpg'
+gallery:
+  - image: /assets/img/mushrooms/gallery/mukhomor-vonyuchij-2.jpg
+    alt: Молодые мухоморы вонючие (Amanita virosa) во мху
+    caption: >-
+      Молодые плодовые тела: чисто белая шляпка, хлопьевидная ножка и
+      мешковидная вольва
+    author: >-
+      No machine-readable author provided. Bernypisa assumed (based on copyright
+      claim
+    license: CC BY 2.5
+    source_url: 'https://commons.wikimedia.org/wiki/File:Amanita_virosa_02.jpg'
+  - image: /assets/img/mushrooms/gallery/mukhomor-vonyuchij-3.jpg
+    alt: Мухомор вонючий (Amanita virosa) с кольцом на ножке
+    caption: >-
+      Вид сбоку в лесной подстилке: чисто белая выпуклая шляпка и кольцо на
+      ножке
+    author: Sanja565658
+    license: CC BY-SA 3.0
+    source_url: 'https://commons.wikimedia.org/wiki/File:Amanita_virosa_01.JPG'
 ---
 
 ## Описание

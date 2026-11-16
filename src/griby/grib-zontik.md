@@ -5,7 +5,12 @@ latin_name: Macrolepiota procera
 slug: grib-zontik
 status: edible
 ecology: soil
-months: [6, 7, 8, 9, 10]
+months:
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
 tags:
   - съедобные
   - сапротрофы
@@ -16,7 +21,7 @@ habitat: >-
 season: Июнь — октябрь
 date: 2025-07-27T00:00:00.000Z
 verified: true
-verification_date: 2025-07-27T00:00:00.000Z
+verification_date: 2026-11-16T00:00:00.000Z
 sources:
   - title: 'Wikipedia: Macrolepiota procera'
     url: 'https://en.wikipedia.org/wiki/Macrolepiota_procera'
@@ -32,6 +37,22 @@ image: /assets/img/mushrooms/grib-zontik.jpg
 image_author: Chrumps
 image_license: CC BY-SA 4.0
 image_source_url: 'https://commons.wikimedia.org/wiki/File:Macrolepiota-procera.jpg'
+gallery:
+  - image: /assets/img/mushrooms/gallery/grib-zontik-2.jpg
+    alt: 'Гриб-зонтик пёстрый: чешуйчатая шляпка, кольцо и узорчатая ножка'
+    caption: >-
+      Зрелый гриб: крупные бурые чешуи, тёмный гладкий бугорок, «змеиная» ножка
+      и кольцо
+    author: Barbora Šoltészová
+    license: CC BY-SA 3.0
+    source_url: 'https://commons.wikimedia.org/wiki/File:Bedla.jpg'
+  - image: /assets/img/mushrooms/gallery/grib-zontik-3.jpg
+    alt: Грибы-зонтики разного возраста от бутонов до зрелых шляпок
+    caption: 'Все стадии роста: от нераскрытых «барабанных палочек» до широких шляпок'
+    author: Fredy.00
+    license: Public domain
+    source_url: >-
+      https://commons.wikimedia.org/wiki/File:1_-_Macrolepiota_procera_(St%C5%AFl).JPG
 ---
 
 ## Описание

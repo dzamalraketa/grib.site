@@ -5,7 +5,9 @@ latin_name: Morchella esculenta
 slug: smorchok
 status: conditional
 ecology: soil
-months: [4, 5]
+months:
+  - 4
+  - 5
 tags:
   - условно-съедобные
   - деликатесные
@@ -16,7 +18,7 @@ habitat: >-
 season: 'Весна: апрель — май, сразу после схода снега; короткое окно 2–3 недели'
 date: 2025-10-04T00:00:00.000Z
 verified: true
-verification_date: 2025-10-04T00:00:00.000Z
+verification_date: 2026-11-16T00:00:00.000Z
 sources:
   - title: 'Wikipedia: Morchella esculenta'
     url: 'https://en.wikipedia.org/wiki/Morchella_esculenta'
@@ -32,6 +34,24 @@ image: /assets/img/mushrooms/smorchok.jpg
 image_author: Bernd Haynold
 image_license: CC BY-SA 2.5
 image_source_url: 'https://commons.wikimedia.org/wiki/File:Morchella%20esculenta%20300405.jpg'
+gallery:
+  - image: /assets/img/mushrooms/gallery/smorchok-2.jpg
+    alt: Сморчок съедобный (Morchella esculenta) в лесу
+    caption: >-
+      Пара сморчков в лесу: ячеистая охристая шляпка, сросшаяся с полой кремовой
+      ножкой
+    author: Andreas Kunze
+    license: CC BY-SA 3.0
+    source_url: 'https://commons.wikimedia.org/wiki/File:2011-04-30_Morchella_esculenta.jpg'
+  - image: /assets/img/mushrooms/gallery/smorchok-3.jpg
+    alt: Ячеистая структура шляпки сморчка крупным планом
+    caption: >-
+      Крупный план ячеек шляпки: глубокие округлые соты с чёткими светлыми
+      рёбрами
+    author: Björn S...
+    license: CC BY-SA 2.0
+    source_url: >-
+      https://commons.wikimedia.org/wiki/File:Morchella_esculenta_(26028733513).jpg
 ---
 
 ## Описание

@@ -5,7 +5,11 @@ latin_name: Agaricus bisporus
 slug: shampinon
 status: edible
 ecology: soil
-months: [7, 8, 9, 10]
+months:
+  - 7
+  - 8
+  - 9
+  - 10
 research_match:
   - Agaricus bisporus
 tags:
@@ -18,7 +22,7 @@ habitat: >-
 season: В природе — лето и осень; в культуре — круглый год
 date: 2025-10-04T00:00:00.000Z
 verified: true
-verification_date: 2025-10-04T00:00:00.000Z
+verification_date: 2026-11-16T00:00:00.000Z
 sources:
   - title: 'Wikipedia: Agaricus bisporus'
     url: 'https://en.wikipedia.org/wiki/Agaricus_bisporus'
@@ -36,6 +40,22 @@ image: /assets/img/mushrooms/shampinon.jpg
 image_author: chris_73
 image_license: CC BY-SA 3.0
 image_source_url: 'https://commons.wikimedia.org/wiki/File:ChampignonMushroom.jpg'
+gallery:
+  - image: /assets/img/mushrooms/gallery/shampinon-2.jpg
+    alt: 'Шампиньон снизу: розовые пластинки и кольцо'
+    caption: >-
+      Вид снизу: свободные розовые пластинки и плёнчатое кольцо — без вольвы у
+      основания
+    author: Jerzy Opioła
+    license: CC BY-SA 3.0
+    source_url: 'https://commons.wikimedia.org/wiki/File:Agaricus_bisporus_G4.JPG'
+  - image: /assets/img/mushrooms/gallery/shampinon-3.jpg
+    alt: Молодой шампиньон двуспоровый
+    caption: 'Молодое плодовое тело (закрытая шляпка, покрывало ещё скрывает пластинки)'
+    author: Milimidragan 92
+    license: CC BY-SA 4.0
+    source_url: >-
+      https://commons.wikimedia.org/wiki/File:Agaricus_bisporus%2C_Agaricaceae_02.jpg
 ---
 
 ## Описание

@@ -92,8 +92,14 @@ eleventyExcludeFromCollections: true
     <p class="empty">Пока нет опубликованных материалов.</p>
   {% else %}
     <div class="card-grid">
-      {% for item in collections.stati | reverse %}
+      {% for item in collections.stati %}
         {% if loop.index <= 6 %}
+          {% set cardTag = "" %}
+          {% if item.data.tags %}
+            {% for t in item.data.tags %}
+              {% if not cardTag and t != "stati" and t != "articles" %}{% set cardTag = t %}{% endif %}
+            {% endfor %}
+          {% endif %}
           <article class="card">
             <h3 class="card__title">
               <a href="{{ item.url | url }}" style="text-decoration: none; color: inherit;">{{ item.data.title }}</a>
@@ -101,9 +107,9 @@ eleventyExcludeFromCollections: true
             <p class="card__summary">{{ (item.data.summary or item.data.description or "") | excerpt(160) }}</p>
             <div class="card__meta">
               <time datetime="{{ item.date | isoDate }}">{{ item.date | ruDate }}</time>
-              {% if item.data.tags %}
+              {% if cardTag %}
                 <span aria-hidden="true">·</span>
-                <span>{{ item.data.tags[0] }}</span>
+                <span>{{ cardTag }}</span>
               {% endif %}
             </div>
           </article>

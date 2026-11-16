@@ -9,7 +9,7 @@ tags:
   - исследования
   - рейши
 verified: true
-verification_date: 2025-07-28
+verification_date: 2026-11-16
 sources:
   - title: "PubMed: Ganoderma lucidum clinical studies"
     url: "https://pubmed.ncbi.nlm.nih.gov"

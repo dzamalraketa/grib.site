@@ -1,12 +1,12 @@
 ---
 layout: layouts/mushroom.njk
 lang: en
-title: 'Chanterelle (golden chanterelle)'
+title: Chanterelle (golden chanterelle)
 latin_name: Cantharellus cibarius
 status: edible
 ecology: mycorrhiza
 date: 2025-07-15T00:00:00.000Z
-verification_date: 2025-07-20T00:00:00.000Z
+verification_date: 2026-11-16T00:00:00.000Z
 verified: true
 image: /assets/img/mushrooms/lisichka.jpg
 image_author: unknown
@@ -19,13 +19,12 @@ months:
   - 8
   - 9
   - 10
-
 tags:
   - edible
   - mycorrhizal
 habitat: 'Coniferous and deciduous woods; mycorrhizal — grows from soil, never on wood.'
-season: 'June–October'
-image_alt: 'Chanterelle (Cantharellus cibarius) — egg-yellow funnel with blunt ridges'
+season: June–October
+image_alt: Chanterelle (Cantharellus cibarius) — egg-yellow funnel with blunt ridges
 sources:
   - title: 'Wikipedia: Cantharellus cibarius'
     url: 'https://en.wikipedia.org/wiki/Cantharellus_cibarius'
@@ -33,7 +32,22 @@ sources:
     url: 'https://www.mycologia.org'
   - title: 'Russian Mycology: Cantharellus cibarius'
     url: 'https://www.mushroom.su'
-summary: 'The egg-yellow forest mushroom: blunt ridges instead of gills, apricot smell, worm-resistant flesh. A reliable edible even for beginners.'
+summary: >-
+  The egg-yellow forest mushroom: blunt ridges instead of gills, apricot smell,
+  worm-resistant flesh. A reliable edible even for beginners.
+gallery:
+  - image: /assets/img/mushrooms/gallery/lisichka-2.jpg
+    alt: Chanterelle underside showing decurrent forked ridges
+    caption: 'Underside view: thick forked ridges (false gills) running down the stem'
+    author: Puchatech K.
+    license: CC BY-SA 3.0
+    source_url: 'https://commons.wikimedia.org/wiki/File:Cantharellus_cibarius_(1).jpg'
+  - image: /assets/img/mushrooms/gallery/lisichka-3.jpg
+    alt: Chanterelles of different ages and sizes
+    caption: 'Various ages and sizes: solid, fleshy build without fragile true gills'
+    author: Karelj
+    license: Public domain
+    source_url: 'https://commons.wikimedia.org/wiki/File:Cantharellus_cibarius_1.jpg'
 ---
 
 ## Identification

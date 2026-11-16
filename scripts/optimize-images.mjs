@@ -71,12 +71,22 @@ async function optimizeHero() {
   }
 }
 
+async function listJpgs(dir) {
+  const out = [];
+  const entries = await fs.readdir(dir, { withFileTypes: true });
+  for (const e of entries) {
+    const full = path.join(dir, e.name);
+    if (e.isDirectory()) {
+      out.push(...await listJpgs(full));
+    } else if (e.isFile() && /\.jpe?g$/i.test(e.name)) {
+      out.push(full);
+    }
+  }
+  return out.sort();
+}
+
 async function optimizeMushrooms() {
-  const entries = await fs.readdir(MUSHROOMS_DIR, { withFileTypes: true });
-  const jpgs = entries
-    .filter((e) => e.isFile() && /\.jpe?g$/i.test(e.name))
-    .map((e) => e.name)
-    .sort();
+  const jpgs = await listJpgs(MUSHROOMS_DIR);
 
   let created = 0;
   let skipped = 0;
@@ -84,11 +94,10 @@ async function optimizeMushrooms() {
   let webp480Total = 0;
   let webpFullTotal = 0;
 
-  for (const name of jpgs) {
-    const srcPath = path.join(MUSHROOMS_DIR, name);
-    const stem = name.replace(/\.jpe?g$/i, "");
-    const thumbPath = path.join(MUSHROOMS_DIR, `${stem}-480.webp`);
-    const fullPath = path.join(MUSHROOMS_DIR, `${stem}.webp`);
+  for (const srcPath of jpgs) {
+    const stem = srcPath.replace(/\.jpe?g$/i, "");
+    const thumbPath = `${stem}-480.webp`;
+    const fullPath = `${stem}.webp`;
 
     const srcSize = (await fs.stat(srcPath)).size;
     origTotal += srcSize;

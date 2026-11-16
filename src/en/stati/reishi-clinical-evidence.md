@@ -9,7 +9,7 @@ tags:
   - research
   - reishi
 verified: true
-verification_date: 2025-07-28
+verification_date: 2026-11-16
 permalink: "/en/stati/reishi-clinical-evidence/"
 sources:
   - title: "PubMed: Ganoderma lucidum clinical studies"

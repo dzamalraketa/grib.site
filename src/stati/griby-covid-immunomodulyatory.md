@@ -1,7 +1,7 @@
 ---
 layout: layouts/article.njk
 title: "Грибы как иммуномодуляторы в контексте COVID-19: что показывают клинические исследования 2020–2026"
-date: 2025-07-27
+date: 2026-06-15
 author: "Научный обзор"
 summary: "Сводный обзор клинических данных о применении грибных препаратов при COVID-19: мицелиальная смесь FoTv (Fomitopsis + Trametes), агарикон, рейши, кордицепс, шиитаке. От доклинических моделей до двойных слепых РКИ на людях."
 tags:
@@ -10,7 +10,7 @@ tags:
   - иммунитет
   - covid
 verified: true
-verification_date: 2025-07-27
+verification_date: 2026-11-16
 sources:
   - title: "MushroomReferences.com: COVID, Mushrooms, & Immune Modulators"
     url: "https://mushroomreferences.com/2025/01/16/covid-mushrooms-immune-modulators/"

@@ -1,12 +1,12 @@
 ---
 layout: layouts/mushroom.njk
 lang: en
-title: 'Death cap'
+title: Death cap
 latin_name: Amanita phalloides
 status: poisonous
 ecology: mycorrhiza
 date: 2025-10-05T00:00:00.000Z
-verification_date: 2025-10-05T00:00:00.000Z
+verification_date: 2026-11-16T00:00:00.000Z
 verified: true
 image: /assets/img/mushrooms/blednaya-poganka.jpg
 image_author: Archenzo
@@ -16,13 +16,14 @@ months:
   - 8
   - 9
   - 10
-
 tags:
   - poisonous
   - deadly
   - amatoxins
   - mycorrhizal
-habitat: 'Deciduous and mixed woodland, usually under oak, beech and hazel; mycorrhizal. Common in the temperate belt of Europe.'
+habitat: >-
+  Deciduous and mixed woodland, usually under oak, beech and hazel; mycorrhizal.
+  Common in the temperate belt of Europe.
 season: 'Late summer to autumn, usually August–October'
 image_alt: 'Death cap (Amanita phalloides) — olive-green cap, white gills, ring and volva'
 sources:
@@ -40,7 +41,28 @@ sources:
     url: 'https://www.sciencedirect.com/science/article/abs/pii/S0883944118301862'
   - title: 'Wikipedia: Amanita phalloides'
     url: 'https://en.wikipedia.org/wiki/Amanita_phalloides'
-summary: 'The deadliest mushroom in the world by number of fatal poisonings. Amatoxins survive boiling, frying and pickling, and the first symptoms arrive 6–18 hours after the meal.'
+summary: >-
+  The deadliest mushroom in the world by number of fatal poisonings. Amatoxins
+  survive boiling, frying and pickling, and the first symptoms arrive 6–18 hours
+  after the meal.
+gallery:
+  - image: /assets/img/mushrooms/gallery/blednaya-poganka-2.jpg
+    alt: Death cap (Amanita phalloides) cross-section
+    caption: >-
+      Cross-section of an aging specimen showing the hollow stipe and
+      decomposing volva
+    author: Jengod
+    license: CC BY-SA 4.0
+    source_url: >-
+      https://commons.wikimedia.org/wiki/File:Aging_Amanita_phalloides_showing_hollow_stipe_and_decomposing_egg.jpg
+  - image: /assets/img/mushrooms/gallery/blednaya-poganka-3.jpg
+    alt: Young death cap showing the white basal volva
+    caption: >-
+      Young specimen: olive-greenish cap and distinct white sack-like volva at
+      the base
+    author: Luridiformis at English Wikipedia
+    license: CC BY 3.0
+    source_url: 'https://commons.wikimedia.org/wiki/File:Am.phall.jpg'
 ---
 
 ## Why everyone should know it

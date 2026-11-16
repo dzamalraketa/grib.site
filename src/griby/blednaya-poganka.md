@@ -5,7 +5,10 @@ latin_name: Amanita phalloides
 slug: blednaya-poganka
 status: poisonous
 ecology: mycorrhiza
-months: [8, 9, 10]
+months:
+  - 8
+  - 9
+  - 10
 tags:
   - ядовитые
   - смертельно опасные
@@ -18,7 +21,7 @@ habitat: >-
 season: 'Конец лета — осень, чаще август — октябрь'
 date: 2025-10-05T00:00:00.000Z
 verified: true
-verification_date: 2025-10-05T00:00:00.000Z
+verification_date: 2026-11-16T00:00:00.000Z
 sources:
   - title: >-
       Amanita phalloides poisoning: Mechanisms of toxicity and treatment (Food
@@ -35,13 +38,31 @@ sources:
   - title: 'Wikipedia: Amanita phalloides'
     url: 'https://en.wikipedia.org/wiki/Amanita_phalloides'
 summary: >-
-  Самый опасный гриб в мире по числу смертельных отравлений. Токсины (аматоксины, аманитины)
-  не разрушаются при варке, жарке и засолке, а первые симптомы появляются лишь
-  через 6–24 часа — когда печень уже повреждена.
+  Самый опасный гриб в мире по числу смертельных отравлений. Токсины
+  (аматоксины, аманитины) не разрушаются при варке, жарке и засолке, а первые
+  симптомы появляются лишь через 6–24 часа — когда печень уже повреждена.
 image: /assets/img/mushrooms/blednaya-poganka.jpg
 image_author: Archenzo
 image_license: CC BY-SA 3.0
 image_source_url: 'https://commons.wikimedia.org/wiki/File:Amanita%20phalloides%201.JPG'
+gallery:
+  - image: /assets/img/mushrooms/gallery/blednaya-poganka-2.jpg
+    alt: Бледная поганка (Amanita phalloides) в разрезе
+    caption: >-
+      Разрез зрелого гриба: полая ножка, белая мякоть и остатки вольвы у
+      основания
+    author: Jengod
+    license: CC BY-SA 4.0
+    source_url: >-
+      https://commons.wikimedia.org/wiki/File:Aging_Amanita_phalloides_showing_hollow_stipe_and_decomposing_egg.jpg
+  - image: /assets/img/mushrooms/gallery/blednaya-poganka-3.jpg
+    alt: Молодая бледная поганка с выраженной вольвой у основания
+    caption: >-
+      Молодой гриб: оливково-зеленоватая шляпка и чёткая белая мешковидная
+      вольва
+    author: Luridiformis at English Wikipedia
+    license: CC BY 3.0
+    source_url: 'https://commons.wikimedia.org/wiki/File:Am.phall.jpg'
 ---
 
 ## Почему это важно знать каждому

@@ -10,7 +10,7 @@ tags:
   - иммунитет
   - метаболизм
 verified: true
-verification_date: 2025-07-27
+verification_date: 2026-11-16
 sources:
   - title: "MushroomReferences.com: Maitake, the Dancing Mushroom"
     url: "https://mushroomreferences.com/2025/09/10/maitake-the-dancing-mushroom-for-your-kitchen-and-health/"

@@ -5,7 +5,11 @@ latin_name: Amanita muscaria
 slug: mukhomor-krasnyj
 status: poisonous
 ecology: mycorrhiza
-months: [7, 8, 9, 10]
+months:
+  - 7
+  - 8
+  - 9
+  - 10
 tags:
   - ядовитые
   - психоактивные
@@ -16,7 +20,7 @@ habitat: >-
 season: Июль — октябрь
 date: 2025-10-05T00:00:00.000Z
 verified: true
-verification_date: 2025-10-05T00:00:00.000Z
+verification_date: 2026-11-16T00:00:00.000Z
 sources:
   - title: 'Wikipedia: Amanita muscaria'
     url: 'https://en.wikipedia.org/wiki/Amanita_muscaria'
@@ -38,6 +42,22 @@ image_author: Onderwijsgek
 image_license: CC BY-SA 3.0 nl
 image_source_url: >-
   https://commons.wikimedia.org/wiki/File:Amanita%20muscaria%203%20vliegenzwammen%20op%20rij.jpg
+gallery:
+  - image: /assets/img/mushrooms/gallery/mukhomor-krasnyj-2.jpg
+    alt: Шляпка красного мухомора сверху с белыми хлопьями
+    caption: 'Вид сверху: белые бородавки — остатки общего покрывала на алой шляпке'
+    author: 'Rob Swystun from Winnipeg, Canada'
+    license: CC BY 2.0
+    source_url: >-
+      https://commons.wikimedia.org/wiki/File:A_mushroom_growing_along_the_Pinawa_Heritage_Trail_(a_section_of_The_Great_Trail%2C_formerly_known_as_the_Trans-Canada_Trail)_near_Pinawa%2C_Manitoba._(48755167837).jpg
+  - image: /assets/img/mushrooms/gallery/mukhomor-krasnyj-3.jpg
+    alt: 'Молодые красные мухоморы: стадия яйца и раскрытие шляпки'
+    caption: >-
+      Ранние стадии: стадия «яйца» в общем покрывале и раскрывающийся молодой
+      гриб
+    author: Spielvogel
+    license: CC BY-SA 4.0
+    source_url: 'https://commons.wikimedia.org/wiki/File:2_young_amanita_muscaria.jpg'
 ---
 
 ## Описание

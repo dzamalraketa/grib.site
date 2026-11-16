@@ -9,7 +9,7 @@ tags:
   - research
   - lions-mane
 verified: true
-verification_date: 2025-07-28
+verification_date: 2026-11-16
 permalink: "/en/stati/lion-s-mane-brain-and-body/"
 sources:
   - title: "MushroomReferences.com: Lion's Mane for Your Brain and Body (2025/03)"

@@ -1732,3 +1732,139 @@ body.is-menu-open { overflow: hidden; }
   .site-brand { font-size: 1.05rem; }
   .site-brand__mark { width: 34px; height: 34px; border-radius: 10px; }
 }
+
+/* --- Галерея ракурсов на странице вида + лайтбокс -------------------- */
+.mushroom-gallery {
+  margin: var(--space-4) 0 var(--space-5);
+}
+.mushroom-gallery__title {
+  margin: 0 0 var(--space-2);
+  font-size: 1.15rem;
+}
+.mushroom-gallery__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: var(--space-3);
+}
+.mushroom-gallery__item {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+}
+.mushroom-gallery__trigger {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: var(--color-bg);
+  cursor: zoom-in;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+.mushroom-gallery__trigger picture {
+  display: contents;
+}
+.mushroom-gallery__trigger img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 300ms ease-out;
+}
+.mushroom-gallery__trigger:hover img {
+  transform: scale(1.04);
+}
+.mushroom-gallery__trigger:focus-visible,
+.mushroom-header__zoom:focus-visible {
+  outline: 2px solid var(--color-glow);
+  outline-offset: 2px;
+}
+.mushroom-header__zoom {
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+}
+.mushroom-header__zoom picture {
+  display: contents;
+}
+.mushroom-gallery__body {
+  padding: 10px 12px 12px;
+  display: grid;
+  gap: 4px;
+}
+.mushroom-gallery__caption {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.4;
+  color: var(--color-text);
+}
+.mushroom-gallery__credit {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: 0.72rem;
+  color: var(--color-text-muted);
+}
+.mushroom-gallery__credit a {
+  color: inherit;
+}
+
+.mushroom-lightbox {
+  margin: auto;
+  padding: 0;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  color: var(--color-text);
+  max-width: min(94vw, 960px);
+  max-height: 92vh;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+.mushroom-lightbox::backdrop {
+  background: rgba(10, 12, 11, 0.78);
+  backdrop-filter: blur(4px);
+}
+.mushroom-lightbox__inner {
+  position: relative;
+  display: grid;
+}
+.mushroom-lightbox__close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 2;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(15, 18, 16, 0.72);
+  color: #fff;
+  font-size: 1.35rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.mushroom-lightbox__img {
+  display: block;
+  max-width: min(94vw, 960px);
+  max-height: 78vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  background: #0d100e;
+}
+.mushroom-lightbox__caption {
+  margin: 0;
+  padding: 12px 16px;
+  font-size: 0.92rem;
+  line-height: 1.45;
+  color: var(--color-text);
+  border-top: 1px solid var(--color-border);
+}

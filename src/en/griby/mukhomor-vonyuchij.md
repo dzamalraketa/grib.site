@@ -1,7 +1,7 @@
 ---
 layout: layouts/mushroom.njk
 lang: en
-title: 'Stinking amanita (destroying angel group)'
+title: Stinking amanita (destroying angel group)
 latin_name: Amanita virosa
 status: poisonous
 ecology: mycorrhiza
@@ -17,15 +17,14 @@ months:
   - 8
   - 9
   - 10
-
 tags:
   - poisonous
   - deadly
   - amatoxins
   - mycorrhizal
 habitat: 'Coniferous and mixed woodland; mycorrhizal with spruce, pine, and birch.'
-season: 'July–October'
-image_alt: 'Stinking amanita (Amanita virosa) — white cap and stem with volva'
+season: July–October
+image_alt: Stinking amanita (Amanita virosa) — white cap and stem with volva
 sources:
   - title: 'First Nature: Amanita virosa — Destroying Angel'
     url: 'https://www.first-nature.com/fungi/amanita-virosa.php'
@@ -37,7 +36,24 @@ sources:
     url: 'https://www.sciencedirect.com/science/article/abs/pii/S0278691515300594'
   - title: 'Wikipedia: Amanita virosa'
     url: 'https://en.wikipedia.org/wiki/Amanita_virosa'
-summary: 'A white amanita of the destroying-angel group: white cap, white gills, volva — and amatoxins. Confused with champignons and edible amanitas.'
+summary: >-
+  A white amanita of the destroying-angel group: white cap, white gills, volva —
+  and amatoxins. Confused with champignons and edible amanitas.
+gallery:
+  - image: /assets/img/mushrooms/gallery/mukhomor-vonyuchij-2.jpg
+    alt: Young destroying angels (Amanita virosa) in moss
+    caption: 'Young fruiting bodies: pure white cap, shaggy stem and sack-like volva'
+    author: >-
+      No machine-readable author provided. Bernypisa assumed (based on copyright
+      claim
+    license: CC BY 2.5
+    source_url: 'https://commons.wikimedia.org/wiki/File:Amanita_virosa_02.jpg'
+  - image: /assets/img/mushrooms/gallery/mukhomor-vonyuchij-3.jpg
+    alt: Destroying angel (Amanita virosa) showing cap and ring
+    caption: 'Side view on forest litter: pure white cap and pendant ring on the stem'
+    author: Sanja565658
+    license: CC BY-SA 3.0
+    source_url: 'https://commons.wikimedia.org/wiki/File:Amanita_virosa_01.JPG'
 ---
 
 ## Identification
