@@ -6,7 +6,7 @@ latin_name: Pholiota squarrosa
 status: poisonous
 ecology: wood
 date: 2026-10-05T00:00:00.000Z
-verification_date: 2026-10-05T00:00:00.000Z
+verification_date: 2026-11-16T00:00:00.000Z
 verified: true
 image: /assets/img/mushrooms/chesuichatka-obyknovennaya.jpg
 image_author: Igor Lebedinsky
@@ -39,7 +39,11 @@ Clusters of yellowish caps densely covered with upturned dark scales; gills yell
 
 ## Why it is dangerous
 
-Gastrointestinal poisoning: vomiting, diarrhea, cramps. Beyond that, the flesh is bitter and woody — it spoils food even in small doses.
+Gastrointestinal poisoning: vomiting, diarrhea and cramps (reported around 6–10 hours after eating), with documented cases linked to co-consumption with alcohol. Beyond toxicity, the flesh is bitter and radishy.
+
+## Source comparison: why older guides called it edible
+
+Because *Pholiota squarrosa* grows in dense clusters on tree bases like honey fungi, some older European and Russian field guides listed young caps as "edible after parboiling". Modern guides (such as *First Nature*) and toxicology reports reject edibility due to documented GI poisonings (especially with alcohol), so this catalog classifies it as poisonous under the precautionary principle.
 
 ## How not to confuse it
 

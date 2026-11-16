@@ -19,7 +19,7 @@ habitat: >-
 season: June — September
 date: 2026-11-14T00:00:00.000Z
 verified: true
-verification_date: 2026-11-14T00:00:00.000Z
+verification_date: 2026-11-16T00:00:00.000Z
 sources:
   - title: 'Mushroom Expert: Pholiotina rugosa'
     url: 'https://www.mushroomexpert.com/pholiotina_rugosa.html'
@@ -31,6 +31,24 @@ summary: >-
   A deadly "little brown mushroom" — containing amatoxin, like
   the death cap and the destroying angel. The most dangerous
   of the small LBMs: nothing in its looks betrays what it is.
+image: /assets/img/mushrooms/foliotina-morschinistaya.jpg
+image_author: Nathan Wilson (Mushroom Observer)
+image_license: CC BY-SA 3.0
+image_source_url: 'https://commons.wikimedia.org/wiki/File:Conocybe%20filaris%2010150.jpg'
+image_alt: Pholiotina rugosa — group showing cap, rusty-brown gills and ringed stem
+gallery:
+  - image: /assets/img/mushrooms/gallery/foliotina-morschinistaya-2.jpg
+    alt: Side view of Pholiotina rugosa showing conical cap and stem ring
+    caption: 'Side close-up: bell-shaped striated cap and distinct membranous ring on the stipe'
+    author: Michael (inski)
+    license: CC BY-SA 3.0
+    source_url: 'https://commons.wikimedia.org/wiki/File:Pholiotina%20rugosa%2062373.jpg'
+  - image: /assets/img/mushrooms/gallery/foliotina-morschinistaya-3.jpg
+    alt: Pholiotina rugosa in lawn grass showing wrinkled cap margin
+    caption: 'Growing in lawn grass: radial wrinkles along the cap margin and white ring on the stem'
+    author: Alan Rockefeller
+    license: CC BY-SA 2.5
+    source_url: 'https://commons.wikimedia.org/wiki/File:Conocybe%20filaris.jpg'
 ---
 
 ## Description

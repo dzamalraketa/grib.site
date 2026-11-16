@@ -21,7 +21,7 @@ habitat: >-
 season: Июнь — сентябрь
 date: 2026-11-14T00:00:00.000Z
 verified: true
-verification_date: 2026-11-14T00:00:00.000Z
+verification_date: 2026-11-16T00:00:00.000Z
 sources:
   - title: 'Mushroom Expert: Pholiotina rugosa'
     url: 'https://www.mushroomexpert.com/pholiotina_rugosa.html'
@@ -34,9 +34,23 @@ summary: >-
   поганка и ангел разрушения. Самый опасный из мелких LBM-грибов: внешне ничем
   не выдаёт, чем он является.
 image: /assets/img/mushrooms/foliotina-morschinistaya.jpg
-image_author: Michael (inski)
+image_author: Nathan Wilson (Mushroom Observer)
 image_license: CC BY-SA 3.0
-image_source_url: 'https://commons.wikimedia.org/wiki/File:Pholiotina%20rugosa%2062373.jpg'
+image_source_url: 'https://commons.wikimedia.org/wiki/File:Conocybe%20filaris%2010150.jpg'
+image_alt: Фолиотина морщинистая (Pholiotina rugosa) — группа грибов сверху, снизу и сбоку с кольцом на ножке
+gallery:
+  - image: /assets/img/mushrooms/gallery/foliotina-morschinistaya-2.jpg
+    alt: Фолиотина морщинистая сбоку — коническая шляпка и кольцо на ножке
+    caption: 'Крупный план сбоку: колокольчато-коническая шляпка, радиальная штриховатость и выраженное кольцо на ножке'
+    author: Michael (inski)
+    license: CC BY-SA 3.0
+    source_url: 'https://commons.wikimedia.org/wiki/File:Pholiotina%20rugosa%2062373.jpg'
+  - image: /assets/img/mushrooms/gallery/foliotina-morschinistaya-3.jpg
+    alt: Фолиотина морщинистая в траве — радиальные морщины на шляпке
+    caption: 'В траве на газоне: отчётливо видны радиальные морщины по краю шляпки и светлое кольцо'
+    author: Alan Rockefeller
+    license: CC BY-SA 2.5
+    source_url: 'https://commons.wikimedia.org/wiki/File:Conocybe%20filaris.jpg'
 ---
 
 ## Описание
