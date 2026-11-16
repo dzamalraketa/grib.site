@@ -26,6 +26,11 @@ gallery:
     author: Björn S...
     license: CC BY-SA 2.0
     source_url: 'https://commons.wikimedia.org/wiki/File:Ganoderma_lucidum_(30265344614).jpg'
+  - image: /assets/img/mushrooms/gallery/reishi-4.jpg
+    alt: Lacquered reishi cap with lateral stem alongside antler-form fruiting bodies
+    caption: 'Fan-shaped cap alongside antler form ("horns"): high CO₂ makes the fruiting body elongate upward before fresh air triggers cap expansion'
+    author: Mushroom World team
+    license: Project photo
 tags:
   - medicinal
   - wood-decay
@@ -47,7 +52,11 @@ summary: 'The most famous medicinal mushroom — triterpenes and beta-glucans, c
 
 ## Identification
 
-A shiny varnished red-brown shelf — the "lacquered" look is diagnostic.
+A shiny varnished red-brown shelf or kidney-shaped cap, often on a glossy
+lateral stem — the "lacquered" look is diagnostic. Under elevated CO₂ and low
+airflow (especially in cultivation), reishi grows into branched **antler forms
+("horns")** with pale growing tips; once exposed to fresh air and light, the
+tip expands into the familiar fan-shaped cap.
 
 ## Research
 
