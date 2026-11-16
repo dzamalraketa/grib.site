@@ -39,22 +39,25 @@ wide: true
   </nav>
 
   <header class="mushroom-header">
-    <div class="mushroom-header__media">
-      {% if image %}
-        {% set wSrcset = image | webpSrcset %}
-        {% set fullWebp = image | replace('.jpg', '.webp') %}
-        {% set imgMeta = imageMetadata[image] %}
-        <button type="button" class="mushroom-header__zoom" data-lightbox-src="{{ (fullWebp if wSrcset else image) | url }}" data-lightbox-alt="{{ (image_alt or title) | escape }}" data-lightbox-caption="{{ (image_alt or title) | escape }}" aria-label="{{ 'Enlarge photo' if lang == 'en' else 'Увеличить фото' }}">
-          <picture>
-            {% if wSrcset %}<source srcset="{{ wSrcset }}" sizes="(max-width: 767px) 92vw, 480px" type="image/webp">{% endif %}
-            <img src="{{ image | url }}"{% if imgMeta %} width="{{ imgMeta.width }}" height="{{ imgMeta.height }}"{% endif %} alt="{{ image_alt or title }}" loading="eager" fetchpriority="high" decoding="async">
-          </picture>
-        </button>
-      {% else %}
-        <img src="{{ '/assets/img/fallback-illustration.svg' | url }}" alt="" aria-hidden="true">
-      {% endif %}
-    </div>
-    <div>
+    <figure class="mushroom-header__figure">
+      <div class="mushroom-header__media">
+        {% if image %}
+          {% set wSrcset = image | webpSrcset %}
+          {% set fullWebp = image | replace('.jpg', '.webp') %}
+          {% set imgMeta = imageMetadata[image] %}
+          <button type="button" class="mushroom-header__zoom" data-lightbox-src="{{ (fullWebp if wSrcset else image) | url }}" data-lightbox-alt="{{ (image_alt or title) | escape }}" data-lightbox-caption="{{ (image_alt or title) | escape }}" aria-label="{{ 'Enlarge photo' if lang == 'en' else 'Увеличить фото' }}">
+            <picture>
+              {% if wSrcset %}<source srcset="{{ wSrcset }}" sizes="(max-width: 767px) 92vw, 480px" type="image/webp">{% endif %}
+              <img src="{{ image | url }}"{% if imgMeta %} width="{{ imgMeta.width }}" height="{{ imgMeta.height }}"{% endif %} alt="{{ image_alt or title }}" loading="eager" fetchpriority="high" decoding="async">
+            </picture>
+          </button>
+        {% else %}
+          <img src="{{ '/assets/img/fallback-illustration.svg' | url }}" alt="" aria-hidden="true">
+        {% endif %}
+      </div>
+      {% include "partials/image-caption.njk" %}
+    </figure>
+    <div class="mushroom-header__info">
       {% set stamp_status = status %}
       {% set stamp_label = status | statusLabel(lang) %}
       {% set stamp_size = "lg" %}
@@ -62,8 +65,6 @@ wide: true
 
       <h1 class="mushroom-header__title">{{ title }}</h1>
       {% if latin_name %}<p class="mushroom-header__latin">{{ latin_name }}</p>{% endif %}
-
-      {% include "partials/image-caption.njk" %}
 
       {% set L = i18n[lang] if lang and i18n[lang] else {} %}
       <dl class="mushroom-meta">
