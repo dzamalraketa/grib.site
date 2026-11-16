@@ -13,13 +13,26 @@ tags:
 habitat: 'Мёртвая и ослабленная древесина лиственных пород, особенно дуба и бука.'
 season: 'Лето — осень, многолетний вид'
 image: /assets/img/mushrooms/reishi.jpg
-image_alt: Трутовик лакированный (Ganoderma lucidum) на стволе дерева
-image_author: Eric Steinert
-image_license: CC BY-SA 3.0
-image_source_url: 'https://commons.wikimedia.org/wiki/File:Ganoderma%20lucidum%2001.jpg'
+image_alt: Трутовик лакированный (Ganoderma lucidum) — блестящая лакированная ножка и шляпка с белым краем
+image_author: gailhampshire
+image_license: CC BY 2.0
+image_source_url: 'https://commons.wikimedia.org/wiki/File:Ganoderma_lucidum_(36840650254).jpg'
 date: 2025-07-15T00:00:00.000Z
 verified: true
-verification_date: 2025-07-20T00:00:00.000Z
+verification_date: 2026-11-16T00:00:00.000Z
+gallery:
+  - image: /assets/img/mushrooms/gallery/reishi-2.jpg
+    alt: Плодовое тело Ganoderma lucidum на стволе черешни — вид сверху и снизу
+    caption: 'Зрелый гриб на стволе лиственного дерева: лаковая корка и светлый пористый гименофор'
+    author: Jerzy Opioła
+    license: CC BY-SA 4.0
+    source_url: 'https://commons.wikimedia.org/wiki/File:Ganoderma_lucida_on_Prunus_avium_(1).jpg'
+  - image: /assets/img/mushrooms/gallery/reishi-3.jpg
+    alt: Крупный план пор нижней стороны Ganoderma lucidum
+    caption: 'Крупный план гименофора снизу: мелкие округлые светло-кремовые поры'
+    author: Björn S...
+    license: CC BY-SA 2.0
+    source_url: 'https://commons.wikimedia.org/wiki/File:Ganoderma_lucidum_(30265344614).jpg'
 sources:
   - title: 'Wikipedia: Ganoderma lucidum'
     url: 'https://en.wikipedia.org/wiki/Ganoderma_lucidum'
