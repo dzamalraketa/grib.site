@@ -1,14 +1,19 @@
 {% set L = i18n[lang] if lang and i18n[lang] else {} %}
 {% set navItems = L.nav or site.navigation.primary %}
 {% set footerNavItems = L.footerNav or site.navigation.footer %}
-<footer class="site-footer" role="contentinfo">
+{% set homeUrl = '/en/' if lang == 'en' else '/' %}
+{% set brandName = 'Mushroom World' if lang == 'en' else site.title %}
+<footer class="site-footer">
   <div class="container container--wide site-footer__grid">
     <div class="site-footer__about">
-      <a class="site-footer__brand" href="{{ ('/en/' if lang == 'en' else '/') | url }}">{{ "Mushroom World" if lang == "en" else site.title }}</a>
+      <a class="site-footer__brand" href="{{ homeUrl | url }}">
+        <img class="site-footer__mark" src="{{ '/assets/img/logo.svg' | url }}?v={{ site.version }}" width="40" height="40" alt="" loading="lazy" decoding="async">
+        <span>{{ brandName }}</span>
+      </a>
       <p>{{ L.ui.footerAbout if L.ui else "Независимый путеводитель по грибам, мицелию и их роли в лесу, питании и науке." }}</p>
     </div>
 
-    <nav class="site-footer__col" aria-label="{{ L.ui.sections if L.ui else 'Разделы сайта' }}">
+    <nav class="site-footer__col site-footer__col--sections" aria-label="{{ L.ui.sections if L.ui else 'Разделы сайта' }}">
       <h2 class="site-footer__heading">{{ L.ui.sections if L.ui else "Разделы" }}</h2>
       <ul>
         {% for item in navItems %}
@@ -28,9 +33,5 @@
         <li><a href="{{ ('/en/kontakty/' if lang == 'en' else '/kontakty/') | url }}">{{ 'Contacts' if lang == 'en' else 'Контакты' }}</a></li>
       </ul>
     </nav>
-  </div>
-
-  <div class="container container--wide site-footer__legal">
-    <p>{{ L.ui.footerLegal if L.ui else "Материалы носят научно-популярный и информационный характер: это обзоры и авторские пересказы общедоступных исследований со ссылками на первоисточники. Права на упоминаемые книги, концепции и товарные знаки принадлежат их авторам." }}</p>
   </div>
 </footer>
