@@ -18,6 +18,7 @@ months:
   - 9
   - 10
 tags:
+  - entheogenic
   - poisonous
   - lookalike
   - wood-decay

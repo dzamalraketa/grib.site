@@ -21,7 +21,7 @@ months:
 
 tags:
   - poisonous
-  - psychoactive
+  - entheogenic
   - mycorrhizal
 habitat: 'Deciduous and coniferous woods, mainly on calcareous soils.'
 season: 'July–October'

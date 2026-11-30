@@ -23,7 +23,7 @@ months:
   - 10
 tags:
   - poisonous
-  - psychoactive
+  - entheogenic
   - mycorrhizal
   - lookalike
 habitat: 'Spruce and mixed boreal-montane forests; prefers spruce.'

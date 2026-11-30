@@ -23,7 +23,7 @@ months:
   - 10
 tags:
   - poisonous
-  - psychoactive
+  - entheogenic
   - mycorrhizal
   - lookalike
 habitat: 'Coniferous and mixed woods (spruce, pine) on acid soils.'

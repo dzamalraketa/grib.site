@@ -20,7 +20,7 @@ months:
   - 10
 tags:
   - poisonous
-  - psychoactive
+  - entheogenic
   - mycorrhizal
 habitat: 'Birch, pine and mixed forests; mycorrhizal with birch, spruce and pine.'
 season: July–October

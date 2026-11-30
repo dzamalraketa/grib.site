@@ -3,7 +3,7 @@ layout: layouts/mushroom.njk
 title: Liberty Cap (Psilocybe semilanceata)
 latin_name: Psilocybe semilanceata
 slug: psilotsibe-polulantsovidnaya
-status: poisonous
+status: inedible
 ecology: soil
 months:
   - 8
@@ -12,10 +12,11 @@ months:
   - 11
   - 12
 tags:
+  - несъедобные
   - poisonous
   - saprotroph
   - lookalike
-  - psychoactive
+  - entheogenic
 habitat: >-
   Damp meadows, pastures and upland grassland on acidic, unfertilised soil;
   grows on decaying grass roots (not directly on dung — a common myth).
@@ -44,9 +45,9 @@ image_source_url: 'https://commons.wikimedia.org/wiki/File:Psilocybe.semilanceat
 
 Cap 0.5–2.5 cm, conical to bell-shaped, with a sharp **nipple-like papilla** (hence *semilanceata* — "half-spear-shaped"); colour ochre-brown, nearly black when wet, drying to straw. The cap margin is initially enrolled, often showing faint gill-lines. Gills adnate, pale at first, then **lilac-black** (spore print dark purplish-brown). Stem 4–9 cm, very slender, yellowish, flexible; bruises faintly **blue** — a sign of psilocybin oxidation, though the reaction is weak and unreliable.
 
-## Legal status and risk
+## Why this species is in the catalogue
 
-In Russia and most countries psilocybin is a controlled substance; collecting or possessing this mushroom is prosecuted. We do not describe dosages or use. This card exists because **lookalike confusion kills**: people searching pastures for liberty caps regularly pick deadly species into the same basket.
+This card exists above all because **lookalike confusion kills**: people searching pastures for liberty caps regularly pick deadly species into the same basket.
 
 ## Lookalikes — from unpleasant to lethal
 
@@ -61,4 +62,4 @@ A saprotroph on decaying grass roots — hence its tie to old, unploughed pastur
 
 ## Why "leave the liberty caps alone"
 
-Beyond legal risk, this mushroom is a textbook case of identification-by-habit: a forager sees a familiar silhouette and skips checking print and ring. Our cards for *Pholiotina rugosa* and *Galerina marginata* show the point: the lookalikes do not merely resemble liberty caps — they **contain the same amatoxin as the death cap**.
+Beyond that, this mushroom is a textbook case of identification-by-habit: a forager sees a familiar silhouette and skips checking print and ring. Our cards for *Pholiotina rugosa* and *Galerina marginata* show the point: the lookalikes do not merely resemble liberty caps — they **contain the same amatoxin as the death cap**.
