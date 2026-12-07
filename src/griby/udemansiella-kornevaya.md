@@ -2,7 +2,7 @@
 layout: layouts/mushroom.njk
 title: Удемансиелла корневая
 latin_name: Oudemansiella radicata
-slug: udemantsiella-kornevaya
+slug: udemansiella-kornevaya
 status: edible
 ecology: wood
 months:
@@ -20,7 +20,7 @@ habitat: >-
   пород; регулярна в кавказских лесах.
 season: Июнь — октябрь
 image_alt: Удемансиелла корневая (Oudemansiella radicata) — тонкий высокий гриб с длинным корневидным отростком
-image: /assets/img/mushrooms/udemantsiella-kornevaya.jpg
+image: /assets/img/mushrooms/udemansiella-kornevaya.jpg
 image_author: Heiko Weber
 image_license: CC BY 4.0
 image_source_url: 'https://www.inaturalist.org/observations/364598300'
@@ -52,6 +52,6 @@ summary: >-
 
 ## Двойники
 
-- [Удемансиелла слизистая](/griby/udemantsiella-slizistaya/): белая фарфоровая шляпка, растёт прямо на ветвях и стволах бука высоко над землёй, «корня» нет.
+- [Удемансиелла слизистая](/griby/udemansiella-slizistaya/): белая фарфоровая шляпка, растёт прямо на ветвях и стволах бука высоко над землёй, «корня» нет.
 - **Коллибии**: мельче, ножка без длинного подземного отростка.
 - **Ксерулы близких видов**: практически совпадают — микроскопия решает, но кулинарной разницы нет.

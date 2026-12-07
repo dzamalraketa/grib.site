@@ -57,5 +57,5 @@ Inedible — thin leathery tissue. Its value is educational: an ideal first poly
 ## Lookalikes
 
 - **Trichaptum abietinum**: same violet underside but strictly on conifer wood and usually slightly thicker.
-- [Hairy curtain crust](/en/griby/stereum-volosistyj/): underside smooth, without pores or teeth, ochre.
+- [Hairy curtain crust](/en/griby/stereum-zhestkovolosistyj/): underside smooth, without pores or teeth, ochre.
 - [Turkey tail](/en/griby/trametes-versicolor/): pores white or cream, round, no violet tone.

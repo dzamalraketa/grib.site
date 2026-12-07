@@ -3,7 +3,7 @@ layout: layouts/mushroom.njk
 lang: en
 title: Rooting Shank (Oudemansiella radicata)
 latin_name: Oudemansiella radicata
-slug: udemantsiella-kornevaya
+slug: udemansiella-kornevaya
 status: edible
 ecology: wood
 months:
@@ -21,7 +21,7 @@ habitat: >-
   regular in Caucasian forests.
 season: June — October
 image_alt: Rooting shank (Oudemansiella radicata) — a tall slender mushroom with a long root-like extension
-image: /assets/img/mushrooms/udemantsiella-kornevaya.jpg
+image: /assets/img/mushrooms/udemansiella-kornevaya.jpg
 image_author: Heiko Weber
 image_license: CC BY 4.0
 image_source_url: 'https://www.inaturalist.org/observations/364598300'
@@ -53,6 +53,6 @@ Edible but mediocre: the cap is thin-fleshed and watery, the stem tough. Of no v
 
 ## Lookalikes
 
-- [Porcelain fungus](/en/griby/udemantsiella-slizistaya/): white porcelain cap growing directly on beech branches and trunks high above ground, without any root.
+- [Porcelain fungus](/en/griby/udemansiella-slizistaya/): white porcelain cap growing directly on beech branches and trunks high above ground, without any root.
 - **Collybia species**: smaller, stems without the long underground extension.
 - **Close Xerula relatives**: nearly identical — microscopy decides, but there is no culinary difference.

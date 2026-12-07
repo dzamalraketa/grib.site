@@ -48,6 +48,6 @@ Edible when young — caps can be fried or boiled; mature specimens toughen. The
 
 ## Lookalikes
 
-- [Hen of the woods](/en/griby/grifola-kurchavaya/): petal-shaped caps larger, fan-shaped, without round umbrellas on central stems; grows at oak bases.
+- [Hen of the woods](/en/griby/maitake/): petal-shaped caps larger, fan-shaped, without round umbrellas on central stems; grows at oak bases.
 - **Dryad's saddle and other polypores**: caps solitary or few, not bushes of hundreds of umbrellas.
-- Young clusters of [honey fungus](/en/griby/opyonok-osennyj/): gills instead of pores — an instant distinction.
+- Young clusters of [honey fungus](/en/griby/openyosenniy/): gills instead of pores — an instant distinction.
