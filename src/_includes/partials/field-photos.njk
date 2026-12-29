@@ -1,0 +1,30 @@
+{% set en = lang == 'en' -%}
+{% set locale = 'en' if en else 'ru' -%}
+{% set labels = {gills:'Gills', folds:'Folds', teeth:'Teeth', pores:'Pores'} if en else {gills:'Пластинки', folds:'Складки', teeth:'Шипики', pores:'Поры'} -%}
+<div class="field-photos">
+{%- for ref in fieldNotes[page.fileSlug] %}
+{% set photo = collections.griby | fieldPhoto(ref) -%}
+<figure>
+  <img src="{{ photo.image | webpThumb }}" srcset="{{ photo.image | webpSrcset }}" sizes="(max-width: 600px) 95vw, 350px" loading="lazy" alt="{{ ref[locale] | escape }}">
+  <figcaption>
+    <a class="field-credit" data-pagefind-ignore href="{{ photo.source_url | escape }}">{{ photo.author | photoCredit(lang) | escape }} · {{ photo.license }}</a>
+    {% if ref.answer -%}
+    <fieldset class="field-options" hidden>
+      <legend>{{ 'Picture' if en else 'Снимок' }} {{ loop.index }} · {{ 'Which shape?' if en else 'Какая форма?' }}</legend>
+      {%- set number = loop.index -%}
+      {%- for value, label in labels %}
+      <label><input type="radio" name="shape-{{ number }}" value="{{ value }}">{{ label }}</label>
+      {%- endfor %}
+    </fieldset>
+    <span class="field-result" role="status"></span>
+    <details class="field-question" data-answer="{{ ref.answer }}">
+      <summary>{{ "Show answer" if en else "Посмотреть ответ" }} {{ loop.index }}</summary>
+      <strong>{{ labels[ref.answer] }}.</strong>
+    {% endif -%}
+    {{ ref[locale] }}
+    <a class="field-more" href="{{ '/en' if en else '' }}/griby/{{ ref.slug }}/">{{ "Species profile" if en else "Карточка вида" }} →</a>
+    {% if ref.answer %}</details>{% endif %}
+  </figcaption>
+</figure>
+{%- endfor %}
+</div>

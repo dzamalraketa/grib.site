@@ -4,7 +4,7 @@ title: Ложная лисичка (гигрофоропсис оранжевы�
 latin_name: Hygrophoropsis aurantiaca
 slug: lozhnaya-lisichka
 status: poisonous
-ecology: mycorrhiza
+ecology: wood
 months:
   - 7
   - 8
@@ -14,7 +14,7 @@ months:
 tags:
   - ядовитые
   - двойник
-habitat: 'Хвойные леса на кислых почвах, опушки, валежник; микориза с хвойными.'
+habitat: Разлагает лесную подстилку и древесные остатки, особенно в хвойных лесах.
 season: Июль — ноябрь
 image_alt: >-
   Ложная лисичка (Hygrophoropsis aurantiaca) — оранжевая воронковидная шляпка с
@@ -31,21 +31,16 @@ sources:
     url: 'https://www.wildfooduk.com/mushroom-guides/false-chanterelle/'
   - title: 'Wikipedia: Hygrophoropsis aurantiaca'
     url: 'https://en.wikipedia.org/wiki/Hygrophoropsis_aurantiaca'
-summary: >-
-  Оранжевый «близнец» настоящей лисички: те же цвет и воронка, но под шляпкой —
-  тонкие ветвящиеся пластинки, а не складки. Считается слаботоксичной; у
-  чувствительных людей вызывает расстройства.
+summary: Оранжевая воронка с мягкой мякотью. Под шляпкой видны тонкие, многократно ветвящиеся пластинки.
 image: /assets/img/mushrooms/lozhnaya-lisichka.jpg
-image_author: >-
-  The original uploader was W.J.Pilsak at German Wikipedia.. Uploaded to Commons
-  by Körnerbrötchen.
+image_author: Walter J. Pilsak
 image_license: CC BY-SA 3.0
 image_source_url: 'https://commons.wikimedia.org/wiki/File:Hygrophoropsis%20aurantiaca.jpg'
 ---
 
 ## Описание
 
-Оранжевая воронковидная шляпка с подвёрнутым бархатным краем, оранжевая ветвящаяся **пластинчатая** гименофора, сухая тонкая ножка. Настоящая [лисичка](/griby/lisichka/) мясистая, а её «пластинки» — на самом деле **жилки-складки**, которые не ломаются отдельно от мякоти.
+Оранжевая воронковидная шляпка с подвёрнутым бархатным краем, тонкие оранжевые **пластинки**, многократно расходящиеся вилкой, сухая тонкая ножка. Настоящая [лисичка](/griby/lisichka/) мясистая, а её «пластинки» — на самом деле **жилки-складки**, которые не ломаются отдельно от мякоти.
 
 ## Съедобность
 

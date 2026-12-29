@@ -34,10 +34,6 @@ summary: >-
   saturated golden-green dyes — a favourite of wool dyers and a structural
   blight of old forest.
 ---
-image: /assets/img/mushrooms/feolus-shvejnitsa.jpg
-image_author: Olli Manninen
-image_license: CC BY-SA 4.0
-image_source_url: >-
 
 ## Description
 

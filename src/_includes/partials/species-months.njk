@@ -1,0 +1,15 @@
+{% set locale = 'en' if lang == 'en' else 'ru' %}
+{% set route = '/en/sezon/' if lang == 'en' else '/sezon/' %}
+{% if year_round or months.length %}
+  <div class="species-months" data-pagefind-ignore>
+    <a href="{{ route }}#{{ 'kruglyj-god' if year_round or months.length == 12 else months[0] }}">{{ 'Seasonal calendar' if lang == 'en' else 'Календарь грибника' }} →</a>
+    <div aria-hidden="true">
+      {% for month in fieldCalendar %}
+        <span{% if year_round or loop.index in (months or []) %} class="in-season"{% endif %}>{{ month[locale][1] }}</span>
+      {% endfor %}
+    </div>
+  </div>
+{% endif %}
+{% if fieldComparisons | comparisonFor(page.fileSlug) %}
+  <a class="compare-jump" href="#compare">{{ 'Compare similar species' if lang == 'en' else 'Сравнить с похожими видами' }} ↓</a>
+{% endif %}

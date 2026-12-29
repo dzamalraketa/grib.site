@@ -1,9 +1,11 @@
 ---
 wide: true
 stylesheets:
+  - /assets/css/field.css
   - /assets/css/home.css
 layout: layouts/base.njk
-title: "Мир грибов — энциклопедия грибов, науки и экологии"
+title: "Мир грибов — каталог грибов с фото и календарь грибника"
+description: "Каталог грибов с фотографиями, описаниями и сезонным календарём. Сравните похожие виды, узнайте, где растут грибы и как устроена грибница."
 social_title: "Мир грибов — от леса до науки"
 og_type: "website"
 eleventyExcludeFromCollections: true
@@ -15,7 +17,7 @@ eleventyExcludeFromCollections: true
   "@type": "WebSite",
   "name": {{ site.title | dump | safe }},
   "url": {{ (site.url + "/") | dump | safe }},
-  "description": {{ site.description | dump | safe }},
+  "description": {{ description | dump | safe }},
   "inLanguage": "ru",
   "publisher": {
     "@type": "Organization",
@@ -25,51 +27,7 @@ eleventyExcludeFromCollections: true
 }
 </script>
 
-<section class="home-hero" aria-labelledby="home-title">
-  <picture class="home-hero__art">
-    <source srcset="/assets/img/forest-magic-hero-640.webp 640w, /assets/img/forest-magic-hero-1024.webp 1024w, /assets/img/forest-magic-hero.webp 1600w" sizes="(max-width: 650px) 100vw, (max-width: 1200px) 92vw, 1140px" type="image/webp">
-    <img src="/assets/img/forest-magic-hero.jpg" width="1600" height="900" alt="Художественная иллюстрация: волшебные грибы в сумеречном лесу и светящиеся нити мицелия" loading="eager" fetchpriority="high" decoding="async">
-  </picture>
-  <div class="home-hero__copy">
-    <p class="home-hero__eyebrow">Природа связей и маленьких открытий</p>
-    <h1 id="home-title">Мир грибов</h1>
-    <p class="home-hero__tagline">Целая вселенная<br>под нашими ногами.</p>
-    <p class="home-hero__lead">Узнайте, как грибница помогает деревьям, что грибы добавляют в наш рацион и какие материалы учёные выращивают из мицелия.</p>
-    <div class="home-hero__actions"><a class="btn btn--primary" href="{{ '/griby/' | url }}">Открыть каталог <span aria-hidden="true">↗</span></a><a class="home-hero__link" href="{{ '/temy/' | url }}">Исследовать мир грибов →</a></div>
-    <p class="home-hero__note">Научные источники · понятные объяснения · любопытство к миру</p>
-  </div>
-</section>
-
-<div class="stats" aria-label="Сайт в цифрах">
-  <a class="stat" href="{{ '/griby/' | url }}"><span class="stat__num" data-counter="{{ collections.griby.length }}">{{ collections.griby.length }}</span><span class="stat__label">видов в каталоге</span></a>
-  <a class="stat" href="{{ '/issledovaniya/' | url }}"><span class="stat__num" data-counter="{{ collections.issledovaniya.length }}">{{ collections.issledovaniya.length }}</span><span class="stat__label">карточек исследований</span></a>
-  <a class="stat" href="{{ '/stati/' | url }}"><span class="stat__num" data-counter="{{ collections.stati.length }}">{{ collections.stati.length }}</span><span class="stat__label">статей и обзоров</span></a>
-  <a class="stat" href="{{ '/temy/' | url }}"><span class="stat__num" data-counter="{{ collections.temy.length }}">{{ collections.temy.length }}</span><span class="stat__label">тематических разделов</span></a>
-</div>
-
-<section aria-labelledby="species" style="margin-top: var(--space-6);">
-  <h2 id="species" style="font-size: 1.6rem; margin-bottom: var(--space-3);">Из каталога</h2>
-  <div class="species-strip">
-    {% set shown = 0 %}
-    {% for g in collections.griby %}
-      {% if g.data.image and shown < 14 %}
-        {% set shown = shown + 1 %}
-        <a class="species-chip" href="{{ g.url | url }}">
-          {% set thumb = g.data.image | webpThumb %}
-          <picture>
-            {% if thumb %}<source srcset="{{ thumb | url }}" type="image/webp">{% endif %}
-            <img src="{{ g.data.image | url }}" alt="{{ g.data.title }}" loading="lazy" decoding="async">
-          </picture>
-          <span class="species-chip__body">
-            <span class="species-chip__name">{{ g.data.title }}</span>
-            <span class="species-chip__latin">{{ g.data.latin_name }}</span>
-          </span>
-        </a>
-      {% endif %}
-    {% endfor %}
-  </div>
-  <p style="margin-top: var(--space-2);"><a href="{{ '/griby/' | url }}">Весь каталог →</a></p>
-</section>
+{% include "partials/home-intro.njk" %}
 
 <section aria-labelledby="topics" style="margin-top: var(--space-6);">
   <h2 id="topics" style="font-size: 1.6rem; margin-bottom: var(--space-3);">Чем удивляют грибы</h2>
@@ -86,14 +44,16 @@ eleventyExcludeFromCollections: true
 </section>
 
 <section aria-labelledby="latest" style="margin-top: var(--space-6);">
-  <h2 id="latest" style="font-size: 1.6rem; margin-bottom: var(--space-3);">Свежие материалы</h2>
+  <h2 id="latest" style="font-size: 1.6rem; margin-bottom: var(--space-3);">Ещё из журнала</h2>
 
   {% if collections.stati.length == 0 %}
     <p class="empty">Пока нет опубликованных материалов.</p>
   {% else %}
     <div class="card-grid">
+      {% set otherCount = 0 %}
       {% for item in collections.stati %}
-        {% if loop.index <= 6 %}
+        {% if not fieldNotes[item.fileSlug] and otherCount < 6 %}
+          {% set otherCount = otherCount + 1 %}
           {% set cardTag = "" %}
           {% if item.data.tags %}
             {% for t in item.data.tags %}
@@ -122,11 +82,9 @@ eleventyExcludeFromCollections: true
 <section aria-labelledby="about-short" style="margin-top: var(--space-6);">
   <h2 id="about-short" style="font-size: 1.6rem; margin-bottom: var(--space-3);">О проекте</h2>
   <p style="max-width: 640px; color: var(--color-text-muted);">
-    «Мир грибов» — независимый русскоязычный портал о грибах.
-    Мы собираем и адаптируем открытые материалы, опираясь на
-    рецензируемые публикации, и подаём их в виде, удобном для
-    чтения, цитирования и обсуждения. Сайт носит информационный
-    и научно-популярный характер.
+    «Мир грибов» — независимая энциклопедия для тех, кто любит наблюдать за природой.
+    Мы собираем фотографии и описания видов, разбираем научные работы и даём
+    ссылки на публикации, чтобы вы могли проверить детали сами.
   </p>
   <p style="margin-top: var(--space-3);">
     <a href="{{ '/o-proekte/' | url }}">Подробнее о проекте →</a>

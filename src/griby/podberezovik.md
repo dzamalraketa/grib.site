@@ -1,6 +1,7 @@
 ---
 layout: layouts/mushroom.njk
 title: Подберёзовик
+aliases: [подберёзовики, обабок]
 latin_name: Leccinum scabrum
 slug: podberezovik
 status: edible
@@ -29,9 +30,9 @@ summary: >-
   длинной ножкой, покрытой тёмными чешуйками. Образует микоризу с берёзой. Один
   из самых распространённых и любимых съедобных грибов России.
 image: /assets/img/mushrooms/podberezovik.jpg
-image_author: неизвестен
-image_license: CC BY-SA 3.0
-image_source_url: 'https://commons.wikimedia.org/wiki/File:Birkenpilz01.jpg'
+image_author: Lukas Large
+image_license: CC BY-SA 2.0
+image_source_url: 'https://commons.wikimedia.org/wiki/File:Brown_Birch_Bolete_-_Leccinum_scabrum_(5034326578).jpg'
 ---
 
 ## Описание

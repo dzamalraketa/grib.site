@@ -34,7 +34,7 @@ summary: >-
   Синеет мгновенно и интенсивно. Ядовит в сыром виде, условно съедобен после
   долгой термообработки — но путать его с белыми грибами категорически нельзя.
 image: /assets/img/mushrooms/dubovik-krasnonogij.jpg
-image_author: неизвестен
+image_author: Borch3kawki
 image_license: CC BY-SA 3.0
 image_source_url: 'https://commons.wikimedia.org/wiki/File:Boletus%20erythropus%2001.jpg'
 ---

@@ -33,10 +33,6 @@ summary: >-
   yellow tree growing from a potato. A mushroom on a mushroom — the clearest
   field demonstration of mycoparasitism.
 ---
-image: /assets/img/mushrooms/pseudobolet-parazitnyj.jpg
-image_author: Hans Hillewaert
-image_license: CC BY-SA 4.0
-image_source_url: >-
 
 ## Description
 

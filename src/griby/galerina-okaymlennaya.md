@@ -19,6 +19,10 @@ date: 2025-10-05T00:00:00.000Z
 verified: true
 verification_date: 2025-10-05T00:00:00.000Z
 sources:
+  - title: 'Arizona Poison and Drug Information Center · Mushrooms (PDF)'
+    url: 'https://www.azpoison.org/sites/default/files/poisonology_mushrooms.pdf'
+  - title: 'Missouri Department of Conservation · Deadly Galerina'
+    url: 'https://mdc.mo.gov/discover-nature/field-guide/deadly-galerina'
   - title: >-
       Phylogenetic analysis of the distribution of deadly amatoxins among the
       little brown mushrooms of the genus Galerina (PLOS One, 2021)
@@ -75,15 +79,6 @@ image_source_url: 'https://commons.wikimedia.org/wiki/File:Gifth%C3%A4ublinge.jp
 | Рост | пучками, обилен | чаще небольшими группами |
 | Пластинки | белые → кремовые | желтоватые → ржавые |
 
-Самый надёжный практический тест — **споровый отпечаток** (шляпку кладут
-пластинками вниз на бумагу на несколько часов): ржавый отпечаток =
-не опёнок.
+Кольцо на ножке галерины со временем может исчезнуть. Сравните также пластинки и цвет спор с [зимним опёнком](/griby/enoki/). Одного признака для определения съедобности недостаточно.
 
-## Практика
-
-- Собирайте опята только там, где вы **точно** их знаете, и не берите
-  одиночные мелкие грибы с гладкой шляпкой.
-- Не смешивайте в корзине «похожие» грибы с пня.
-- Если после опят/пневых грибов тошнота и рвота начались **позже 6 часов**,
-  немедленно обращайтесь в скорую (103/112) — см. карточку
-  [бледной поганки](/griby/blednaya-poganka/).
+При подозрении, что человек съел галерину, срочно обратитесь за экстренной медицинской помощью, даже если самочувствие пока хорошее.

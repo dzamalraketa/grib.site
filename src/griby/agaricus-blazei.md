@@ -34,7 +34,7 @@ summary: >-
   Пьедаде»; после нескольких норвежских и японских клинических работ — один из
   самых изученных видов по вопросам безопасности добавок.
 image: /assets/img/mushrooms/agaricus-blazei.jpg
-image_author: неизвестен
+image_author: Nathan Wilson
 image_license: CC BY-SA 3.0
 image_source_url: 'https://commons.wikimedia.org/wiki/File:Agaricus%20subrufescens.jpg'
 ---

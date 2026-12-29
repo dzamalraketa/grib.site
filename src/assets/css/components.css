@@ -31,7 +31,7 @@
   grid-template-columns: auto 1fr auto;
   align-items: center;
   gap: var(--space-3);
-  padding: 14px 0;
+  padding: 14px var(--gutter);
   min-height: var(--header-height);
 }
 
@@ -44,20 +44,19 @@
   font-weight: 600;
   letter-spacing: var(--tracking-display);
   text-decoration: none;
-  color: var(--color-leaf);
+  color: var(--color-link);
   font-optical-sizing: auto;
-  font-variation-settings: "opsz" 30, "SOFT" 30;
 }
 .site-brand__text {
   color: var(--color-text);
 }
 .site-brand:hover { text-decoration: none; }
-.site-brand:hover .site-brand__text { color: var(--color-leaf); }
+.site-brand:hover .site-brand__text { color: var(--color-link); }
 .site-brand__mark {
   width: 32px;
   height: 32px;
   display: inline-block;
-  color: var(--color-leaf);
+  color: var(--color-link);
   flex: none;
 }
 [data-theme="dark"] .site-brand { color: #6FBF8B; }
@@ -75,14 +74,14 @@
   font-weight: 500;
   text-decoration: none;
   color: var(--color-text);
-  padding: 8px 12px;
+  padding: 8px 9px;
   border-radius: 8px;
   transition: background-color var(--transition), color var(--transition);
   position: relative;
 }
-.site-nav__link:hover { color: var(--color-leaf); background: rgba(78, 124, 92, 0.08); }
+.site-nav__link:hover { color: var(--color-link); background: rgba(78, 124, 92, 0.08); }
 .site-nav__link[aria-current="page"] {
-  color: var(--color-leaf);
+  color: var(--color-link);
 }
 .site-nav__link[aria-current="page"]::after {
   content: "";
@@ -121,7 +120,7 @@
 }
 .icon-btn:hover {
   background: rgba(78, 124, 92, 0.10);
-  color: var(--color-leaf);
+  color: var(--color-link);
 }
 .icon-btn:focus-visible {
   outline: 2px solid var(--color-leaf);
@@ -137,7 +136,7 @@
 }
 .icon-btn[aria-expanded="true"] {
   background: rgba(78, 124, 92, 0.12);
-  color: var(--color-leaf);
+  color: var(--color-link);
 }
 
 /* Иконка темы: показываем одну из двух в зависимости от текущей темы */
@@ -253,7 +252,7 @@
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: var(--tracking-wide);
-  color: var(--color-clay);
+  color: var(--color-clay-text);
   margin-bottom: var(--space-3);
   position: relative;
   z-index: 2;
@@ -264,7 +263,6 @@
   font-size: clamp(2.4rem, 5vw + 1rem, 4.2rem);
   margin-bottom: var(--space-3);
   font-optical-sizing: auto;
-  font-variation-settings: "opsz" 144, "SOFT" 30;
   font-weight: 600;
   letter-spacing: -0.02em;
   color: var(--color-text);
@@ -330,7 +328,7 @@
 .btn:hover {
   background: var(--color-bg);
   border-color: var(--color-leaf);
-  color: var(--color-leaf);
+  color: var(--color-link);
   text-decoration: none;
   transform: translateY(-1px);
   box-shadow: 0 2px 8px rgba(38, 43, 39, 0.06);
@@ -358,7 +356,7 @@
 .btn--ghost {
   background: transparent;
   border-color: transparent;
-  color: var(--color-leaf);
+  color: var(--color-link);
 }
 .btn--ghost:hover {
   background: rgba(78, 124, 92, 0.10);
@@ -472,7 +470,8 @@
   font-weight: 600;
   letter-spacing: var(--tracking-wide);
   text-transform: uppercase;
-  color: var(--cat-color, var(--color-leaf));
+  color: var(--color-text);
+  color: color-mix(in srgb, var(--cat-color, var(--color-link)) 48%, var(--color-text));
 }
 .card--research__cat-dot {
   width: 8px;
@@ -481,10 +480,10 @@
   background: var(--cat-color, var(--color-leaf));
   flex: none;
 }
-.card--research__cat-label { white-space: nowrap; }
+.card--research__cat-label { overflow-wrap: anywhere; }
 .card--research .card__title { font-size: 1.05rem; }
 .card--research .card__title a { text-decoration: none; color: inherit; }
-.card--research .card__title a:hover { color: var(--color-leaf); }
+.card--research .card__title a:hover { color: var(--color-link); }
 .card--research .card__summary { font-size: 0.92rem; line-height: 1.5; }
 .card--research__meta {
   display: grid;
@@ -513,30 +512,21 @@
   padding: var(--space-3) var(--space-4);
   margin: 0;
   height: fit-content;
-  position: sticky;
-  top: calc(var(--space-3) + var(--header-height, 64px));
+  min-width: 0;
 }
 .research-meta dl {
   display: grid;
-  grid-template-columns: max-content 1fr;
-  gap: 4px 16px;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 4px;
   margin: 0;
   font-family: var(--font-ui);
   font-size: 0.9rem;
 }
+.research-meta dd + dt { margin-top: 10px; }
 .research-meta dt { color: var(--color-text-muted); font-weight: 600; }
 .research-meta dd { margin: 0; color: var(--color-text); }
 .research-meta dd a { color: var(--color-link); text-decoration-style: dotted; }
 .research-meta dd a:hover { text-decoration: underline; }
-.research-meta__sources {
-  padding-left: 1.1rem;
-  margin: 0;
-  list-style: decimal;
-  font-size: 0.82rem;
-  line-height: 1.4;
-}
-.research-meta__sources li { margin-bottom: 4px; }
-
 /* ============== Страница исследования (research.njk layout) ============== */
 .research-page {
   max-width: none;
@@ -599,7 +589,8 @@
   font-size: 0.93rem;
 }
 .full-paper-callout__list li a {
-  display: inline-flex;
+  display: inline-block;
+  max-width: 100%;
   align-items: baseline;
   gap: 6px;
   padding: 6px 10px;
@@ -617,7 +608,7 @@
   text-decoration: none;
 }
 .full-paper-callout__list li a::after {
-  content: "↗";
+  content: " ↗";
   font-size: 0.8rem;
   opacity: 0.7;
 }
@@ -1038,7 +1029,7 @@ a.tag:hover { color: var(--color-link); border-color: var(--color-leaf); backgro
   font-weight: 600;
   letter-spacing: var(--tracking-wide);
   text-transform: uppercase;
-  color: var(--color-clay);
+  color: var(--color-clay-text);
 }
 .article-related__heading {
   font-size: 1.35rem;
@@ -1113,6 +1104,8 @@ a.tag:hover { color: var(--color-link); border-color: var(--color-leaf); backgro
   margin: 0;
 }
 .mushroom-header__info {
+  min-width: 0;
+  grid-template-columns: minmax(0,1fr);
   display: grid;
   gap: var(--space-1);
 }
@@ -1126,6 +1119,7 @@ a.tag:hover { color: var(--color-link); border-color: var(--color-leaf); backgro
   align-items: center;
   justify-content: center;
 }
+.mushroom-header__media--portrait { aspect-ratio: 4 / 5; }
 .mushroom-header__media img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .mushroom-header__latin {
   font-family: var(--font-mono);
@@ -1134,7 +1128,7 @@ a.tag:hover { color: var(--color-link); border-color: var(--color-leaf); backgro
   font-style: italic;
   margin: 0 0 var(--space-1);
 }
-.mushroom-header__title { margin: var(--space-1) 0 var(--space-1); }
+.mushroom-header__title { font-size: clamp(1.94rem, 3.2vw, 2.5rem); text-wrap: balance; margin: var(--space-1) 0 var(--space-1); }
 .mushroom-meta {
   display: grid;
   grid-template-columns: max-content 1fr;
@@ -1172,9 +1166,9 @@ a.tag:hover { color: var(--color-link); border-color: var(--color-leaf); backgro
   min-height: 36px;
   transition: background-color var(--transition), color var(--transition), border-color var(--transition);
 }
-.filter-btn:hover { background: rgba(78, 124, 92, 0.10); border-color: var(--color-leaf); color: var(--color-leaf); }
+.filter-btn:hover { background: rgba(78, 124, 92, 0.10); border-color: var(--color-leaf); color: var(--color-link); }
 .filter-btn[aria-pressed="true"] {
-  background: var(--color-leaf);
+  background: var(--color-leaf-dark);
   color: #FAF8F3;
   border-color: var(--color-leaf);
 }
@@ -1200,7 +1194,7 @@ a.tag:hover { color: var(--color-link); border-color: var(--color-leaf); backgro
   color: inherit;
 }
 [data-theme="dark"] .filter-btn__count { background: rgba(255, 255, 255, 0.08); }
-.filter-btn[aria-pressed="true"] .filter-btn__count { background: rgba(255, 255, 255, 0.18); }
+.filter-btn[aria-pressed="true"] .filter-btn__count { background: rgba(0, 0, 0, 0.14); }
 
 /* --- Search (Pagefind) ---------------------------------------------- */
 .search-block { margin: var(--space-4) 0; }
@@ -1223,6 +1217,19 @@ a.tag:hover { color: var(--color-link); border-color: var(--color-leaf); backgro
 /* Pagefind Component UI — стайлинг под наш дизайн */
 .pagefind-mount { min-height: 60px; }
 .pagefind-search { display: block; }
+#search {
+  --pf-text: var(--color-text);
+  --pf-mark: var(--color-link);
+  --pf-text-muted: var(--color-text-muted);
+  --pf-text-secondary: var(--color-text-muted);
+  --pf-background: var(--color-surface);
+  --pf-border: var(--color-border);
+  --pf-border-focus: var(--color-link);
+  --pf-hover: var(--color-sources-bg);
+  --pf-font: var(--font-ui);
+  --pf-summary-font-size: .9rem;
+  --pf-input-height: 44px;
+}
 .pagefind-form {
   display: grid;
   grid-template-columns: 1fr auto;
@@ -1275,13 +1282,13 @@ a.tag:hover { color: var(--color-link); border-color: var(--color-leaf); backgro
 }
 .pagefind-results .pf-result-title { font-family: var(--font-display); font-size: 1.1rem; margin: 0; color: var(--color-text); font-weight: 600; }
 .pagefind-results .pf-result-link { color: var(--color-text); text-decoration: none; }
-.pagefind-results .pf-result-link:hover { color: var(--color-leaf); }
+.pagefind-results .pf-result-link:hover { color: var(--color-link); }
 .pagefind-results .pf-result-excerpt { color: var(--color-text-muted); font-size: 0.95rem; margin: 4px 0 0; }
 .pagefind-results mark { background: rgba(201, 123, 74, 0.20); color: inherit; border-radius: 2px; padding: 0 2px; }
 .pagefind-results .pf-heading-chips { list-style: none; padding: 0; margin: var(--space-2) 0 0; display: flex; flex-wrap: wrap; gap: var(--space-1); }
 .pagefind-results .pf-heading-chip { font-family: var(--font-ui); font-size: 0.85rem; }
 .pagefind-results .pf-heading-link { color: var(--color-text-muted); text-decoration: none; padding: 2px 8px; border-radius: var(--radius-pill); background: rgba(78, 124, 92, 0.08); }
-.pagefind-results .pf-heading-link:hover { color: var(--color-leaf); background: rgba(78, 124, 92, 0.16); }
+.pagefind-results .pf-heading-link:hover { color: var(--color-link); background: rgba(78, 124, 92, 0.16); }
 
 /* --- Выпадающий поиск в хедере ------------------------------------ */
 .site-search {
@@ -1398,11 +1405,11 @@ body.is-menu-open .site-menu__panel {
 }
 .site-menu__link:hover {
   background: rgba(78, 124, 92, 0.10);
-  color: var(--color-leaf);
+  color: var(--color-link);
   text-decoration: none;
 }
 .site-menu__link[aria-current="page"] {
-  color: var(--color-leaf);
+  color: var(--color-link);
   background: rgba(78, 124, 92, 0.10);
 }
 .site-menu__sublink {
@@ -1447,7 +1454,7 @@ body.is-menu-open .site-menu__panel {
 body.is-menu-open { overflow: hidden; }
 
 /* --- Адаптив: переключаем хедер на мобильный --------------------- */
-@media (max-width: 860px) {
+@media (max-width: 1079px) {
   .site-header__inner {
     grid-template-columns: 1fr auto;
   }
@@ -1458,7 +1465,7 @@ body.is-menu-open { overflow: hidden; }
   .site-search__close { display: none; }
 }
 
-@media (min-width: 861px) {
+@media (min-width: 1080px) {
   .site-menu { display: none !important; }
 }
 
@@ -1521,7 +1528,7 @@ body.is-menu-open { overflow: hidden; }
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: var(--tracking-wide);
-  color: var(--color-clay);
+  color: var(--color-clay-text);
   margin: 0 0 var(--space-2);
 }
 .page-header__title { margin: 0 0 var(--space-2); }
@@ -1599,7 +1606,7 @@ body.is-menu-open { overflow: hidden; }
   padding: 6px 14px;
   font-family: var(--font-ui);
   font-size: var(--font-size-sm);
-  color: var(--color-leaf);
+  color: var(--color-link);
   background: none;
   border: 1px dashed var(--color-leaf);
   border-radius: var(--radius-pill);
@@ -1607,133 +1614,6 @@ body.is-menu-open { overflow: hidden; }
 }
 .filter-reset:hover { background: rgba(78, 124, 92, 0.10); }
 .filter-reset[hidden] { display: none; }
-
-/* --- Календарь грибника (/sezon/) ------------------------------------ */
-.season-nav {
-  position: sticky;
-  top: 64px;
-  z-index: 40;
-  display: flex;
-  gap: var(--space-2);
-  overflow-x: auto;
-  margin: var(--space-4) calc(var(--gutter) * -1) var(--space-4);
-  padding: var(--space-2) var(--gutter);
-  background: color-mix(in srgb, var(--color-bg) 92%, transparent);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border-bottom: 1px solid var(--color-border);
-  scrollbar-width: thin;
-}
-.season-nav__item {
-  flex: 0 0 auto;
-  display: grid;
-  gap: 2px;
-  padding: 8px 14px;
-  text-decoration: none;
-  color: var(--color-text);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-card);
-  background: var(--color-surface);
-  transition: border-color 160ms, background 160ms;
-}
-.season-nav__item:hover { border-color: var(--color-leaf); }
-.season-nav__item.is-current { border-color: var(--color-leaf); background: rgba(78, 124, 92, 0.12); }
-.season-nav__title { font-family: var(--font-ui); font-size: 0.92rem; font-weight: 600; }
-.season-nav__range { font-family: var(--font-ui); font-size: 0.74rem; color: var(--color-text-muted); }
-
-.season-period { scroll-margin-top: 150px; margin-top: var(--space-6); }
-.season-period.is-current .season-period__head h2::after {
-  content: "";
-  display: inline-block;
-  width: 10px; height: 10px;
-  margin-left: 12px;
-  border-radius: 50%;
-  background: var(--color-leaf);
-  vertical-align: middle;
-}
-.season-period__head h2 { margin-bottom: var(--space-1); }
-.season-period__range { font-family: var(--font-ui); font-size: 0.9rem; font-weight: 500; color: var(--color-text-muted); margin-left: 8px; }
-.season-period__now {
-  display: inline-block;
-  margin: 0 0 var(--space-1);
-  padding: 2px 10px;
-  font-family: var(--font-ui);
-  font-size: 0.74rem;
-  font-weight: 600;
-  letter-spacing: var(--tracking-wide);
-  text-transform: uppercase;
-  color: #fff;
-  background: var(--color-leaf);
-  border-radius: var(--radius-pill);
-}
-.season-period__now[hidden] { display: none; }
-.season-period__lead { max-width: 70ch; color: var(--color-text-muted); margin: 0 0 var(--space-3); }
-.season-empty { color: var(--color-text-muted); font-style: italic; }
-
-.season-group__title {
-  display: flex;
-  align-items: baseline;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin: var(--space-4) 0 var(--space-2);
-  font-size: 1.15rem;
-}
-.season-group__count {
-  font-family: var(--font-ui);
-  font-size: 0.78rem;
-  padding: 1px 9px;
-  border-radius: var(--radius-pill);
-  background: rgba(0, 0, 0, 0.06);
-  color: var(--color-text-muted);
-}
-[data-theme="dark"] .season-group__count { background: rgba(255, 255, 255, 0.1); }
-.season-group__note { font-family: var(--font-ui); font-size: 0.8rem; font-weight: 400; color: var(--color-text-muted); }
-
-.season-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
-  gap: var(--space-2);
-}
-.season-chip {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  overflow: hidden;
-  text-decoration: none;
-  color: var(--color-text);
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-top: 3px solid var(--status-edible);
-  border-radius: var(--radius-card);
-  transition: transform 200ms ease-out, box-shadow 200ms ease-out;
-}
-.season-chip:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.14); }
-.season-chip:focus-visible { outline: 2px solid var(--color-glow); outline-offset: 3px; }
-.season-chip--conditional { border-top-color: var(--status-conditional); }
-.season-chip--poisonous { border-top-color: var(--status-poisonous); }
-.season-chip--medicinal { border-top-color: var(--status-medicinal); }
-.season-chip__img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 30%; display: block; background: var(--color-bg); }
-.season-chip__body { display: grid; gap: 2px; padding: 10px 12px 12px; }
-.season-chip__name { font-family: var(--font-display); font-size: 1rem; font-weight: 600; line-height: 1.2; }
-.season-chip__latin { font-family: var(--font-ui); font-size: 0.74rem; font-style: italic; color: var(--color-text-muted); }
-.season-chip__when { font-family: var(--font-ui); font-size: 0.74rem; color: var(--color-text-muted); }
-
-.season-danger {
-  margin-top: var(--space-4);
-  padding: var(--space-3);
-  border: 1px solid color-mix(in srgb, var(--status-poisonous) 45%, transparent);
-  border-left: 4px solid var(--status-poisonous);
-  border-radius: var(--radius-card);
-  background: color-mix(in srgb, var(--status-poisonous) 7%, transparent);
-}
-.season-danger .season-group__title { margin-top: 0; }
-.season-group__title--danger { color: var(--status-poisonous); }
-.season-danger__lead { margin: 0 0 var(--space-2); font-size: 0.92rem; color: var(--color-text-muted); }
-.season-foot { margin-top: var(--space-6); color: var(--color-text-muted); }
-@media (max-width: 767px) {
-  .season-nav { top: 56px; }
-  .season-grid { grid-template-columns: repeat(2, 1fr); }
-}
 
 /* Neon mushroom identity: one shared SVG in header and browser icon. */
 .site-brand__mark { width: 40px; height: 40px; border-radius: 12px; filter: drop-shadow(0 0 5px #8953d333); }
@@ -1877,4 +1757,108 @@ body.is-menu-open { overflow: hidden; }
   line-height: 1.45;
   color: var(--color-text);
   border-top: 1px solid var(--color-border);
+}
+
+
+/* На широком экране ссылка на главную уже есть в логотипе. */
+.site-nav--primary .site-nav__link:first-child { display: none; }
+.site-nav__link { white-space: nowrap; }
+.site-header { border-bottom-color: var(--color-border); }
+.skip-link:not(:focus) { transform: translateY(-100%); }
+@media (max-width: 400px) {
+  .site-header__inner { gap: 4px; padding-inline: 10px; }
+  .site-header__actions { gap: 0; }
+  .site-header__actions .icon-btn { width: 36px; }
+  .site-brand { font-size: .98rem; gap: 6px; }
+}
+@media (max-width: 355px) {
+  .site-brand__text { white-space: normal; line-height: 1; }
+}
+
+.catalog-intro { margin: 34px 0 24px; }
+.catalog-intro h1 { margin: 0 0 10px; }
+.catalog-intro p { max-width: 650px; color: var(--color-text-muted); }
+.catalog-lookup:not([hidden]) {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 16px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  color: var(--color-link);
+}
+.catalog-lookup:focus-within { outline: 2px solid var(--color-link); }
+.catalog-lookup input {
+  padding: 16px 0;
+  background: transparent;
+  min-width: 0;
+  flex: 1;
+  border: 0;
+  color: var(--color-text);
+  font: 1rem/1.5 var(--font-ui);
+  outline: none;
+}
+.catalog-filters details { background: var(--color-sources-bg); border-radius: 14px; padding: 0 16px; }
+.catalog-filters summary { font: 600 .95rem/1.45 var(--font-ui); cursor: pointer; padding: 14px 0; }
+.catalog-filters .filters { margin: 0; padding: 4px 0 16px; }
+.catalog-filters .filter-btn { padding: 8px 12px; }
+.catalog-results { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+@media(max-width: 480px) {
+  .catalog-intro h1 { font-size: 2rem; }
+  .catalog-filters, .catalog-filters .filters { gap: 8px; }
+  .catalog-filters .filter-btn { font-size: .81rem; padding: 8px 10px; }
+  .catalog-filters summary { font-size: .88rem; }
+}
+.search-block { margin: 36px 0; }
+
+/* Подробная карточка вида */
+.mushroom-page, .research-page, .article-page { padding-top: 24px; }
+.mushroom-header__figure, .mushroom-meta, .research-meta, .card--research__cat { min-width: 0; }
+.species-months { font: 500 .84rem/1.5 var(--font-ui); }
+.species-months div { margin-top: 8px; display: grid; grid-template-columns: repeat(12,minmax(0,1fr)); gap: 3px; }
+.species-months span {
+  text-align: center;
+  padding: 5px 0;
+  font-size: .71rem;
+  font-weight: 500;
+  background: var(--color-sources-bg);
+  color: var(--color-text-muted);
+  border-radius: 6px;
+}
+.species-months .in-season { color: #fff; background: #356347; font-weight: 600; }
+[data-theme=dark] .species-months .in-season { background: #a2d9aa; color: #103325; }
+.compare-jump { font: 500 .91rem/1.5 var(--font-ui); padding: 12px 0; justify-self: start; }
+.lookalikes { margin: 44px 0; scroll-margin-top: calc(var(--header-height) + 22px); }
+.lookalikes > p { max-width: 70ch; }
+.lookalike-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 18px; }
+.lookalike-grid article {
+  background: var(--color-surface);
+  overflow: hidden;
+  border-radius: var(--radius-card);
+  border: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+}
+.lookalike-grid article[aria-current] { background: var(--color-sources-bg); border-color: var(--color-link); }
+.lookalike-grid img { width: 100%; aspect-ratio: 3/2; object-fit: cover; }
+.lookalike-grid article > div { padding: 16px; flex: 1; display: flex; flex-direction: column; align-items: start; }
+.lookalike-grid .lookalike-label { font: 500 .78rem/1.45 var(--font-ui); color: var(--color-text-muted); }
+.lookalike-grid h3 { margin: 7px 0 10px; font-size: 1.2rem; }
+.lookalike-grid p { font-size: 1rem; line-height: 1.45; }
+.photo-credit { margin-top: auto; color: var(--color-text-muted); font: .75rem/1.4 var(--font-ui); }
+@media (max-width: 980px) {
+  .species-months div { grid-template-columns: repeat(6, minmax(0,1fr)); }
+}
+@media (max-width: 767px) {
+  .lookalike-grid { grid-template-columns: minmax(0,1fr); }
+  .lookalike-grid img { aspect-ratio: 16/9; }
+  .mushroom-header { grid-template-columns: minmax(0,1fr); gap: 12px; }
+  .mushroom-meta { grid-template-columns: minmax(0,1fr); gap: 4px; }
+  .mushroom-meta dd + dt { margin-top: 8px; }
+  .page-breadcrumb { margin-bottom: 16px; }
+  .research-page__grid { grid-template-columns: minmax(0,1fr); gap: 26px; }
+  .full-paper-callout, .research-meta { padding: 14px; }
+  .article-content h2 { margin-top: 36px; font-size: 1.55rem; }
+  .article-content h3 { margin-top: 26px; }
 }

@@ -7,7 +7,7 @@ import sys
 from collections import Counter
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import unquote, urlsplit
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parent.parent / '_site'
@@ -24,9 +24,24 @@ class Page(HTMLParser):
         self.meta = {}
         self.links = []
         self.title = ''
+        self.targets = set()
+        self.headings = 0
+        self.missing_alt = 0
+        self.ids = []
         self.in_title = False
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
+        if tag == 'h1':
+            self.headings += 1
+        if tag == 'img' and 'alt' not in attrs:
+            self.missing_alt += 1
+        if attrs.get('id'):
+            self.ids.append(attrs['id'])
+        for key in ('href', 'src', 'action', 'data-lightbox-src'):
+            if attrs.get(key):
+                self.targets.add(attrs[key])
+        if tag in ('img', 'source') and attrs.get('srcset', '').startswith('/'):
+            self.targets.update(part.split()[0] for part in attrs['srcset'].split(',') if part.strip())
         if tag == 'meta':
             key = attrs.get('property') or attrs.get('name')
             self.meta.setdefault(key, []).append(attrs.get('content', ''))
@@ -70,11 +85,21 @@ sitemap = ET.parse(ROOT / 'sitemap.xml')
 locations = [el.text for el in sitemap.iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
 require(len(locations) == len(set(locations)), 'Duplicate URLs in sitemap')
 indexed = set()
+assets = {p.relative_to(ROOT).as_posix() for p in ROOT.rglob('*') if p.is_file()}
+languages = {}
 for file in sorted(ROOT.rglob('*.html')):
     html = file.read_text()
     page = Page()
     page.feed(html)
     label = str(file.relative_to(ROOT))
+    require(page.headings == 1, f'{label}: expected one h1')
+    require(not page.missing_alt, f'{label}: missing alt attribute')
+    require(len(page.ids) == len(set(page.ids)), f'{label}: duplicate id')
+    for target in page.targets:
+        if not target.startswith(('/', ORIGIN + '/')) or target.startswith('//'):
+            continue
+        path = unquote(urlsplit(target).path).lstrip('/')
+        require(path in assets or ((not path or path.endswith('/')) and path + 'index.html' in assets), f'{label}: broken link {target}')
     canonical = [x['href'] for x in page.links if x.get('rel') == 'canonical']
     require(len(canonical) == 1, f'{label}: canonical must appear once')
     require(bool(page.title.strip()), f'{label}: empty title')
@@ -83,6 +108,7 @@ for file in sorted(ROOT.rglob('*.html')):
         require(len(page.meta.get(key, [])) == 1 and bool(page.get(key)), f'{label}: missing/duplicate {key}')
     if canonical:
         url = canonical[0]
+        languages[url] = {link['hreflang']: link.get('href') for link in page.links if 'hreflang' in link}
         require(url.startswith(ORIGIN + '/') and '?' not in url and '#' not in url, f'{label}: invalid canonical')
         require(page.get('og:url') == url, f'{label}: Open Graph URL differs from canonical')
         if 'noindex' not in page.get('robots'):
@@ -105,6 +131,11 @@ for file in sorted(ROOT.rglob('*.html')):
             json.loads(block)
         except json.JSONDecodeError as exc:
             errors.append(f'{label}: invalid structured data: {exc}')
+for url, alternates in languages.items():
+    if url.startswith(ORIGIN + '/en/'):
+        ru = ORIGIN + url[len(ORIGIN + '/en'):]
+        expected = {'en': url, 'ru': ru, 'x-default': ru}
+        require(alternates == expected and languages.get(ru) == expected, f'Invalid hreflang pair: {url}')
 for url in indexed - set(locations):
     errors.append(f'Indexable page missing from sitemap: {url}')
 for url in set(locations) - indexed:
@@ -112,4 +143,4 @@ for url in set(locations) - indexed:
 if errors:
     print('\n'.join(errors), file=sys.stderr)
     sys.exit(1)
-print(f'SEO OK: {len(list(ROOT.rglob("*.html")))} HTML pages; {len(locations)} sitemap URLs; share metadata, local image dimensions and JSON-LD verified.')
+print(f'SEO OK: {len(list(ROOT.rglob("*.html")))} HTML pages; {len(locations)} sitemap URLs; links, languages, share metadata, local image dimensions and JSON-LD verified.')

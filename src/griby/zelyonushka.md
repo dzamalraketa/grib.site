@@ -33,7 +33,7 @@ summary: >-
   отсроченным рабдомиолизом после больших порций. Сегодня зелёнушку относят к
   опасным грибам.
 image: /assets/img/mushrooms/zelyonushka.jpg
-image_author: неизвестен
+image_author: Matthias Renner
 image_license: CC BY-SA 3.0
 image_source_url: 'https://commons.wikimedia.org/wiki/File:Tricholoma%20equestre.jpg'
 ---

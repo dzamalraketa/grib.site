@@ -1,6 +1,7 @@
 ---
 layout: layouts/mushroom.njk
 title: Белый гриб (боровик)
+aliases: [белые грибы, боровики, белый гриб]
 latin_name: Boletus edulis
 slug: borovik
 status: edible
@@ -27,6 +28,10 @@ date: 2025-07-15T00:00:00.000Z
 verified: true
 verification_date: 2026-11-16T00:00:00.000Z
 sources:
+  - title: 'First Nature · Rubroboletus satanas'
+    url: 'https://www.first-nature.com/fungi/rubroboletus-satanas.php'
+  - title: 'First Nature · Tylopilus felleus'
+    url: 'https://www.first-nature.com/fungi/tylopilus-felleus.php'
   - title: 'Wikipedia: Boletus edulis'
     url: 'https://en.wikipedia.org/wiki/Boletus_edulis'
   - title: 'Funghi: Boletus edulis — edibility, ecology'
@@ -73,9 +78,6 @@ gallery:
 подходит для сушки, жарки, варки, маринования, запекания. Сушёный белый
 гриб сохраняет выраженный аромат и используется как приправа.
 
-## Похожие виды
+## С чем сравнить
 
-Среди двойников — жёлчный гриб (*Tylopilus felleus*), несъедобный из-за
-горького вкуса, и сатанинский гриб (*Rubroboletus satanas*), ядовитый.
-Оба отличаются от белого гриба потемнением или посинением мякоти на
-срезе и окраске пор.
+Присмотритесь к порам под шляпкой и сеточке на ножке. У зрелого [жёлчного гриба](/griby/zhelchnyj-grib/) поры розовеют, а сеточка на ножке коричневая. Мякоть у обоих видов может оставаться белой на срезе. У [сатанинского гриба](/griby/satanskij-grib/) обычно бледная шляпка, массивная красноватая ножка и поры, которые с возрастом становятся оранжевыми или красными. Одного цвета пор для определения вида недостаточно.

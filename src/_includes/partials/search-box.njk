@@ -5,8 +5,8 @@
    Если индекс не собран, показывается понятное сообщение. #}
 
 {% set L = i18n[lang] if lang and i18n[lang] else {} %}
-<div class="search-block" data-pagefind-root>
-  <h2>{{ L.ui.searchHeading if L.ui else 'Поиск по сайту' }}</h2>
+<div class="search-block" data-pagefind-root data-pagefind-ignore>
+  <h1>{{ L.ui.searchHeading if L.ui else 'Поиск по сайту' }}</h1>
   <p class="search-block__hint">
     {{ L.ui.searchHint if L.ui else 'Введите слово или фразу — например, «лисичка», «микориза», «агарикон».' }}
   </p>
@@ -75,8 +75,27 @@
       var tries = 0;
       (function poll() {
         var mount = document.querySelector("[data-pagefind-mount]");
-        var enhanced = mount && mount.querySelector(".pf-input, [id^='pfmod-']");
-        if (enhanced) return;
+        var input = mount && mount.querySelector("input.pf-input, input[id^='pfmod-']");
+        if (input) {
+          var initial = new URLSearchParams(location.search).get("q");
+          if (document.documentElement.lang === "ru") {
+            input.placeholder = "Гриб, статья или тема";
+            input.setAttribute("aria-label", "Поиск по сайту");
+            var clear = mount.querySelector(".pf-input-clear");
+            if (clear) clear.setAttribute("aria-label", "Очистить запрос");
+          }
+          input.addEventListener("input", function () {
+            var url = new URL(location.href);
+            if (input.value) url.searchParams.set("q", input.value);
+            else url.searchParams.delete("q");
+            history.replaceState(null, "", url);
+          });
+          if (initial && !input.value) {
+            input.value = initial;
+            input.dispatchEvent(new Event("input", {bubbles: true}));
+          }
+          return;
+        }
         if (++tries < 4) { setTimeout(poll, 1200); return; }
         showFallback();
       })();

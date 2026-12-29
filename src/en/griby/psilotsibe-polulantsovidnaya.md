@@ -36,10 +36,6 @@ summary: >-
   hemisphere. Included as a safety reference: its lookalikes — amatoxin-bearing
   Pholiotina rugosa and Galerina marginata — kill the people who confuse them.
 ---
-image: /assets/img/mushrooms/psilotsibe-polulantsovidnaya.jpg
-image_author: Alan Rockefeller
-image_license: CC BY-SA 3.0
-image_source_url: 'https://commons.wikimedia.org/wiki/File:Psilocybe.semilanceata.Alan.jpg'
 
 ## Description
 

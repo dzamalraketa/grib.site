@@ -5,7 +5,7 @@ title: Tiger's Eye (Coltricia perennis)
 latin_name: Coltricia perennis
 slug: koltritsiya-mnogoletnyaya
 status: inedible
-ecology: ground
+ecology: soil
 months:
   - 6
   - 7

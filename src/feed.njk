@@ -8,16 +8,16 @@ metadata:
   url: "https://grib.site"
 ---
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom">
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{{ metadata.language }}" xml:base="{{ metadata.url }}/">
   <title>{{ metadata.title }}</title>
   <subtitle>{{ metadata.subtitle }}</subtitle>
   <link href="{{ metadata.url }}/feed.xml" rel="self"/>
   <link href="{{ metadata.url }}/"/>
   <updated>{{ collections.stati | getNewestCollectionItemDate | dateToRfc3339 }}</updated>
   <id>{{ metadata.url }}/</id>
-  <language>{{ metadata.language }}</language>
+  <author><name>{{ site.author }}</name></author>
 
-  {% for item in collections.stati | reverse %}
+  {% for item in collections.stati %}
     {% set absolutePostUrl %}{{ metadata.url }}{{ item.url }}{% endset %}
     <entry xmlns="http://www.w3.org/2005/Atom">
       <title>{{ item.data.title }}</title>

@@ -34,10 +34,6 @@ summary: >-
   wrinkles like an ear. A red-listed mushroom of old spruce stands: edible, but
   picking it means taking a rarity.
 ---
-image: /assets/img/mushrooms/gomfus-bulavovidnyj.jpg
-image_author: '"Marco", Pilzfotograf'
-image_license: CC BY-SA 3.0
-image_source_url: 'https://commons.wikimedia.org/wiki/File:Gomphus%20clavatus%20best.jpg'
 
 ## Description
 

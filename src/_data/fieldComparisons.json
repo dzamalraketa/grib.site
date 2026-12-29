@@ -1,0 +1,29 @@
+[
+  {
+    "ru": "Начните с нижней стороны шляпки. Отличите тупые складки от тонких пластинок, затем посмотрите, на чём растёт гриб.",
+    "en": "Start under the cap. Look for blunt folds or thin gills, then see what the mushroom is growing on.",
+    "items": [
+      {"slug":"lisichka","gallery":0,"ru":"Тупые складки с перемычками. На почве рядом с деревьями.","en":"Blunt ridges with cross veins. Grows on soil near trees."},
+      {"slug":"lozhnaya-lisichka","ru":"Частые тонкие пластинки с развилками. На хвойной подстилке и древесных остатках.","en":"Crowded, thin, forked gills. Grows on needle litter and decaying wood."},
+      {"slug":"omfalot-maslinovyj","ru":"Пластинки спускаются по ножке. Часто растёт пучками на древесине, в том числе скрытой в земле.","en":"Gills run down the stem. Often grows in tufts on wood, including buried roots."}
+    ]
+  },
+  {
+    "ru":"Сравните цвет пор у взрослых грибов и сеточку на ножке. Молодые боровики и горчаки снизу могут выглядеть почти одинаково.",
+    "en":"Compare mature pores and the net on the stem. Young ceps and bitter boletes can look very similar from below.",
+    "items":[
+      {"slug":"borovik","gallery":1,"ru":"Светлая сеточка в верхней части ножки. Белые поры с возрастом желтеют и становятся оливковыми.","en":"A pale net near the top of the stem. White pores turn yellow and then olive."},
+      {"slug":"zhelchnyj-grib","ru":"Сетка чаще коричневая, поры у зрелых грибов розовеют. Мякоть может оставаться белой.","en":"Often a brown net and pinkish pores at maturity. Flesh can stay white."},
+      {"slug":"satanskij-grib","ru":"Светлая шляпка и вздутая ножка с красными участками. У взрослых грибов поры обычно оранжевые или красные.","en":"Pale cap and swollen stem with red areas. Mature pores are usually orange to red."}
+    ]
+  },
+  {
+    "ru":"У всех трёх грибов можно увидеть коричневые шляпки на одном пне. Кольцо на ножке галерины с возрастом исчезает. Ни сезон, ни один признак не исключают этот смертельно опасный двойник.",
+    "en":"All three can grow on stumps and have brown caps. The deadly galerina can lose its ring with age. Neither season nor a single feature can rule it out.",
+    "items":[
+      {"slug":"enoki","ru":"Тёмная бархатистая нижняя часть ножки. Кольца нет. Споровый порошок белый.","en":"Dark velvet on the lower stem. No ring. White spore print."},
+      {"slug":"openyosenniy","ru":"У этого вида опёнка на ножке есть перепончатое кольцо. Споровый порошок белый.","en":"This honey mushroom species has a membranous ring on its stem. White spore print."},
+      {"slug":"galerina-okaymlennaya","ru":"Пластинки с возрастом становятся ржаво-бурыми. Споровый порошок коричневый. Содержит аматоксины.","en":"Gills turn rusty brown with age. Brown spore print. Contains amatoxins."}
+    ]
+  }
+]

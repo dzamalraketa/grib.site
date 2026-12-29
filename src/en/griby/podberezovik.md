@@ -2,6 +2,7 @@
 layout: layouts/mushroom.njk
 lang: en
 title: 'Brown birch bolete'
+aliases: [brown birch boletes]
 latin_name: Leccinum scabrum
 status: edible
 ecology: mycorrhiza
@@ -9,9 +10,9 @@ date: 2025-07-27T00:00:00.000Z
 verification_date: 2025-07-27T00:00:00.000Z
 verified: true
 image: /assets/img/mushrooms/podberezovik.jpg
-image_author: unknown
-image_license: CC BY-SA 3.0
-image_source_url: 'https://commons.wikimedia.org/wiki/File:Birkenpilz01.jpg'
+image_author: Lukas Large
+image_license: CC BY-SA 2.0
+image_source_url: 'https://commons.wikimedia.org/wiki/File:Brown_Birch_Bolete_-_Leccinum_scabrum_(5034326578).jpg'
 months:
   - 6
   - 7

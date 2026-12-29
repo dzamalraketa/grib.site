@@ -4,7 +4,8 @@
   "url": "https://grib.site",
   "author": "Команда «Мир грибов»",
   "locale": "ru_RU",
-  "version": "2026112901",
+  "version": "2026123002",
+  "webAnalyticsToken": "",
   "worker_url": "https://grib-contact-form.dzamalraketa.workers.dev/",
   "verification": {
     "google": "",
@@ -22,7 +23,7 @@
         "url": "/griby/"
       },
       {
-        "text": "Что собирать",
+        "text": "Календарь",
         "url": "/sezon/"
       },
       {

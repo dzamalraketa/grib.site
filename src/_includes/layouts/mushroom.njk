@@ -40,11 +40,11 @@ wide: true
 
   <header class="mushroom-header">
     <figure class="mushroom-header__figure">
-      <div class="mushroom-header__media">
+      {% set imgMeta = imageMetadata[image] %}
+      <div class="mushroom-header__media{% if imgMeta and imgMeta.height > imgMeta.width %} mushroom-header__media--portrait{% endif %}">
         {% if image %}
           {% set wSrcset = image | webpSrcset %}
           {% set fullWebp = image | replace('.jpg', '.webp') %}
-          {% set imgMeta = imageMetadata[image] %}
           <button type="button" class="mushroom-header__zoom" data-lightbox-src="{{ (fullWebp if wSrcset else image) | url }}" data-lightbox-alt="{{ (image_alt or title) | escape }}" data-lightbox-caption="{{ (image_alt or title) | escape }}" aria-label="{{ 'Enlarge photo' if lang == 'en' else 'Увеличить фото' }}">
             <picture>
               {% if wSrcset %}<source srcset="{{ wSrcset }}" sizes="(max-width: 767px) 92vw, 480px" type="image/webp">{% endif %}
@@ -72,6 +72,7 @@ wide: true
         {% if season %}<dt>{{ L.ui.season if L.ui else "Сезон" }}</dt><dd>{{ season }}</dd>{% endif %}
         {% if verified %}<dt>{{ L.ui.verified if L.ui else "Проверено" }}</dt><dd>{{ verification_date | dateFmt(lang) or "—" }}</dd>{% endif %}
       </dl>
+      {% include "partials/species-months.njk" %}
     </div>
   </header>
 
@@ -93,7 +94,7 @@ wide: true
             <figcaption class="mushroom-gallery__body">
               {% if gItem.caption %}<p class="mushroom-gallery__caption">{{ gItem.caption }}</p>{% endif %}
               {% if gItem.author or gItem.license %}
-                <p class="mushroom-gallery__credit">
+                <p class="mushroom-gallery__credit" data-pagefind-ignore>
                   {% if gItem.source_url %}
                     <a href="{{ gItem.source_url }}" rel="noopener noreferrer" target="_blank">{{ gItem.author or "Wikimedia Commons" }}{% if gItem.license %} · {{ gItem.license }}{% endif %}</a>
                   {% else %}
@@ -115,6 +116,20 @@ wide: true
   <div class="article-content">
     {{ content | safe }}
   </div>
+
+  {% include "partials/species-guide.njk" %}
+
+  {% set stories = collections.statiEn if lang == "en" else collections.stati %}
+  {% for story in stories %}
+    {% for photo in fieldNotes[story.fileSlug] %}
+      {% if photo.slug == page.fileSlug %}
+        <aside class="related-research">
+          <h2>{{ "Fungi up close" if lang == "en" else "Грибы крупным планом" }}</h2>
+          <a href="{{ story.url | url }}">{{ story.data.title }} →</a>
+        </aside>
+      {% endif %}
+    {% endfor %}
+  {% endfor %}
 
   {# Связанные исследования: подбор карточек из /issledovaniya/,
      у которых поле mushroom содержит латинское название вида

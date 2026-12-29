@@ -5,7 +5,7 @@ title: Sulphur Knight (Tricholoma sulphureum)
 latin_name: Tricholoma sulphureum
 slug: ryadovka-sernaya
 status: poisonous
-ecology: forest
+ecology: mycorrhiza
 months:
   - 7
   - 8

@@ -1,0 +1,27 @@
+{% set en = lang == "en" %}
+{% set prefix = "/en" if en else "" %}
+{% set locale = "en" if en else "ru" %}
+{% set catalog = collections.gribyEn if en else collections.griby %}
+{% set comparison = fieldComparisons | comparisonFor(page.fileSlug) %}
+{% if comparison %}
+  <section class="lookalikes" id="compare" aria-labelledby="comparison-title">
+    <h2 id="comparison-title">{{ 'Compare similar species' if en else 'Сравните похожие виды' }}</h2>
+    <p>{{ comparison[locale] }}</p>
+    <div class="lookalike-grid">
+      {% for ref in comparison.items %}
+        {% set entry = catalog | speciesBySlug(ref.slug) %}
+        {% set picture = collections.griby | fieldPhoto(ref) %}
+        {% set here = page.fileSlug == ref.slug %}
+        <article {% if here %}aria-current="true"{% endif %}>
+          <img src="{{ picture.image | webpThumb }}" alt="{{ entry.data.latin_name | escape }}" width="480" height="320" loading="lazy">
+          <div>
+            <span class="lookalike-label">{{ entry.data.status | statusLabel(lang) }}{% if here %} · {{ 'This page' if en else 'На этой странице' }}{% endif %}</span>
+            <h3>{% if here %}{{ entry.data.title }}{% else %}<a href="{{ entry.url | url }}">{{ entry.data.title }} ↗</a>{% endif %}</h3>
+            <p>{{ ref[locale] }}</p>
+            <a class="photo-credit" data-pagefind-ignore href="{{ picture.source_url | escape }}">{{ picture.author | photoCredit(lang) | escape }} · {{ picture.license }}</a>
+          </div>
+        </article>
+      {% endfor %}
+    </div>
+  </section>
+{% endif %}

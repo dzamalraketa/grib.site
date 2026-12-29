@@ -1,6 +1,7 @@
 ---
 layout: layouts/mushroom.njk
 title: Рыжик
+aliases: [рыжики]
 latin_name: Lactarius deliciosus
 slug: ryzhik
 status: edible
@@ -29,7 +30,7 @@ summary: >-
   выделяет оранжево-красный млечный сок. Считается лучшим грибом для засолки и
   жарки.
 image: /assets/img/mushrooms/ryzhik.jpg
-image_author: неизвестен
+image_author: Eric Steinert
 image_license: CC BY-SA 3.0
 image_source_url: 'https://commons.wikimedia.org/wiki/File:Lactarius%20deliciosus.jpg'
 ---

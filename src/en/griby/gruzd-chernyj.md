@@ -23,6 +23,7 @@ tags:
   - mycorrhizal
 habitat: 'Damp birch and mixed woods, bog edges, moss.'
 season: 'July–October'
+image_alt: Dark olive caps and pale gills of the ugly milkcap
 sources:
   - title: 'Wikipedia: Lactarius turpis (includes L. necator)'
     url: 'https://en.wikipedia.org/wiki/Lactarius_turpis'

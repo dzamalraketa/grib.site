@@ -1,0 +1,53 @@
+{% set en = lang == "en" %}
+{% set articles = collections.statiEn if en else collections.stati %}
+<header class="page-header">
+  <h1 class="page-header__title">{{ title }}</h1>
+  <p class="page-header__lead">{{ description }}</p>
+</header>
+{% include "partials/field-stories.njk" %}
+<section aria-labelledby="archive">
+  <header class="article-list-head">
+    <h2 id="archive">{{ "All articles" if en else "Все статьи" }} <span id="article-count" aria-live="polite">({{ articles.length }})</span></h2>
+    <label class="article-search" hidden>
+      <input type="search" aria-controls="articles" aria-label="{{ 'Search articles' if en else 'Поиск по статьям' }}" placeholder="{{ 'Search by topic or title' if en else 'Найти по теме или названию' }}">
+    </label>
+  </header>
+  <p id="no-articles" hidden>{{ "No matches. Try a shorter query." if en else "Совпадений нет. Попробуйте сократить запрос." }}</p>
+  <ul class="article-archive" id="articles">
+    {% for item in articles %}
+      <li>
+        <div class="article-header__meta">
+          <time datetime="{{ item.date | isoDate }}">{{ item.date | dateFmt(lang) }}</time>
+          {% for tag in item.data.tags %}
+            {% if tag != "stati" and tag != "articles" %}<span>· {{ tag }}</span>{% endif %}
+          {% endfor %}
+        </div>
+        <h3><a href="{{ item.url | url }}">{{ item.data.title }}</a></h3>
+        <p>{{ item.data.summary or item.data.description }}</p>
+      </li>
+    {% endfor %}
+  </ul>
+  {% if not en %}<a href="{{ '/feed.xml' | url }}">Подписаться на RSS →</a>{% endif %}
+</section>
+<script>
+  (() => {
+    const input = document.querySelector('.article-search input');
+    const normalize = text => text.toLowerCase().replace(/ё/g, 'е');
+    const articles = Array.from(document.querySelectorAll('#articles li'), el => ({
+      el, text: normalize(el.textContent)
+    }));
+    function filter() {
+      const words = normalize(input.value.trim()).split(/\s+/);
+      let count = 0;
+      for (const {el, text} of articles) {
+        el.hidden = !words.every(word => text.includes(word));
+        if (!el.hidden) count++;
+      }
+      document.querySelector('#article-count').textContent = '(' + count + ')';
+      document.querySelector('#no-articles').hidden = count > 0;
+    }
+    input.parentElement.hidden = false;
+    input.addEventListener('input', filter);
+    window.addEventListener('pageshow', filter);
+  })();
+</script>

@@ -29,6 +29,10 @@ habitat: 'Rotting wood, stumps and mossy logs in coniferous and mixed forests.'
 season: 'August–November, the same time as honey fungi'
 image_alt: 'Funeral bell (Galerina marginata) — cluster of small brown mushrooms on a mossy stump'
 sources:
+  - title: 'Arizona Poison and Drug Information Center · Mushrooms (PDF)'
+    url: 'https://www.azpoison.org/sites/default/files/poisonology_mushrooms.pdf'
+  - title: 'Missouri Department of Conservation · Deadly Galerina'
+    url: 'https://mdc.mo.gov/discover-nature/field-guide/deadly-galerina'
   - title: >-
       Phylogenetic analysis of the distribution of deadly amatoxins among the
       little brown mushrooms of the genus Galerina (PLOS One, 2021)
@@ -65,4 +69,6 @@ summary: 'A small brown mushroom on rotting wood with amatoxins at death-cap lev
 | Spore print | white | rusty brown |
 | Flesh | firm, pleasant smell | weak, mealy odor |
 
-**Rule: any small brown mushroom on wood without a clearly visible honey-fungus ring is skipped.**
+The ring may disappear. Compare the gills and spore colour with [velvet shank](/en/griby/enoki/) as well. No single feature confirms that a mushroom is safe to eat.
+
+If someone may have eaten a poisonous mushroom, seek emergency medical advice immediately, even if they feel well.

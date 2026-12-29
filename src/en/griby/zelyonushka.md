@@ -9,7 +9,7 @@ date: 2025-10-05T00:00:00.000Z
 verification_date: 2025-10-05T00:00:00.000Z
 verified: true
 image: /assets/img/mushrooms/zelyonushka.jpg
-image_author: unknown
+image_author: Matthias Renner
 image_license: CC BY-SA 3.0
 image_source_url: 'https://commons.wikimedia.org/wiki/File:Tricholoma%20equestre.jpg'
 months:

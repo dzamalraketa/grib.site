@@ -1,6 +1,7 @@
 ---
 layout: layouts/mushroom.njk
 title: Опёнок летний
+aliases: [опята летние, летние опята, летний опёнок]
 latin_name: Kuehneromyces mutabilis
 slug: opyonok-letnij
 status: edible
@@ -30,7 +31,7 @@ summary: >-
   Пучки небольших медовых грибов на пнях с кольцом и чешуйчатой ножкой ниже
   кольца. Опасен в сборе из-за галерины окаймлённой.
 image: /assets/img/mushrooms/opyonok-letnij.jpg
-image_author: неизвестен
+image_author: Walter J. Pilsak
 image_license: CC BY-SA 3.0
 image_source_url: 'https://commons.wikimedia.org/wiki/File:Stockschwaemmchen.jpg'
 ---

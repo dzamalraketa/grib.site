@@ -2,14 +2,15 @@
 layout: layouts/mushroom.njk
 lang: en
 title: Chanterelle (golden chanterelle)
+aliases: [chanterelles, girolle]
 latin_name: Cantharellus cibarius
 status: edible
 ecology: mycorrhiza
 date: 2025-07-15T00:00:00.000Z
-verification_date: 2026-11-16T00:00:00.000Z
+verification_date: 2026-12-30
 verified: true
 image: /assets/img/mushrooms/lisichka.jpg
-image_author: unknown
+image_author: Strobilomyces
 image_license: CC BY-SA 3.0
 image_source_url: >-
   https://commons.wikimedia.org/wiki/File:Chanterelle%20Cantharellus%20cibarius.jpg
@@ -26,15 +27,15 @@ habitat: 'Coniferous and deciduous woods; mycorrhizal — grows from soil, never
 season: June–October
 image_alt: Chanterelle (Cantharellus cibarius) — egg-yellow funnel with blunt ridges
 sources:
-  - title: 'Wikipedia: Cantharellus cibarius'
-    url: 'https://en.wikipedia.org/wiki/Cantharellus_cibarius'
-  - title: 'Mycologia: Revision of the Cantharellus cibarius complex'
-    url: 'https://www.mycologia.org'
-  - title: 'Russian Mycology: Cantharellus cibarius'
-    url: 'https://www.mushroom.su'
-summary: >-
-  The egg-yellow forest mushroom: blunt ridges instead of gills, apricot smell,
-  worm-resistant flesh. A reliable edible even for beginners.
+  - title: 'Woodland Trust · Chanterelle'
+    url: 'https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/fungi-and-lichens/chanterelle/'
+  - title: 'First Nature · Cantharellus cibarius'
+    url: 'https://www.first-nature.com/fungi/cantharellus-cibarius.php'
+  - title: 'MushroomExpert · Hygrophoropsis aurantiaca'
+    url: 'https://www.mushroomexpert.com/hygrophoropsis_aurantiaca.html'
+  - title: 'First Nature · Omphalotus olearius'
+    url: 'https://www.first-nature.com/fungi/omphalotus-olearius.php'
+summary: Blunt, branching folds run from the wavy yellow cap down the stem. Chanterelles form partnerships with tree roots.
 gallery:
   - image: /assets/img/mushrooms/gallery/lisichka-2.jpg
     alt: Chanterelle underside showing decurrent forked ridges
@@ -50,18 +51,18 @@ gallery:
     source_url: 'https://commons.wikimedia.org/wiki/File:Cantharellus_cibarius_1.jpg'
 ---
 
-## Identification
+## Look at the underside
 
-Egg-yellow funnel; the underside has **blunt, forked ridges** that run down the stem — not thin gills. Flesh dense, white inside, smells faintly of apricot. Famously worm-resistant.
+Follow a ridge towards the wavy edge of the cap. It often forks, and some ridges join their neighbours. They have rounded edges and are continuous with the firm flesh of the cap. Some fresh chanterelles have a faint apricot scent.
 
-## Edibility
+## Where the chanterelle lives
 
-A top edible: fried, stewed, pickled. Rich in vitamin D precursors among mushrooms.
+Its mycelium forms [mycorrhiza](/en/stati/mikoriza/) with tree roots. Look on the ground under broadleaves such as oak and beech as well as conifers. The season varies with local rain and temperature.
 
-## How not to confuse it
+## Similar orange mushrooms
 
-| Feature | Chanterelle | [False chanterelle](/en/griby/lozhnaya-lisichka/) |
-|---|---|---|
-| Underside | blunt ridges | thin true gills |
-| Substrate | soil | rotting wood |
-| Flesh | dense, fruity | soft, no aroma |
+A [false chanterelle](/en/griby/lozhnaya-lisichka/) also has forked lines, but they are thin gills. The poisonous [olive jack-o’-lantern](/en/griby/omfalot-maslinovyj/) has true gills and can grow in clusters on buried wood. Check the shape of the ridges, the substrate and the whole fruiting body together.
+
+## In the kitchen
+
+Chanterelles are valued for their aroma and firm texture. In a pan of fresh chanterelles, watch the liquid that gathers around the mushrooms. Browning becomes easier once the excess moisture evaporates.

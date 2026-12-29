@@ -1,12 +1,12 @@
 ---
 layout: layouts/mushroom.njk
 lang: en
-title: 'Bitter bolete (bilious bolete)'
+title: Bitter bolete
 latin_name: Tylopilus felleus
-status: poisonous
+status: inedible
 ecology: mycorrhiza
 date: 2026-10-05T00:00:00.000Z
-verification_date: 2026-10-05T00:00:00.000Z
+verification_date: 2026-12-30
 verified: true
 image: /assets/img/mushrooms/zhelchnyj-grib.jpg
 image_author: Björn S...
@@ -20,7 +20,7 @@ months:
   - 9
   - 10
 tags:
-  - poisonous
+  - inedible
   - lookalike
   - boletes
 habitat: 'Coniferous and mixed forests on acidic soils; mycorrhiza with spruce, pine and beech.'
@@ -35,24 +35,23 @@ sources:
     url: 'https://www.wildfooduk.com/mushroom-guides/bitter-bolete/'
   - title: 'Wikipedia: Tylopilus felleus'
     url: 'https://en.wikipedia.org/wiki/Tylopilus_felleus'
-summary: 'The main porcini lookalike: same bolete silhouette, but pinkish tubes and unbearably bitter flesh. Not deadly — but a single cap ruins the whole pan.'
+summary: A brown-capped bolete with a dark net on its stem. Its pale pores turn pink as it matures. Inedible due to its intense bitterness.
 ---
 
-## Identification
+## Why the age of the mushroom matters
 
-Brown cap, thick stem with a dark brown net, tubes white → pink with age. The flesh is white and does not change color when cut — but tastes intensely bitter.
+A young bitter bolete can have almost white pores, just like a young [cep](/en/griby/borovik/). In mature specimens the pore surface develops a pink flush. The raised brown net on the stem is often easier to see in side light.
 
-## Why it is dangerous
+## Look at three features together
 
-Not deadly and causes no systemic poisoning, but the bitterness survives cooking: one cap in the pan makes the whole dish inedible. Some guides warn of gastrointestinal upset after large amounts.
-
-## How not to confuse with porcini
-
-| Feature | Porcini | Bitter bolete |
+| Feature | Bitter bolete | Cep |
 |---|---|---|
-| Tube surface | white → yellow-green, never pink | pink with age |
-| Net on stem | white, raised | dark brown |
-| Taste | mild | intensely bitter |
-| Flesh on cut | white | white, sometimes pinkish |
+| Mature pores | Pink | Yellowish to olive |
+| Net on the stem | Often dark brown | Typically pale near the cap |
+| Cut flesh | Can stay white | Stays white |
 
-Doubtful bolete → touch a fragment to the tongue and spit: bitterness decides.
+The flesh can look much the same in both species. Compare the pores and the pattern on the stem in daylight. A photo from above hides both features.
+
+## In the kitchen
+
+Field guides classify this species as inedible because of its intense bitterness, which persists after cooking.

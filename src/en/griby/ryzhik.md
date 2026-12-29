@@ -2,6 +2,7 @@
 layout: layouts/mushroom.njk
 lang: en
 title: 'Saffron milkcap'
+aliases: [saffron milk caps]
 latin_name: Lactarius deliciosus
 status: edible
 ecology: mycorrhiza
@@ -9,7 +10,7 @@ date: 2025-07-27T00:00:00.000Z
 verification_date: 2025-07-27T00:00:00.000Z
 verified: true
 image: /assets/img/mushrooms/ryzhik.jpg
-image_author: unknown
+image_author: Eric Steinert
 image_license: CC BY-SA 3.0
 image_source_url: 'https://commons.wikimedia.org/wiki/File:Lactarius%20deliciosus.jpg'
 months:

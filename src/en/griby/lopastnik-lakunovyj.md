@@ -34,10 +34,6 @@ summary: >-
   woodland elf, edible only conditionally and with a question mark over
   gyromitrin traces.
 ---
-image: /assets/img/mushrooms/lopastnik-lakunovyj.jpg
-image_author: Vavrin
-image_license: CC BY-SA 3.0
-image_source_url: 'https://commons.wikimedia.org/wiki/File:Helvella%20lacunosa%20I%20Sumava.jpg'
 
 ## Description
 

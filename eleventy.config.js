@@ -28,6 +28,34 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/robots.txt": "robots.txt" });
   eleventyConfig.addPassthroughCopy({ "src/c6038185ae24d92845b4bff322cf385b.txt": "c6038185ae24d92845b4bff322cf385b.txt" });
 
+  // Reuse the catalogue photo and its credit together for translations.
+  // Keep any language-specific alternative text and explicitly chosen photos.
+  const matter = require("gray-matter");
+  eleventyConfig.addPreprocessor("translated-species-photo", "md", (data) => {
+    if (data.image || !data.page.inputPath.includes("/en/griby/")) return;
+    const ru = matter.read(data.page.inputPath.replace("/en/griby/", "/griby/")).data;
+    if (ru.latin_name !== data.latin_name) throw new Error("Species mismatch: " + data.page.inputPath);
+    for (const key of ["image", "image_author", "image_license", "image_source_url"]) {
+      data[key] = ru[key];
+    }
+  });
+
+  // Keep names, attribution caveats and source links, omit import boilerplate.
+  eleventyConfig.addFilter("photoCredit", (credit, lang) => {
+    const en = lang === "en";
+    return (credit || "")
+      .replace(/^This image was created by user (.+?) at Mushroom Observer, a source for mycological images\..*$/, "$1 · Mushroom Observer")
+      .replace(/^No machine-readable author provided\. (.+?) assumed \(based on copyright claims\)\.$/, en ? "$1 (attributed)" : "$1 (предположительно)")
+      .replace(/^The original uploader was (.+?) at (German|English) Wikipedia\..*$/, (_, name) =>
+        (en ? "Uploaded by " : "Загрузил ") + name)
+      .replace(/^Photo by Archenzo\. Northern Apennine Mountains .+$/, "Archenzo");
+  });
+
+  eleventyConfig.addFilter("ccLink", license => {
+    const match = /^CC (BY(?:-SA)?) (\d\.\d)$/i.exec(license || "");
+    return match ? "https://creativecommons.org/licenses/" + match[1].toLowerCase() + "/" + match[2] + "/" : "";
+  });
+
   // ——— Коллекции ——————————————————————————————————————————————————
   // Виды грибов (карточки).
   eleventyConfig.addCollection("griby", (api) => {
@@ -101,15 +129,19 @@ module.exports = function (eleventyConfig) {
   });
 
   // ——— Сезонный календарь ————————————————————————————————————————
-  // Грибы, которые встречаются в любом из заданных месяцев (без круглогодичных).
-  eleventyConfig.addFilter("inMonths", (items, months) =>
-    (items || []).filter((i) => !i.data.year_round && Array.isArray(i.data.months) && i.data.months.some((m) => months.includes(m)))
+  // Сравнения и ссылки из ежемесячных наблюдений.
+  eleventyConfig.addFilter("comparisonFor", (groups, slug) =>
+    groups.find(group => group.items.some(ref => ref.slug === slug))
   );
+  eleventyConfig.addFilter("speciesBySlug", (species, slug) => {
+    const item = species.find(g => g.fileSlug === slug);
+    if (!item) throw new Error("Unknown species: " + slug);
+    return item;
+  });
   eleventyConfig.addFilter("withStatus", (items, statuses) => {
     const set = String(statuses).split(",");
     return (items || []).filter((i) => set.includes(i.data.status));
   });
-  eleventyConfig.addFilter("yearRound", (items) => (items || []).filter((i) => i.data.year_round));
 
   // ——— Фильтры ——————————————————————————————————————————————————
   // Есть ли URL в списке (для проверки существования перевода страницы).
@@ -257,6 +289,22 @@ module.exports = function (eleventyConfig) {
       if (text) items.push({ id: match[1], text });
     }
     return items.length >= minCount ? items : [];
+  });
+
+  const ruCardinal = new Intl.PluralRules("ru");
+  eleventyConfig.addFilter("ruCount", (n, one, few, many) =>
+    ({ one, few, many })[ruCardinal.select(n)] || many);
+
+  // Фотографии и авторство хранятся в исходных карточках видов.
+  eleventyConfig.addFilter("fieldPhoto", (catalog, ref) => {
+    const species = catalog.find(item => item.fileSlug === ref.slug).data;
+    if (ref.gallery != null) return species.gallery[ref.gallery];
+    return {
+      image: species.image,
+      author: species.image_author,
+      license: species.image_license,
+      source_url: species.image_source_url,
+    };
   });
 
   // Подбор до limit смежных статей по общим содержательным тегам и дате.

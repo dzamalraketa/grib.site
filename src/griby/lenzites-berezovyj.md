@@ -42,7 +42,7 @@ summary: >-
   настоящие жабры-пластинки — полипор, притворяющийся пластинчатым грибом.
   Берёзовый специалист.
 image: /assets/img/mushrooms/lenzites-berezovyj.jpg
-image_author: неизвестен
+image_author: Algirdas
 image_license: Public domain
 image_source_url: 'https://commons.wikimedia.org/wiki/File:Lenzites%20betulina.jpg'
 ---

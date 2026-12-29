@@ -34,10 +34,6 @@ summary: >-
   against the sky like a porcelain chandelier. The one edible mushroom that is
   easier to photograph than to pick.
 ---
-image: /assets/img/mushrooms/udemansiella-slizistaya.jpg
-image_author: Achim Lammerts (Syntaxys)
-image_license: CC BY-SA 4.0
-image_source_url: >-
 
 ## Description
 

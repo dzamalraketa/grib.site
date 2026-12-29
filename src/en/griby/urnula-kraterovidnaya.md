@@ -5,7 +5,7 @@ title: Devil's Urn (Urnula craterium)
 latin_name: Urnula craterium
 slug: urnula-kraterovidnaya
 status: inedible
-ecology: ground
+ecology: wood
 months:
   - 4
   - 5
@@ -15,9 +15,7 @@ tags:
   - spring
   - ascomycetes
   - cup-fungi
-habitat: >-
-  Broadleaf woods, soil near fallen logs and the root zone — often in
-  groups of black "cups" by trees.
+habitat: Decaying hardwood, often buried beneath leaf litter.
 season: April — June
 date: 2026-11-15T00:00:00.000Z
 verified: true
@@ -53,7 +51,7 @@ Inedible — the flesh is leathery and thin, of no culinary value; the value is 
 
 ## Ecology
 
-A saprotroph: soil near fallen logs, the root zone of broadleaf trees — an ascomycete that works the "decomposed" end of wood. One of spring's first fungi: fruiting April–June, often at the same spot for years.
+The cups grow on decaying wood. Buried branches can make them look as if they grow straight out of the soil.
 
 ## Lookalikes
 

@@ -1,0 +1,28 @@
+{% set en = lang == "en" %}
+{% set stories = collections.statiEn if en else collections.stati %}
+<section class="field-stories" aria-labelledby="field-title">
+  <header>
+    <h2 id="field-title">{{ "Fungi up close" if en else "Грибы крупным планом" }}</h2>
+    {% if page.fileSlug != 'stati' %}
+      <a href="{{ '/en/stati/' if en else '/stati/' }}">{{ "All articles" if en else "Все статьи" }} →</a>
+    {% endif %}
+  </header>
+  <div class="field-grid">
+    {% for key, photos in fieldNotes %}
+      {% for story in stories %}
+        {% if story.fileSlug == key %}
+          {% set cover = collections.griby | fieldPhoto(photos[0]) %}
+          <article>
+            <a class="field-story" href="{{ story.url | url }}">
+              <img src="{{ cover.image | webpThumb }}" srcset="{{ cover.image | webpSrcset }}" sizes="(max-width: 760px) 95vw, 360px" loading="lazy" alt="">
+              <span class="field-label">{{ story.data.feature }}</span>
+              <h3>{{ story.data.title }} <span aria-hidden="true">↗</span></h3>
+              <p>{{ story.data.summary }}</p>
+            </a>
+            <a class="field-credit" data-pagefind-ignore href="{{ cover.source_url | escape }}">{{ cover.author | photoCredit(lang) | escape }} · {{ cover.license }}</a>
+          </article>
+        {% endif %}
+      {% endfor %}
+    {% endfor %}
+  </div>
+</section>

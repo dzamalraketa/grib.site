@@ -34,10 +34,6 @@ summary: >-
   brittlegills and milk caps. A mushroom on a mushroom — the third tier of
   parasitism in our catalogue.
 ---
-image: /assets/img/mushrooms/asterofora-parazitnaya.jpg
-image_author: Matej Frančeškin
-image_license: CC BY 4.0
-image_source_url: >-
 
 ## Description
 

@@ -35,10 +35,6 @@ summary: >-
   telegraph poles. A scaly giant of timber destruction — handsome, indestructible
   and inedible.
 ---
-image: /assets/img/mushrooms/neolentinus-cheshujchatyj.jpg
-image_author: Paffka
-image_license: CC BY-SA 3.0
-image_source_url: 'https://commons.wikimedia.org/wiki/File:NeoLentinus%20lepideus.JPG'
 
 ## Description
 

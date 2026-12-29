@@ -1,0 +1,79 @@
+{% set en = lang == 'en' %}
+{% set locale = 'en' if en else 'ru' %}
+{% set prefix = '/en' if en else '' %}
+{% set species = collections.gribyEn if en else collections.griby %}
+{% set groups = ['edible','conditional','inedible','medicinal','poisonous'] %}
+{% set labels = ['Edible','Conditionally edible','Inedible','Medicinal','Poisonous'] if en else ['Съедобные','Условно-съедобные','Несъедобные','Лечебные','Ядовитые'] %}
+<header class="calendar-intro">
+  <h1>{{ 'Mushroom calendar' if en else 'Календарь грибника' }}</h1>
+  <p>{{ 'Plan a walk by month. These are approximate times to see each fungus. Local climate, weather and habitat all matter.' if en else 'Какие грибы можно встретить в разные месяцы и где их искать. Сроки ориентировочные и зависят от региона, погоды и места обитания.' }}</p>
+</header>
+<section class="calendar-panel" aria-label="{{ 'Choose a month' if en else 'Выбор месяца' }}" hidden>
+  <div class="calendar-controls">
+    <div class="calendar-heading">
+      <h2 id="calendar-selection"></h2>
+      <button type="button" data-today>{{ 'This month' if en else 'Сейчас' }}</button>
+    </div>
+    <div class="calendar-months" role="group" aria-label="{{ 'Month' if en else 'Месяц' }}">
+      {% for month in fieldCalendar %}
+        <button type="button" data-period="{{ loop.index }}" aria-label="{{ month[locale][0] }}">{{ month[locale][1] }}</button>
+      {% endfor %}
+    </div>
+    <div class="calendar-ranges">
+      <button type="button" data-period="kruglyj-god">{{ 'Year-round species' if en else 'Встречаются круглый год' }}</button>
+      <button type="button" data-period="all">{{ 'All species' if en else 'Все виды' }}</button>
+    </div>
+  </div>
+  {% for month in fieldCalendar %}
+    {% set note = month[locale] %}
+    {% set g = species | speciesBySlug(month.slug) %}
+    <div class="calendar-feature" data-note="{{ loop.index }}" hidden>
+      <a href="{{ g.url | url }}">
+        <img src="{{ g.data.image | webpThumb }}" alt="" width="480" height="320" loading="lazy">
+        <div>
+          <span>{{ 'Look closer' if en else 'Что заметить' }}</span>
+          <h3>{{ note[2] }}</h3>
+          <p>{{ note[3] }}</p>
+          <strong>{{ g.data.latin_name }} ↗</strong>
+        </div>
+      </a>
+    </div>
+  {% endfor %}
+  <div class="calendar-feature calendar-guide" data-note="guide" hidden>
+    <a href="{{ prefix }}/stati/zhizn-upavshego-dereva/">
+      <img src="/assets/img/mushrooms/trametes-versicolor-480.webp" alt="" loading="lazy">
+      <div><span>{{ 'Field notes' if en else 'Наблюдения в лесу' }}</span>
+      <h3>{{ 'Follow a fallen tree' if en else 'Жизнь упавшего дерева' }}</h3>
+      <p>{{ 'Return to a log in different seasons. Which brackets stay in place? Which only appear after rain?' if en else 'Навещайте один ствол в разное время года. Какие трутовики видны и зимой, а какие появляются после дождей?' }}</p>
+      <strong>{{ 'Read the story' if en else 'Читать статью' }} ↗</strong></div>
+    </a>
+  </div>
+  {% for period in periods %}
+    <span hidden data-legacy="{{ period.id }}" data-months="{{ period.months | join(',') }}">{{ i18n.en.periods[loop.index0].title if en else period.title }}</span>
+  {% endfor %}
+</section>
+<div class="calendar-toolbar">
+  <h2 aria-live="polite" aria-atomic="true">{{ 'Species' if en else 'Виды' }} <span id="calendar-total">{{ species.length }}</span></h2>
+  <label hidden>{{ 'Filter' if en else 'Показать' }}
+    <select id="calendar-filter">
+      <option value="all">{{ 'All categories' if en else 'Все категории' }}</option>
+      {% for group in groups %}<option value="{{ group }}">{{ labels[loop.index0] }}</option>{% endfor %}
+    </select>
+  </label>
+</div>
+<div class="calendar-results">
+{% for status in groups %}
+  {% set items = species | withStatus(status) %}
+  <section data-group="{{ status }}">
+    <h3>{{ labels[loop.index0] }} <span>{{ items.length }}</span></h3>
+    <div class="season-grid">
+      {% for item in items %}{% include "partials/season-chip.njk" %}{% endfor %}
+    </div>
+  </section>
+{% endfor %}
+</div>
+<p class="season-empty" hidden>{{ 'No matches for these dates. Try another category.' if en else 'Для этих дат в категории пока нет видов. Выберите другую категорию.' }}</p>
+<p class="season-foot">{{ 'Season and habitat alone cannot identify a mushroom.' if en else 'Сезон и место находки помогают сузить поиск. Для определения вида сравните несколько признаков.' }}
+<a href="{{ prefix }}/stati/pod-shlyapkoy/">{{ 'Try the photo quiz' if en else 'Пройти фототест по шляпкам' }} →</a> ·
+<a href="{{ prefix }}/stati/sezonnyj-kalendar-gribnika/">{{ 'Read the seasonal guide' if en else 'Подробнее о сезонах' }} →</a></p>
+<script src="/assets/js/season.js?v={{ site.version }}" defer></script>

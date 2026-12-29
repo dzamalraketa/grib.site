@@ -36,35 +36,29 @@ wide: true
 {% if lang == "en" %}
   {% set R = {
     "fullPaperAria": "Links to the full research text",
-    "fullPaperTitle": "📄 Where to read the full paper",
+    "fullPaperTitle": "Research links",
     "originalArticle": "Original article",
-    "pubmedNote": "abstract and full-text links",
-    "linkN": "Link №1",
     "metaAria": "Research summary",
     "mushroom": "Species / object",
     "design": "Design",
     "date": "Date",
     "source": "Source",
-    "allLinks": "All links",
     "backToCatalog": "← Back to the research catalog",
-    "openOriginal": "📄 Open the original paper →",
+    "openOriginal": "Open the original paper →",
     "catalogUrl": "/en/issledovaniya/"
   } %}
 {% else %}
   {% set R = {
     "fullPaperAria": "Ссылки на полный текст исследования",
-    "fullPaperTitle": "📄 Где почитать исследование целиком",
+    "fullPaperTitle": "Ссылки на публикацию",
     "originalArticle": "Оригинальная статья",
-    "pubmedNote": "аннотация и ссылки на полный текст",
-    "linkN": "Ссылка №1",
     "metaAria": "Сводная информация об исследовании",
     "mushroom": "Гриб / объект",
     "design": "Дизайн",
     "date": "Дата",
     "source": "Источник",
-    "allLinks": "Все ссылки",
     "backToCatalog": "← Вернуться к каталогу исследований",
-    "openOriginal": "📄 Открыть оригинал исследования →",
+    "openOriginal": "Открыть оригинал исследования →",
     "catalogUrl": "/issledovaniya/"
   } %}
 {% endif %}
@@ -85,7 +79,7 @@ wide: true
           <span class="card--research__cat-label">{{ category_label }}</span>
         </span>
       {% endif %}
-      {% if year %}<span aria-hidden="true">·</span><span>{{ year }}{{ "" if lang == "en" else " г." }}</span>{% endif %}
+
     </div>
     <h1 class="article-header__title">{{ title }}</h1>
     {% if summary %}<p class="article-header__summary">{{ summary }}</p>{% endif %}
@@ -100,29 +94,13 @@ wide: true
             </a>
           </li>
         {% endif %}
-        {% if sources and sources.length > 0 %}
-          {% for src in sources %}
-            {% if src.url and src.url.indexOf("pubmed") > -1 %}
-              <li>
-                <a href="{{ src.url }}" rel="noopener noreferrer" target="_blank">
-                  <strong>PubMed</strong> — {{ R.pubmedNote }}
-                </a>
-              </li>
-            {% elif src.url and src.url.indexOf("doi") > -1 %}
-              <li>
-                <a href="{{ src.url }}" rel="noopener noreferrer" target="_blank">
-                  <strong>DOI</strong> — {{ src.title | truncate(60, true, "…") }}
-                </a>
-              </li>
-            {% elif src.url and loop.index == 1 %}
-              <li>
-                <a href="{{ src.url }}" rel="noopener noreferrer" target="_blank">
-                  <strong>{{ R.linkN }}</strong> — {{ src.title | truncate(60, true, "…") }}
-                </a>
-              </li>
-            {% endif %}
-          {% endfor %}
-        {% endif %}
+        {% set seen = [source_url] %}
+        {% for src in sources %}
+          {% if src.url and src.url not in seen %}
+            {% set _ = seen.push(src.url) %}
+            <li><a href="{{ src.url | escape }}" rel="noopener noreferrer" target="_blank">{{ src.title or src.url }}</a></li>
+          {% endif %}
+        {% endfor %}
       </ul>
     </div>
   </header>
@@ -136,23 +114,8 @@ wide: true
       <dl>
         {% if mushroom %}<dt>{{ R.mushroom }}</dt><dd>{{ mushroom }}</dd>{% endif %}
         {% if design %}<dt>{{ R.design }}</dt><dd>{{ design }}</dd>{% endif %}
-        {% if date %}<dt>{{ R.date }}</dt><dd><time datetime="{{ date | isoDate }}">{{ date | dateFmt(lang) }}{% if lang != "en" %}, {{ year }} г.{% endif %}</time></dd>{% endif %}
-        <dt>{{ R.source }}</dt>
-        <dd>
-          <a href="{{ source_url }}" rel="noopener noreferrer" target="_blank">{{ source_name }}</a>
-        </dd>
-        {% if sources and sources.length > 0 %}
-          <dt>{{ R.allLinks }}</dt>
-          <dd>
-            <ol class="research-meta__sources">
-              {% for src in sources %}
-                <li>
-                  {% if src.url %}<a href="{{ src.url }}" rel="noopener noreferrer" target="_blank">{{ src.title | truncate(70, true, "…") }}</a>{% else %}{{ src.title | truncate(70, true, "…") }}{% endif %}
-                </li>
-              {% endfor %}
-            </ol>
-          </dd>
-        {% endif %}
+        {% if date %}<dt>{{ R.date }}</dt><dd><time datetime="{{ date | isoDate }}">{{ date | dateFmt(lang) }}</time></dd>{% endif %}
+        {% if source_name %}<dt>{{ R.source }}</dt><dd>{{ source_name }}</dd>{% endif %}
       </dl>
     </aside>
 
@@ -163,7 +126,7 @@ wide: true
     </div>
   </div>
 
-  {% include "partials/sources-block.njk" %}
+
 
   <div class="research-page__cta">
     <a class="btn" href="{{ R.catalogUrl | url }}">{{ R.backToCatalog }}</a>

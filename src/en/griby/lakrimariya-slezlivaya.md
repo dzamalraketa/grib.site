@@ -35,10 +35,6 @@ summary: >-
   tears drawn from air humidity. The only mushroom that weeps its own
   droplets.
 ---
-image: /assets/img/mushrooms/lakrimariya-slezlivaya.jpg
-image_author: 'User:Strobilomyces'
-image_license: CC BY-SA 3.0
-image_source_url: >-
 
 ## Description
 

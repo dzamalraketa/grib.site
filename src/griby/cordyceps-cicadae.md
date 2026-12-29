@@ -18,11 +18,18 @@ season: 'Плодоношение — лето; мицелий доступен 
 date: 2025-10-04T00:00:00.000Z
 verified: true
 verification_date: 2025-10-04T00:00:00.000Z
+image: /assets/img/mushrooms/cordyceps-cicadae.jpg
+image_author: Zeng W. B. et al. (2014), Fig. 1
+image_source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6271799/figure/molecules-19-06123-f001/
+image_license: CC BY 3.0
+image_alt: Кордицепс цикады на нимфе и белые ветвящиеся выросты над почвой
 sources:
+  - title: 'Zeng et al. · Distribution of Nucleosides in Populations of Cordyceps cicadae'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/24830714/'
   - title: 'Wikipedia: Cordyceps cicadae'
     url: 'https://en.wikipedia.org/wiki/Cordyceps_cicadae'
-  - title: 'PubMed: Cordyceps cicadae trial'
-    url: 'https://pubmed.ncbi.nlm.nih.gov/?term=cordyceps+cicadae+trial'
+  - title: 'Safety Assessment of HEA-Enriched Cordyceps cicadae Mycelium'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/32702252/'
   - title: 'Research advances of Cordyceps cicadae (Acta Agriculturae Zhejiangensis, обзор)'
     url: 'http://www.zjnyxb.cn/EN/10.3969/j.issn.1004-1524.20220072'
   - title: 'The Genus Cordyceps Sensu Lato: chemical constituents and biological activities (Life 2025)'

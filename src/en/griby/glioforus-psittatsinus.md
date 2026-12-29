@@ -34,10 +34,6 @@ summary: >-
   then turns yellow. Green not as a warning — but as chameleonism: youthful
   emerald matures into ochre.
 ---
-image: /assets/img/mushrooms/glioforus-psittatsinus.jpg
-image_author: Alan Rockefeller
-image_license: CC BY 4.0
-image_source_url: >-
 
 ## Description
 

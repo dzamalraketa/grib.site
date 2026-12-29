@@ -77,6 +77,9 @@ og_type: "article"
     {{ content | safe }}
   </div>
 
+  {% if fieldNotes[page.fileSlug][0].answer %}
+    <script src="{{ '/assets/js/field-quiz.js' | url }}?v={{ site.version }}" defer></script>
+  {% endif %}
   {% include "partials/sources-block.njk" %}
 
   {% set articleCollection = collections.statiEn if lang == "en" else collections.stati %}

@@ -26,68 +26,69 @@ permalink: "/en/griby/"
 }
 </script>
 
-<header class="page-header">
-  <p class="page-header__eyebrow">Section</p>
-  <h1 class="page-header__title">Mushroom catalog</h1>
-  <p class="page-header__lead">
-    Edible, conditionally edible, poisonous and medicinal species:
-    description, habitat, season and sources. Filter by edibility, by
-    where the mushroom grows (on wood, with trees, in meadows), and by
-    notable features.
-  </p>
+<header class="catalog-intro">
+  <h1>Mushroom catalog</h1>
+  <p>Look up a name or narrow the list by habitat, edibility and other features.</p>
 </header>
 
 <section class="catalog-filters" aria-label="Catalog filters">
-  <div class="filter-group">
-    <p class="filter-group__title" id="fg-status">Edibility</p>
-    <div class="filters" role="group" aria-labelledby="fg-status" data-filter-group="status">
-      <button type="button" class="filter-btn" data-value="all" aria-pressed="true">All <span class="filter-btn__count" data-count="all"></span></button>
-      <button type="button" class="filter-btn" data-value="edible" aria-pressed="false"><span class="filter-btn__stamp filter-btn__stamp--edible"></span>Edible <span class="filter-btn__count" data-count="edible"></span></button>
-      <button type="button" class="filter-btn" data-value="conditional" aria-pressed="false"><span class="filter-btn__stamp filter-btn__stamp--conditional"></span>Conditionally edible <span class="filter-btn__count" data-count="conditional"></span></button>
-      <button type="button" class="filter-btn" data-value="poisonous" aria-pressed="false"><span class="filter-btn__stamp filter-btn__stamp--poisonous"></span>Poisonous <span class="filter-btn__count" data-count="poisonous"></span></button>
-      <button type="button" class="filter-btn" data-value="medicinal" aria-pressed="false"><span class="filter-btn__stamp filter-btn__stamp--medicinal"></span>Medicinal <span class="filter-btn__count" data-count="medicinal"></span></button>
+  <label class="catalog-lookup" hidden>
+    <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15.5 15.5 5 5"/></svg>
+    <input type="search" id="species-name" aria-label="Common or scientific name" placeholder="Common or scientific name" aria-controls="catalog">
+  </label>
+  <details id="catalog-options">
+    <summary>Habitat, edibility and features</summary>
+    <div class="filter-group">
+      <p class="filter-group__title" id="fg-ecology">Where it grows</p>
+      <div class="filters" role="group" aria-labelledby="fg-ecology" data-filter-group="ecology">
+        <button type="button" class="filter-btn" data-value="all" aria-pressed="true">All <span class="filter-btn__count" data-count="all"></span></button>
+        <button type="button" class="filter-btn" data-value="wood" aria-pressed="false">Wood-decay <span class="filter-btn__count" data-count="wood"></span></button>
+        <button type="button" class="filter-btn" data-value="mycorrhiza" aria-pressed="false">With trees (mycorrhiza) <span class="filter-btn__count" data-count="mycorrhiza"></span></button>
+        <button type="button" class="filter-btn" data-value="soil" aria-pressed="false">Soil and meadows <span class="filter-btn__count" data-count="soil"></span></button>
+        <button type="button" class="filter-btn" data-value="insect" aria-pressed="false">On insects <span class="filter-btn__count" data-count="insect"></span></button>
+        <button type="button" class="filter-btn" data-value="underground" aria-pressed="false">Underground <span class="filter-btn__count" data-count="underground"></span></button>
+      </div>
     </div>
-  </div>
-
-  <div class="filter-group">
-    <p class="filter-group__title" id="fg-ecology">Where it grows</p>
-    <div class="filters" role="group" aria-labelledby="fg-ecology" data-filter-group="ecology">
-      <button type="button" class="filter-btn" data-value="all" aria-pressed="true">All <span class="filter-btn__count" data-count="all"></span></button>
-      <button type="button" class="filter-btn" data-value="wood" aria-pressed="false">Wood-decay <span class="filter-btn__count" data-count="wood"></span></button>
-      <button type="button" class="filter-btn" data-value="mycorrhiza" aria-pressed="false">With trees (mycorrhiza) <span class="filter-btn__count" data-count="mycorrhiza"></span></button>
-      <button type="button" class="filter-btn" data-value="soil" aria-pressed="false">Soil and meadows <span class="filter-btn__count" data-count="soil"></span></button>
-      <button type="button" class="filter-btn" data-value="insect" aria-pressed="false">On insects <span class="filter-btn__count" data-count="insect"></span></button>
-      <button type="button" class="filter-btn" data-value="underground" aria-pressed="false">Underground <span class="filter-btn__count" data-count="underground"></span></button>
+    <div class="filter-group">
+      <p class="filter-group__title" id="fg-status">Edibility</p>
+      <div class="filters" role="group" aria-labelledby="fg-status" data-filter-group="status">
+        <button type="button" class="filter-btn" data-value="all" aria-pressed="true">All <span class="filter-btn__count" data-count="all"></span></button>
+        <button type="button" class="filter-btn" data-value="edible" aria-pressed="false"><span class="filter-btn__stamp filter-btn__stamp--edible"></span>Edible <span class="filter-btn__count" data-count="edible"></span></button>
+        <button type="button" class="filter-btn" data-value="inedible" aria-pressed="false"><span class="filter-btn__stamp filter-btn__stamp--inedible"></span>Inedible <span class="filter-btn__count" data-count="inedible"></span></button>
+        <button type="button" class="filter-btn" data-value="conditional" aria-pressed="false"><span class="filter-btn__stamp filter-btn__stamp--conditional"></span>Conditionally edible <span class="filter-btn__count" data-count="conditional"></span></button>
+        <button type="button" class="filter-btn" data-value="poisonous" aria-pressed="false"><span class="filter-btn__stamp filter-btn__stamp--poisonous"></span>Poisonous <span class="filter-btn__count" data-count="poisonous"></span></button>
+        <button type="button" class="filter-btn" data-value="medicinal" aria-pressed="false"><span class="filter-btn__stamp filter-btn__stamp--medicinal"></span>Medicinal <span class="filter-btn__count" data-count="medicinal"></span></button>
+      </div>
     </div>
-  </div>
-
-  <div class="filter-group">
-    <p class="filter-group__title" id="fg-feature">Features</p>
-    <div class="filters" role="group" aria-labelledby="fg-feature" data-filter-group="feature">
-      <button type="button" class="filter-btn" data-value="all" aria-pressed="true">All <span class="filter-btn__count" data-count="all"></span></button>
-      <button type="button" class="filter-btn" data-value="gourmet" aria-pressed="false">Gourmet <span class="filter-btn__count" data-count="gourmet"></span></button>
-      <button type="button" class="filter-btn" data-value="cultivated" aria-pressed="false">Cultivated <span class="filter-btn__count" data-count="cultivated"></span></button>
-      <button type="button" class="filter-btn" data-value="pickling" aria-pressed="false">For pickling <span class="filter-btn__count" data-count="pickling"></span></button>
-      <button type="button" class="filter-btn" data-value="spring" aria-pressed="false">Spring <span class="filter-btn__count" data-count="spring"></span></button>
-      <button type="button" class="filter-btn" data-value="deadly" aria-pressed="false">Deadly <span class="filter-btn__count" data-count="deadly"></span></button>
-      <button type="button" class="filter-btn" data-value="lookalike" aria-pressed="false">Dangerous lookalikes <span class="filter-btn__count" data-count="lookalike"></span></button>
+    <div class="filter-group">
+      <p class="filter-group__title" id="fg-feature">Features</p>
+      <div class="filters" role="group" aria-labelledby="fg-feature" data-filter-group="feature">
+        <button type="button" class="filter-btn" data-value="all" aria-pressed="true">All <span class="filter-btn__count" data-count="all"></span></button>
+        <button type="button" class="filter-btn" data-value="gourmet" aria-pressed="false">Gourmet <span class="filter-btn__count" data-count="gourmet"></span></button>
+        <button type="button" class="filter-btn" data-value="cultivated" aria-pressed="false">Cultivated <span class="filter-btn__count" data-count="cultivated"></span></button>
+        <button type="button" class="filter-btn" data-value="pickling" aria-pressed="false">For pickling <span class="filter-btn__count" data-count="pickling"></span></button>
+        <button type="button" class="filter-btn" data-value="spring" aria-pressed="false">Spring <span class="filter-btn__count" data-count="spring"></span></button>
+        <button type="button" class="filter-btn" data-value="deadly" aria-pressed="false">Deadly <span class="filter-btn__count" data-count="deadly"></span></button>
+        <button type="button" class="filter-btn" data-value="lookalike" aria-pressed="false">Dangerous lookalikes <span class="filter-btn__count" data-count="lookalike"></span></button>
+      </div>
     </div>
+  </details>
+  <div class="catalog-results">
+    <p class="catalog-status" id="catalog-status" role="status" aria-live="polite"></p>
+    <button type="button" class="filter-reset" id="filter-reset" hidden>Reset filters</button>
   </div>
-
-  <p class="catalog-status" id="catalog-status" role="status" aria-live="polite"></p>
-  <button type="button" class="filter-reset" id="filter-reset" hidden>Reset filters</button>
 </section>
 
 <section id="catalog" class="card-grid" aria-live="polite">
   {% for item in collections.gribyEn %}
-    <article class="card card--mushroom" data-status="{{ item.data.status }}" data-ecology="{{ item.data.ecology }}" data-features="{{ item.data.tags | join('|') }}">
+    <article class="card card--mushroom" data-status="{{ item.data.status }}" data-ecology="{{ item.data.ecology }}" data-aliases="{{ (item.data.aliases or []) | join(' ') | escape }}" data-features="{{ item.data.tags | join('|') }}">
       <a class="card__media" href="{{ item.url | url }}" aria-hidden="true" tabindex="-1">
         {% if item.data.image %}
           {% set thumb = item.data.image | webpThumb %}
           {% set imgMeta = imageMetadata[item.data.image] %}
           <picture>
             {% if thumb %}<source srcset="{{ thumb | url }}" type="image/webp">{% endif %}
-            <img src="{{ item.data.image | url }}"{% if imgMeta %} width="{{ imgMeta.width }}" height="{{ imgMeta.height }}"{% endif %} alt="" loading="lazy" decoding="async">
+            <img src="{{ item.data.image | url }}"{% if imgMeta %} width="{{ imgMeta.width }}" height="{{ imgMeta.height }}"{% if imgMeta.height > imgMeta.width %} style="object-position:50% 28%"{% endif %}{% endif %} alt="" loading="lazy" decoding="async">
           </picture>
         {% else %}
           <img src="{{ '/assets/img/fallback-illustration.svg' | url }}" alt="" aria-hidden="true" loading="lazy">

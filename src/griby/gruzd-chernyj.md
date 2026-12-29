@@ -16,6 +16,11 @@ season: Июль — октябрь
 date: 2026-11-14
 verified: true
 verification_date: 2026-11-14
+image: /assets/img/mushrooms/gruzd-chernyj.jpg
+image_author: Eric Steinert
+image_source_url: https://commons.wikimedia.org/wiki/File:Lactarius_turpis_01.JPG
+image_license: CC BY-SA 3.0
+image_alt: Две тёмно-оливковые шляпки чёрного груздя и светлые пластинки на сломе
 sources:
   - title: 'Wikipedia: Lactarius turpis (включает L. necator)'
     url: 'https://en.wikipedia.org/wiki/Lactarius_turpis'

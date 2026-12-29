@@ -14,7 +14,7 @@ tags:
 habitat: >-
   Мёртвая и ослабленная древесина лиственных пород — берёзы, дуба, бука, ольхи,
   осины.
-season: 'Многолетний вид, плодовые тела можно встретить круглый год'
+season: Круглый год. Однолетние плодовые тела хорошо сохраняются зимой.
 image: /assets/img/mushrooms/trametes-versicolor.jpg
 image_alt: >-
   Веерообразное плодовое тело Trametes versicolor с концентрическими зонами
@@ -28,8 +28,8 @@ verification_date: 2025-02-12T00:00:00.000Z
 sources:
   - title: 'Wikipedia: Trametes versicolor'
     url: 'https://en.wikipedia.org/wiki/Trametes_versicolor'
-  - title: 'PubMed: Trametes versicolor and PSK/PSP'
-    url: 'https://pubmed.ncbi.nlm.nih.gov'
+  - title: 'Tramesan, a novel polysaccharide from Trametes versicolor'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/28829786/'
   - title: 'First Nature: Trametes versicolor'
     url: 'https://www.first-nature.com/fungi/trametes-versicolor.php'
   - title: 'MushroomExpert.Com (M. Kuo): Trametes versicolor'
@@ -47,7 +47,7 @@ summary: >-
 
 ## Среда обитания
 
-Сапротроф на мёртвой и ослабленной древесине лиственных пород — берёзы, дуба, бука, ольхи, осины. Широко распространён в умеренных лесах Северного полушария. Плодовые тела многолетние, часто встречаются на валежнике, пнях и сухостойных стволах круглый год.
+Сапротроф на мёртвой и ослабленной древесине лиственных пород — берёзы, дуба, бука, ольхи, осины. Широко распространён в умеренных лесах Северного полушария. Плодовые тела однолетние. На валежнике и пнях их можно встретить даже зимой.
 
 ## Что изучается
 

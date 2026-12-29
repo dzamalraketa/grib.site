@@ -1,0 +1,64 @@
+{% set en = lang == 'en' %}
+{% set prefix = '/en' if en else '' %}
+<section class="home-hero" aria-labelledby="home-title">
+  <picture class="home-hero__art">
+    <source srcset="/assets/img/forest-magic-hero-640.webp 640w, /assets/img/forest-magic-hero-1024.webp 1024w, /assets/img/forest-magic-hero.webp 1600w" sizes="(max-width: 700px) 100vw, (max-width: 1200px) 96vw, 1140px" type="image/webp">
+    <img src="/assets/img/forest-magic-hero.jpg" width="1600" height="900" alt="" fetchpriority="high" decoding="async">
+  </picture>
+  <div class="home-hero__copy">
+    <p class="home-hero__eyebrow">{{ 'An illustrated field guide' if en else 'Иллюстрированная энциклопедия' }}</p>
+    <h1 id="home-title">{{ 'Mushroom World' if en else 'Мир грибов' }}</h1>
+    <p class="home-hero__lead">{{ 'Explore familiar caps, hidden networks and the fungi that light up a forest at night.' if en else 'От знакомых шляпок до грибницы, которая светится в темноте. Узнайте, как живут грибы и что они дают лесу и человеку.' }}</p>
+    <form class="home-lookup" action="{{ prefix }}/poisk/" role="search">
+      <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15.5 15.5 5 5"/></svg>
+      <input name="q" type="search" aria-label="{{ 'Search the site' if en else 'Поиск по сайту' }}" placeholder="{{ 'Find a mushroom or topic' if en else 'Гриб, статья или тема' }}" required>
+      <button>{{ 'Search' if en else 'Найти' }}</button>
+    </form>
+    <nav class="home-shortcuts" aria-label="{{ 'Explore' if en else 'С чего начать' }}">
+      <a href="{{ prefix }}/griby/">{{ 'Species catalog' if en else 'Каталог грибов' }} <span aria-hidden="true">↗</span></a>
+      <a href="{{ prefix }}/sezon/">{{ 'Seasonal guide' if en else 'Календарь грибника' }} <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+</section>
+
+<nav class="home-directory" aria-label="{{ 'Explore the site' if en else 'Разделы сайта' }}">
+  {% set sections = [
+    {url:'griby', count:collections.gribyEn.length if en else collections.griby.length, label:'species' if en else collections.griby.length | ruCount('вид гриба','вида грибов','видов грибов'), icon:'M3 14C3 8 9 4 16 4s13 4 13 10c0 4-26 4-26 0ZM13 17l-2 8c-1 4 11 4 10 0l-2-8M9 11l2-2M20 9l2 2'},
+    {url:'stati',count:collections.statiEn.length if en else collections.stati.length,label:'articles' if en else collections.stati.length | ruCount('статья','статьи','статей'),icon:'M16 9Q10 4 3 6v19q7-2 13 2 6-4 13-2V6Q22 4 16 9v18M7 12l5 1M7 17l5 1M25 12l-5 1M25 17l-5 1'},
+    {url:'issledovaniya',count:collections.issledovaniyaEn.length if en else collections.issledovaniya.length,label:'studies' if en else collections.issledovaniya.length | ruCount('исследование','исследования','исследований'),icon:'M12 4h8m-6 0v10L6 25q-2 3 2 3h16q4 0 2-3l-8-11V4M10 20q4-2 6 0t6 0M15 24h.1'},
+    {url:'temy',count:collections.temyEn.length if en else collections.temy.length,label:'topics' if en else collections.temy.length | ruCount('тема','темы','тем'),icon:'M5 27 22 10M10 22C2 7 18 8 27 4c0 15-6 23-17 18ZM14 18v-5M18 14h5'}
+  ] %}
+  {% for section in sections %}
+    <a href="{{ prefix }}/{{ section.url }}/">
+      <svg viewBox="0 0 32 32" width="35" height="35" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="{{ section.icon }}"/></svg>
+      <strong>{{ section.count }}</strong> {{ section.label }}
+    </a>
+  {% endfor %}
+</nav>
+
+{% include "partials/field-stories.njk" %}
+
+<section class="habitats" aria-labelledby="species">
+  <header>
+    <h2 id="species">{{ 'Where did you find it?' if en else 'Где вы встретили гриб?' }}</h2>
+    <a href="{{ prefix }}/griby/">{{ 'Full catalog' if en else 'Весь каталог' }} →</a>
+  </header>
+  {% set habitats = [
+    {id:'mycorrhiza',slug:'borovik',name:'With trees' if en else 'Рядом с деревьями'},
+    {id:'wood',slug:'veshenka',name:'On wood' if en else 'На древесине'},
+    {id:'soil',slug:'shampinon-lugovoj',name:'On soil or grass' if en else 'На почве и лугах'},
+    {id:'underground',slug:'tryufel-chernyj',name:'Underground' if en else 'Под землёй'}
+  ] %}
+  <div class="habitat-grid">
+    {% for habitat in habitats %}
+      {% set photo = collections.griby | fieldPhoto(habitat) %}
+      <article>
+      <a class="habitat-link" href="{{ prefix }}/griby/?ecology={{ habitat.id }}">
+        <img src="{{ photo.image | webpThumb }}" alt="" loading="lazy" width="480" height="360">
+        <span>{{ habitat.name }} ↗</span>
+      </a>
+      <a class="field-credit" data-pagefind-ignore href="{{ photo.source_url | escape }}">{{ photo.author | escape }} · {{ photo.license }}</a>
+      </article>
+    {% endfor %}
+  </div>
+</section>

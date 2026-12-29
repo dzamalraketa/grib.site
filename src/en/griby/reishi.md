@@ -5,7 +5,7 @@ title: 'Reishi (lingzhi, lacquered polypore)'
 latin_name: Ganoderma lucidum
 status: medicinal
 ecology: wood
-year_round: true
+months: [6, 7, 8, 9, 10, 11]
 date: 2025-07-15T00:00:00.000Z
 verification_date: 2026-11-16T00:00:00.000Z
 verified: true
@@ -36,13 +36,13 @@ tags:
   - wood-decay
   - immunity
 habitat: 'Base of hardwoods and stumps; cultivated at scale.'
-season: 'Summer–autumn; year-round in culture'
+season: Summer and autumn. Annual brackets can remain on wood for several months.
 image_alt: 'Reishi (Ganoderma lucidum) — lacquered red-brown stem and glossy cap with white growing margin'
 sources:
   - title: 'Wikipedia: Ganoderma lucidum'
     url: 'https://en.wikipedia.org/wiki/Ganoderma_lucidum'
-  - title: 'PubMed: Immunomodulatory effects of Ganoderma lucidum'
-    url: 'https://pubmed.ncbi.nlm.nih.gov'
+  - title: 'Immunomodulating Effect of Ganoderma (Lingzhi) and Possible Mechanism'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/31777013/'
   - title: 'First Nature: Ganoderma lucidum'
     url: 'https://www.first-nature.com/fungi/ganoderma-lucidum.php'
   - title: 'MSKCC About Herbs: Reishi Mushroom'

@@ -14,6 +14,7 @@ const CONTENT_DIRS = [
   path.join(__dirname, "..", "src", "griby"),
   path.join(__dirname, "..", "src", "en", "griby"),
   path.join(__dirname, "..", "src", "stati"),
+  path.join(__dirname, "..", "src", "en", "stati"),
   // src/issledovaniya — карточки исследований, не проходят verified-проверку.
 ];
 

@@ -1,6 +1,7 @@
 ---
 layout: layouts/mushroom.njk
 title: Опёнок осенний
+aliases: [опята осенние, осенние опята, осенний опёнок]
 latin_name: Armillaria mellea
 slug: openyosenniy
 status: conditional
@@ -24,8 +25,8 @@ verification_date: 2025-07-20T00:00:00.000Z
 sources:
   - title: 'Wikipedia: Armillaria mellea'
     url: 'https://en.wikipedia.org/wiki/Armillaria_mellea'
-  - title: 'Forest Pathology: Armillaria species'
-    url: 'https://www.fs.usda.gov'
+  - title: 'USDA Forest Service · Root Diseases in Coniferous Forests (PDF)'
+    url: 'https://www.fs.usda.gov/rm/pubs/rmrs_gtr141.pdf#page=16'
   - title: 'First Nature: Armillaria mellea'
     url: 'https://www.first-nature.com/fungi/armillaria-mellea.php'
   - title: 'MushroomExpert.Com (M. Kuo): Armillaria mellea'

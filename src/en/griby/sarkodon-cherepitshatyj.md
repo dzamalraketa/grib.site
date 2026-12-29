@@ -32,10 +32,6 @@ summary: >-
   The "scaly hedgehog": a big brown shingled cap on a stout stem, with tooth-like
   spines underneath. Too bitter to eat — but yields a superb blue-green wool dye.
 ---
-image: /assets/img/mushrooms/sarkodon-cherepitshatyj.jpg
-image_author: Holger Krisp
-image_license: CC BY 3.0
-image_source_url: 'https://commons.wikimedia.org/wiki/File:Habichtspilz-Sarcodon-imbricatus.jpg'
 
 ## Description
 

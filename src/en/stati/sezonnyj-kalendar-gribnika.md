@@ -25,6 +25,8 @@ sources:
 
 The dates in this article are **guideposts for the temperate zone**: the real start depends on the year, temperature and rainfall — a 2–3 week shift is normal. The periods come from the "season" fields of our catalog cards. No table replaces the skill of identifying a mushroom: **the rule "not sure — don't take it" always applies.**
 
+[Open the interactive calendar](/en/sezon/) to browse photos and habitats by month.
+
 ## Spring: April–May
 
 | Mushroom | Status | What matters |
@@ -68,7 +70,7 @@ Separately on honey fungi: in a 25-year series of poison-center calls in Wiscons
 
 ## Late autumn and winter: November–March
 
-[Oyster mushroom](/en/griby/veshenka/) keeps growing until December and, in mild winters, until spring. During thaws you can also find [winter honey fungus (enoki)](/en/griby/enoki/) — the wild form differs from the white cultivated "needle" one.
+[Oyster mushroom](/en/griby/veshenka/) keeps growing until December and, in mild winters, until spring. During thaws you can also find [velvet shank](/en/griby/enoki/) (*Flammulina velutipes*). The slender white enoki sold in grocery stores usually belong to a closely related species, *Flammulina filiformis*.
 
 Cultivated forms are available year-round: [button mushroom](/en/griby/shampinon/), [shiitake](/en/griby/shiitake/), [tremella](/en/griby/tremella/). Medicinal species such as [reishi](/en/griby/reishi/) and [chaga](/en/griby/chaga/) have no strict picking season, but their use is a separate safety topic (see the [drug-interaction map](/en/stati/gribnye-dobavki-vzaimodejstviya/)).
 

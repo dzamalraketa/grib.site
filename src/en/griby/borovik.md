@@ -2,6 +2,7 @@
 layout: layouts/mushroom.njk
 lang: en
 title: Porcini (king bolete)
+aliases: [porcini, ceps, penny bun, king bolete]
 latin_name: Boletus edulis
 status: edible
 ecology: mycorrhiza
@@ -26,6 +27,10 @@ habitat: 'Coniferous and mixed forests; mycorrhiza with spruce, pine, oak and be
 season: June–October
 image_alt: 'Porcini (Boletus edulis) — brown cap, thick stem with white net'
 sources:
+  - title: 'First Nature · Rubroboletus satanas'
+    url: 'https://www.first-nature.com/fungi/rubroboletus-satanas.php'
+  - title: 'First Nature · Tylopilus felleus'
+    url: 'https://www.first-nature.com/fungi/tylopilus-felleus.php'
   - title: 'Wikipedia: Boletus edulis'
     url: 'https://en.wikipedia.org/wiki/Boletus_edulis'
   - title: 'Funghi: Boletus edulis — edibility, ecology'
@@ -58,7 +63,6 @@ Brown convex cap, thick stem with a white raised net, tubes white → olive with
 
 A benchmark edible: fresh, dried, pickled, frozen. The broth and dried porcini aroma are signature. High in protein for a mushroom and widely studied nutritionally.
 
-## In practice
+## Comparing boletes
 
-- Check the tube surface: pinkish → it's the [bitter bolete](/en/griby/zhelchnyj-grib/); red pores + blue staining → [Satan's bolete](/en/griby/satanskij-grib/).
-- Wormy stems are trimmed; for drying, caps are sliced without washing.
+Check the pore surface and the stem together. A mature [bitter bolete](/en/griby/zhelchnyj-grib/) has pinkish pores and a brown net on the stem. The flesh can stay white in both species. A [devil’s bolete](/en/griby/satanskij-grib/) typically has a pale cap, a stout reddish stem and pores that turn orange to red with age. Pore colour alone cannot establish the species.

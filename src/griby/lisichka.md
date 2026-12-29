@@ -1,6 +1,7 @@
 ---
 layout: layouts/mushroom.njk
 title: Лисичка обыкновенная
+aliases: [лисички, лисичка настоящая]
 latin_name: Cantharellus cibarius
 slug: lisichka
 status: edible
@@ -21,23 +22,23 @@ habitat: >-
 season: 'Июнь — октябрь, пик — июль–август'
 image: /assets/img/mushrooms/lisichka.jpg
 image_alt: Лисичка обыкновенная (Cantharellus cibarius) в еловом лесу
-image_author: неизвестен
+image_author: Strobilomyces
 image_license: CC BY-SA 3.0
 image_source_url: >-
   https://commons.wikimedia.org/wiki/File:Chanterelle%20Cantharellus%20cibarius.jpg
 date: 2025-07-15T00:00:00.000Z
 verified: true
-verification_date: 2026-11-16T00:00:00.000Z
+verification_date: 2026-12-30
 sources:
-  - title: 'Wikipedia: Cantharellus cibarius'
-    url: 'https://en.wikipedia.org/wiki/Cantharellus_cibarius'
-  - title: 'Mycologia: Revision of the Cantharellus cibarius complex'
-    url: 'https://www.mycologia.org'
-  - title: 'Российская микология: Cantharellus cibarius'
-    url: 'https://www.mushroom.su'
-summary: >-
-  Один из самых известных съедобных грибов. Шляпка воронковидная, яично-жёлтая;
-  мякоть плотная, с фруктовым запахом.
+  - title: 'Woodland Trust · Chanterelle'
+    url: 'https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/fungi-and-lichens/chanterelle/'
+  - title: 'First Nature · Cantharellus cibarius'
+    url: 'https://www.first-nature.com/fungi/cantharellus-cibarius.php'
+  - title: 'MushroomExpert · Hygrophoropsis aurantiaca'
+    url: 'https://www.mushroomexpert.com/hygrophoropsis_aurantiaca.html'
+  - title: 'First Nature · Omphalotus olearius'
+    url: 'https://www.first-nature.com/fungi/omphalotus-olearius.php'
+summary: На нижней стороне волнистой шляпки толстые складки ветвятся и спускаются по ножке. Грибница живёт в союзе с корнями деревьев.
 gallery:
   - image: /assets/img/mushrooms/gallery/lisichka-2.jpg
     alt: 'Нижняя сторона лисички: сбегающие складки гименофора'
@@ -55,30 +56,18 @@ gallery:
     source_url: 'https://commons.wikimedia.org/wiki/File:Cantharellus_cibarius_1.jpg'
 ---
 
-## Описание
+## Что видно под шляпкой
 
-Лисичка обыкновенная — гриб с характерной воронковидной шляпкой яично-жёлтого
-или бледно-оранжевого цвета. Нижняя сторона шляпки несёт не пластинки, а
-вильчато-разветвлённые складки-псевдопластинки, спускающиеся на ножку.
-Мякоть плотная, белая по краям и желтоватая в центре, с приятным
-фруктовым запахом и слегка острым вкусом.
+Проследите за одной складкой от ножки к волнистому краю шляпки. Ближе к краю она часто раздваивается, а между соседними складками видны перемычки. Гребни тупые, словно вылепленные из самой мякоти. У свежих лисичек иногда чувствуется тонкий абрикосовый запах.
 
-## Среда обитания
+## Где искать взглядом
 
-Лисичка образует микоризу с хвойными и лиственными деревьями — елью,
-сосной, берёзой, дубом. Чаще встречается в зрелых лесах с подстилкой из
-мха и хвои, на кислых и слабокислых почвах. Плодоносит волнами в течение
-всего лета и до середины осени, особенно активно после тёплых дождей.
+Грибница образует [микоризу](/stati/mikoriza/) с корнями деревьев. Плодовые тела появляются на почве под дубами и буками, а также в хвойных лесах. Время появления зависит от местных дождей и температуры.
 
-## Съедобность
+## Похожие оранжевые грибы
 
-Считается хорошим съедобным грибом. Используется в жареном, варёном,
-тушёном, маринованном виде. Благодаря содержанию хитинманнозы лисичка
-мало поражается личинками насекомых, что отмечается и в популярной, и в
-научной литературе.
+У [ложной лисички](/griby/lozhnaya-lisichka/) тоже есть развилки, но их образуют тонкие пластинки. Ядовитый [омфалот маслиновый](/griby/omfalot-maslinovyj/) растёт пучками на древесине, которая иногда скрыта в почве. Сравнивайте форму складок, место роста и всё плодовое тело вместе.
 
-## Похожие виды
+## На кухне
 
-Среди потенциально опасных двойников — несъедобные и ядовитые виды
-(например, ложная лисичка *Hygrophoropsis aurantiaca*). Точное определение
-вида требует опыта и проверки нескольких признаков одновременно.
+Лисички ценят за аромат и плотную мякоть. Если жарите свежие лисички, понаблюдайте за сковородой. Вокруг грибов собирается сок. Когда лишняя влага испарится, шляпки начнут подрумяниваться.

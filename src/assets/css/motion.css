@@ -206,7 +206,7 @@
   transition: opacity 250ms ease-out, transform 250ms var(--ease-out), border-color 180ms;
 }
 .to-top.is-visible { opacity: 1; transform: none; pointer-events: auto; }
-.to-top:hover { border-color: var(--color-leaf); color: var(--color-leaf); }
+.to-top:hover { border-color: var(--color-leaf); color: var(--color-link); }
 .to-top:focus-visible { outline: 2px solid var(--color-glow); outline-offset: 3px; }
 
 /* =========================================================================

@@ -32,10 +32,6 @@ summary: >-
   "coral tree" that causes severe GI poisoning. The direct counterpart to the
   edible Ramaria flava: branch colour alone is not the argument — tips decide.
 ---
-image: /assets/img/mushrooms/ramaria-formosa.jpg
-image_author: Agnes Monkelbaan
-image_license: CC BY-SA 4.0
-image_source_url: >-
 
 ## Description
 

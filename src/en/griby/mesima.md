@@ -20,7 +20,7 @@ tags:
   - polysaccharides
   - immunity
 habitat: 'Mulberry and hardwood trunks in East Asia; cultivated.'
-season: 'Perennial conk'
+season: Perennial brackets can be seen year-round.
 image_alt: 'Phellinus linteus — dark hoof-shaped conk on a trunk'
 sources:
   - title: 'Wikipedia: Phellinus linteus'

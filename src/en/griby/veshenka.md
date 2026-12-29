@@ -2,6 +2,7 @@
 layout: layouts/mushroom.njk
 lang: en
 title: 'Oyster mushroom'
+aliases: [oyster mushrooms]
 latin_name: Pleurotus ostreatus
 status: edible
 ecology: wood

@@ -42,10 +42,6 @@ summary: >-
   like a torte. They catch a spark like charcoal and hold a smouldering ember —
   humanity's ancient fire-starter.
 ---
-image: /assets/img/mushrooms/daldiniya-kontsentricheskaya.jpg
-image_author: J Milburn
-image_license: CC BY-SA 3.0
-image_source_url: 'https://commons.wikimedia.org/wiki/File:Collection%20of%20cramp%20balls.JPG'
 
 ## Description
 

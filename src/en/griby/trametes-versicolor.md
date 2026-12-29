@@ -19,13 +19,13 @@ tags:
   - immunity
   - polysaccharides
 habitat: 'Dead hardwood — thin zoned shelving everywhere.'
-season: 'Year-round; perennial shelves'
+season: All year. The annual brackets often persist through winter.
 image_alt: 'Turkey tail (Trametes versicolor) — thin multicolored zoned shelves'
 sources:
   - title: 'Wikipedia: Trametes versicolor'
     url: 'https://en.wikipedia.org/wiki/Trametes_versicolor'
-  - title: 'PubMed: Trametes versicolor and PSK/PSP'
-    url: 'https://pubmed.ncbi.nlm.nih.gov'
+  - title: 'Tramesan, a novel polysaccharide from Trametes versicolor'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/28829786/'
   - title: 'First Nature: Trametes versicolor'
     url: 'https://www.first-nature.com/fungi/trametes-versicolor.php'
   - title: 'MushroomExpert.Com (M. Kuo): Trametes versicolor'

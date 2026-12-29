@@ -43,7 +43,7 @@ summary: >-
   gill-plates instead of tubes — a polypore pretending to be a gilled
   mushroom. A birch specialist.
 image: /assets/img/mushrooms/lenzites-berezovyj.jpg
-image_author: неизвестен
+image_author: Algirdas
 image_license: Public domain
 image_source_url: 'https://commons.wikimedia.org/wiki/File:Lenzites%20betulina.jpg'
 ---

@@ -1,0 +1,32 @@
+{
+  "pod-shlyapkoy": [
+    { "slug": "lisichka", "gallery": 0, "answer": "folds",
+      "ru": "У лисички широкие рёбра раздваиваются и плавно переходят на ножку.",
+      "en": "The chanterelle’s blunt ridges fork and run down the stem." },
+    { "slug": "kozlyak", "answer": "pores",
+      "ru": "У козляка хорошо видны угловатые отверстия. Каждое ведёт в трубочку.",
+      "en": "Each angular opening under the bovine bolete leads into a tube." },
+    { "slug": "shampinon", "gallery": 0, "answer": "gills",
+      "ru": "У шампиньона видны тонкие тёмные лезвия с отчётливым краем.",
+      "en": "The button mushroom has thin, dark blades with distinct edges." },
+    { "slug": "ezhovik-ryzheyuschij", "answer": "teeth",
+      "ru": "У ежовика рыжеющего каждый вырост заканчивается отдельным остриём.",
+      "en": "Each projection on the terracotta hedgehog tapers to its own point." }
+  ],
+  "zhizn-upavshego-dereva": [
+    { "slug": "trametes-versicolor",
+      "ru": "Траметес разноцветный вызывает белую гниль. На шляпках видны разноцветные полосы.",
+      "en": "Turkey tail causes white rot. Look for bands of colour across the brackets." },
+    { "slug": "trutovik-sernozhyoltyj",
+      "ru": "Серно-жёлтый трутовик вызывает бурую гниль. Яркие ярусы вырастают снаружи ствола.",
+      "en": "Chicken of the woods causes brown rot. Its bright shelves grow on the outside of the trunk." }
+  ],
+  "svetyashchiesya-griby": [
+    { "slug": "omfalot-maslinovyj",
+      "ru": "Омфалот маслиновый при дневном свете. В темноте могут светиться пластинки.",
+      "en": "Olive jack-o’-lantern in daylight. Its gills can glow in the dark." },
+    { "slug": "openyosenniy",
+      "ru": "У осеннего опёнка светится грибница внутри древесины. Шляпки остаются тёмными.",
+      "en": "Honey fungus can glow inside the wood. The caps themselves stay dark." }
+  ]
+}

@@ -33,10 +33,6 @@ summary: >-
   a white ground, an almond-aniseed smell and a cogwheel ring. The gold standard
   for judging every yellow-staining, strong-smelling Agaricus.
 ---
-image: /assets/img/mushrooms/shampinon-avgustovyj.jpg
-image_author: George Chernilevsky
-image_license: Public domain
-image_source_url: 'https://commons.wikimedia.org/wiki/File:Agaricus%20augustus%202011%20G1.jpg'
 
 ## Description
 

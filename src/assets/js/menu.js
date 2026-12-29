@@ -41,6 +41,9 @@
       }
     }
 
+    window.matchMedia("(min-width: 1080px)").addEventListener("change", event => {
+      if (event.matches && !menu.hidden) setOpen(false);
+    });
     toggle.addEventListener("click", () => {
       setOpen(toggle.getAttribute("aria-expanded") !== "true");
     });
@@ -115,7 +118,31 @@
     onScroll();
   }
 
+  function initLanguageSwitch() {
+    const link = document.querySelector(".lang-switch");
+    if (!link) return;
+    const page = location.pathname.replace(/^\/en\//, "/");
+    const target = new URL(link.href);
+    if (target.pathname.replace(/^\/en\//, "/") !== page) return;
+    function sync() {
+      const source = new URL(location.href);
+      target.search = "";
+      target.hash = "";
+      const keys = page === "/poisk/" ? ["q"] : page === "/sezon/" ? ["status"] :
+        page === "/griby/" ? ["status", "ecology"] : [];
+      for (const key of keys) {
+        if (source.searchParams.has(key)) target.searchParams.set(key, source.searchParams.get(key));
+      }
+      if (page === "/sezon/" || source.hash === "#compare") target.hash = source.hash;
+      link.href = target.href;
+    }
+    sync();
+    // Filters use replaceState, which doesn't fire a navigation event.
+    for (const event of ["focus", "pointerdown", "click", "contextmenu"]) link.addEventListener(event, sync);
+  }
+
   function init() {
+    initLanguageSwitch();
     initMobileMenu();
     initHeaderSearch();
     initStickyHeader();

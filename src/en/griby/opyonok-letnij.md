@@ -2,6 +2,7 @@
 layout: layouts/mushroom.njk
 lang: en
 title: 'Summer honey fungus (two-toned pholiota)'
+aliases: [sheathed woodtuft, summer honey fungus]
 latin_name: Kuehneromyces mutabilis
 status: edible
 ecology: wood
@@ -9,7 +10,7 @@ date: 2025-10-05T00:00:00.000Z
 verification_date: 2025-10-05T00:00:00.000Z
 verified: true
 image: /assets/img/mushrooms/opyonok-letnij.jpg
-image_author: unknown
+image_author: Walter J. Pilsak
 image_license: CC BY-SA 3.0
 image_source_url: 'https://commons.wikimedia.org/wiki/File:Stockschwaemmchen.jpg'
 months:

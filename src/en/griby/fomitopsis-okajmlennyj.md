@@ -42,10 +42,6 @@ summary: >-
   "red belt" at the growing edge. Adds a ring every year — and lives for
   decades.
 ---
-image: /assets/img/mushrooms/fomitopsis-okajmlennyj.jpg
-image_author: >-
-image_license: CC BY-SA 3.0
-image_source_url: 'https://commons.wikimedia.org/wiki/File:Fomitopsis%20pinicola%20109142.jpg'
 
 ## Description
 

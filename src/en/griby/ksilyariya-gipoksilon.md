@@ -38,10 +38,6 @@ summary: >-
   tip is the conidial phase; the mature fruit body goes all black, like a
   snuffed candle.
 ---
-image: /assets/img/mushrooms/ksilyariya-gipoksilon.jpg
-image_author: Amadej Trnkoczy
-image_license: CC BY-SA 3.0
-image_source_url: 'https://commons.wikimedia.org/wiki/File:Xylaria%20hypoxylon1.jpg'
 
 ## Description
 

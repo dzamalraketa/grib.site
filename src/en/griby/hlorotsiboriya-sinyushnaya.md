@@ -36,10 +36,6 @@ summary: >-
   is not the cups but the timber itself, which the fungus stains an unreal
   blue-green.
 ---
-image: /assets/img/mushrooms/hlorotsiboriya-sinyushnaya.jpg
-image_author: Dan Molter (shroomydan)
-image_license: CC BY-SA 3.0
-image_source_url: 'https://commons.wikimedia.org/wiki/File:Chlorociboria%20aeruginascens%204.jpg'
 
 ## Description
 

@@ -17,6 +17,16 @@
     var resetBtn = document.getElementById("filter-reset");
     var state = { status: "all", ecology: "all", feature: "all" };
 
+    var search = document.getElementById("species-name");
+    var options = document.getElementById("catalog-options");
+    var query = "";
+    function normalize(text) {
+      return text.toLowerCase().replace(/ё/g, "е").replace(/\s+/g, " ").trim();
+    }
+    var names = new Map(cards.map(function (card) {
+      return [card, normalize(card.querySelector(".card__title").textContent + " " + card.querySelector(".card__latin").textContent + " " + (card.dataset.aliases || ""))];
+    }));
+
     var attr = { status: "data-status", ecology: "data-ecology", feature: "data-features" };
 
     function cardValues(card, key) {
@@ -25,6 +35,7 @@
     }
 
     function matches(card, skipKey) {
+      if (query && !names.get(card).includes(query)) return false;
       return Object.keys(state).every(function (key) {
         if (key === skipKey || state[key] === "all") return true;
         return cardValues(card, key).indexOf(state[key]) !== -1;
@@ -69,7 +80,7 @@
         });
       });
       updateCounts();
-      var active = Object.keys(state).some(function (k) { return state[k] !== "all"; });
+      var active = !!query || Object.keys(state).some(function (k) { return state[k] !== "all"; });
       if (resetBtn) resetBtn.hidden = !active;
       if (statusEl) statusEl.textContent = visible
         ? (EN ? "Showing: " : "Показано: ") + visible + " " + plural(visible)
@@ -77,6 +88,7 @@
       if (pushUrl && window.history && history.replaceState) {
         var p = new URLSearchParams();
         Object.keys(state).forEach(function (k) { if (state[k] !== "all") p.set(k, state[k]); });
+        if (query) p.set("q", search.value.trim());
         var q = p.toString();
         history.replaceState(null, "", location.pathname + (q ? "?" + q : "") + location.hash);
       }
@@ -90,6 +102,17 @@
       })) state[k] = v;
     });
 
+    if (search) {
+      search.parentElement.hidden = false;
+      search.value = params.get("q") || "";
+      query = normalize(search.value);
+      search.addEventListener("input", function () {
+        query = normalize(search.value);
+        apply(true);
+      });
+    }
+    if (options && Object.values(state).some(function (value) { return value !== "all"; })) options.open = true;
+
     groups.forEach(function (g) {
       var key = g.getAttribute("data-filter-group");
       g.addEventListener("click", function (e) {
@@ -100,6 +123,8 @@
       });
     });
     if (resetBtn) resetBtn.addEventListener("click", function () {
+      query = "";
+      if (search) search.value = "";
       state = { status: "all", ecology: "all", feature: "all" };
       apply(true);
     });

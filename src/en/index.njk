@@ -1,5 +1,8 @@
 ---
 wide: true
+stylesheets:
+  - /assets/css/home.css
+  - /assets/css/field.css
 layout: layouts/base.njk
 lang: en
 title: "Mushroom encyclopedia"
@@ -24,78 +27,7 @@ permalink: "/en/"
 }
 </script>
 
-<section class="hero">
-  <div class="hero__aurora" aria-hidden="true">
-    <span class="hero__blob hero__blob--a"></span>
-    <span class="hero__blob hero__blob--b"></span>
-    <span class="hero__blob hero__blob--c"></span>
-  </div>
-  <div class="hero__gills" aria-hidden="true">
-    <svg viewBox="-300 -300 600 600" width="600" height="600">
-      <g stroke="var(--color-leaf)" stroke-width="0.6" stroke-linecap="round" opacity="0.5">
-        {% for i in range(0, 36) %}
-          {% set angle = (loop.index0 / 36) * 360 %}
-          <line x1="0" y1="0" x2="280" y2="0" transform="rotate({{ angle }})"/>
-        {% endfor %}
-      </g>
-      <g fill="var(--color-leaf)" opacity="0.25">
-        <circle cx="180" cy="-110" r="2"/>
-        <circle cx="-220" cy="60" r="2"/>
-        <circle cx="120" cy="220" r="1.5"/>
-        <circle cx="-160" cy="-180" r="1.5"/>
-        <circle cx="240" cy="160" r="1.5"/>
-        <circle cx="-80" cy="240" r="1.5"/>
-      </g>
-    </svg>
-  </div>
-
-  <p class="hero__eyebrow">Mushrooms and evidence-based science</p>
-  <h1 class="hero__title">Mushroom World</h1>
-  <p class="hero__lead">
-    What is actually known about mushrooms: which species are edible and
-    which are dangerous, what human clinical trials have shown, and what
-    to know before buying supplements.
-  </p>
-  <p class="hero__note">
-    Every entry is built on peer-reviewed work and links to the primary
-    source. No miracle promises — only what the data supports.
-  </p>
-  <div class="hero__actions">
-    <a class="btn btn--primary" href="{{ '/en/griby/' | url }}">Mushroom catalog</a>
-    <a class="btn" href="{{ '/en/stati/' | url }}">Articles and reviews</a>
-  </div>
-</section>
-
-<div class="stats" aria-label="Site in numbers">
-  <a class="stat" href="{{ '/en/griby/' | url }}"><span class="stat__num" data-counter="{{ collections.gribyEn.length }}">{{ collections.gribyEn.length }}</span><span class="stat__label">species in the catalog</span></a>
-  <a class="stat" href="{{ '/en/issledovaniya/' | url }}"><span class="stat__num" data-counter="{{ collections.issledovaniyaEn.length }}">{{ collections.issledovaniyaEn.length }}</span><span class="stat__label">research entries</span></a>
-  <a class="stat" href="{{ '/en/stati/' | url }}"><span class="stat__num" data-counter="{{ collections.statiEn.length }}">{{ collections.statiEn.length }}</span><span class="stat__label">articles and reviews</span></a>
-  <a class="stat" href="{{ '/en/temy/' | url }}"><span class="stat__num" data-counter="{{ collections.temyEn.length }}">{{ collections.temyEn.length }}</span><span class="stat__label">topic sections</span></a>
-</div>
-
-<section aria-labelledby="species" style="margin-top: var(--space-6);">
-  <h2 id="species" style="font-size: 1.6rem; margin-bottom: var(--space-3);">From the catalog</h2>
-  <div class="species-strip">
-    {% set shown = 0 %}
-    {% for g in collections.gribyEn %}
-      {% if g.data.image and shown < 14 %}
-        {% set shown = shown + 1 %}
-        <a class="species-chip" href="{{ g.url | url }}">
-          {% set thumb = g.data.image | webpThumb %}
-          <picture>
-            {% if thumb %}<source srcset="{{ thumb | url }}" type="image/webp">{% endif %}
-            <img src="{{ g.data.image | url }}" alt="{{ g.data.title }}" loading="lazy" decoding="async">
-          </picture>
-          <span class="species-chip__body">
-            <span class="species-chip__name">{{ g.data.title }}</span>
-            <span class="species-chip__latin">{{ g.data.latin_name }}</span>
-          </span>
-        </a>
-      {% endif %}
-    {% endfor %}
-  </div>
-  <p style="margin-top: var(--space-2);"><a href="{{ '/en/griby/' | url }}">Full catalog →</a></p>
-</section>
+{% include "partials/home-intro.njk" %}
 
 <section aria-labelledby="topics" style="margin-top: var(--space-6);">
   <h2 id="topics" style="font-size: 1.6rem; margin-bottom: var(--space-3);">Topics</h2>
@@ -110,14 +42,16 @@ permalink: "/en/"
 </section>
 
 <section aria-labelledby="latest" style="margin-top: var(--space-6);">
-  <h2 id="latest" style="font-size: 1.6rem; margin-bottom: var(--space-3);">Latest materials</h2>
+  <h2 id="latest" style="font-size: 1.6rem; margin-bottom: var(--space-3);">More from the journal</h2>
 
   {% if collections.statiEn.length == 0 %}
     <p class="empty">No published materials yet.</p>
   {% else %}
     <div class="card-grid">
+      {% set otherCount = 0 %}
       {% for item in collections.statiEn %}
-        {% if loop.index <= 6 %}
+        {% if not fieldNotes[item.fileSlug] and otherCount < 6 %}
+          {% set otherCount = otherCount + 1 %}
           {% set cardTag = "" %}
           {% if item.data.tags %}
             {% for t in item.data.tags %}

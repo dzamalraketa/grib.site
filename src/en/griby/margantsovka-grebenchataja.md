@@ -34,10 +34,6 @@ summary: >-
   reddish-brown scales and smelling of rubber. Toxic; the risk lies in its
   abundance beside edible "little brown mushrooms".
 ---
-image: /assets/img/mushrooms/margantsovka-grebenchataja.jpg
-image_author: >-
-image_license: CC BY-SA 3.0
-image_source_url: >-
 
 ## Description
 

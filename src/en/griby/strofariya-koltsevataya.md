@@ -35,10 +35,6 @@ summary: >-
   print. An edible "garden giant" that people find on their own plots — and
   the first candidate for "grow it yourself".
 ---
-image: /assets/img/mushrooms/strofariya-koltsevataya.jpg
-image_author: >-
-image_license: CC BY-SA 3.0
-image_source_url: >-
 
 ## Description
 

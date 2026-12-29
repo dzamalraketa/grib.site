@@ -25,8 +25,8 @@ verification_date: 2025-02-12T00:00:00.000Z
 sources:
   - title: 'Wikipedia: Inonotus obliquus'
     url: 'https://en.wikipedia.org/wiki/Inonotus_obliquus'
-  - title: 'PubMed: Inonotus obliquus phytochemistry and bioactivity'
-    url: 'https://pubmed.ncbi.nlm.nih.gov'
+  - title: 'Review on Chaga Medicinal Mushroom, Inonotus obliquus'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/25746615/'
   - title: 'MushroomExpert.Com (M. Kuo): Inonotus obliquus'
     url: 'https://www.mushroomexpert.com/inonotus_obliquus.html'
 summary: >-

@@ -1,12 +1,13 @@
 ---
 layout: layouts/mushroom.njk
 lang: en
-title: 'Enoki (velvet shank)'
+title: Velvet shank (winter mushroom)
+aliases: [enoki, velvet foot, winter honey fungus]
 latin_name: Flammulina velutipes
 status: edible
 ecology: wood
 date: 2025-10-04T00:00:00.000Z
-verification_date: 2025-10-04T00:00:00.000Z
+verification_date: 2026-12-30
 verified: true
 image: /assets/img/mushrooms/enoki.jpg
 image_author: Eric Steinert
@@ -26,32 +27,34 @@ tags:
   - edible
   - cultivated
 habitat: 'Stumps and weak trunks of broadleaf trees; fruits in cold weather.'
-season: 'Late autumn–winter, to early spring'
-image_alt: 'Enoki (Flammulina velutipes) — brown-capped cluster on a winter trunk'
+season: Late autumn to early spring, including winter thaws.
+image_alt: A cluster of velvet shanks on wood
 sources:
-  - title: 'Wikipedia: Flammulina velutipes'
-    url: 'https://en.wikipedia.org/wiki/Flammulina_velutipes'
-  - title: 'PubMed: Flammulina velutipes study'
-    url: 'https://pubmed.ncbi.nlm.nih.gov/?term=flammulina+velutipes+clinical'
-  - title: 'First Nature: Flammulina velutipes'
+  - title: 'Missouri Department of Conservation · Velvet Foot'
+    url: 'https://mdc.mo.gov/discover-nature/field-guide/velvet-foot'
+  - title: 'First Nature · Flammulina velutipes'
     url: 'https://www.first-nature.com/fungi/flammulina-velutipes.php'
-  - title: 'MushroomExpert.Com (M. Kuo): Flammulina velutipes'
-    url: 'https://www.mushroomexpert.com/flammulina_velutipes.html'
-summary: 'The winter mushroom: velvet brown stem, small cap, fruiting in frost. The wild form is brown-stemmed; the long white cultivated shape is grown in the dark.'
+  - title: 'Lee et al. · Taxonomic reassessment of commercial edible mushrooms in Korea (PDF)'
+    url: 'https://biosci.snu.ac.kr/limsfep/en/publications?mode=down&paperidx=2576#page=8'
+  - title: 'Flammulina filiformis in East Asian cultivation'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/33064719/'
+  - title: 'CDC · Listeria outbreak linked to enoki mushrooms'
+    url: 'https://www.cdc.gov/listeria/outbreaks/enoki-11-22/'
+summary: An amber cap above a dark velvet stem. Find out how this winter mushroom is related to cultivated enoki.
 ---
 
-## Identification
+## A mushroom in winter
 
-Winter wood-cluster mushroom: small brown-orange caps, dark velvety stems, white gills. The cultivated white needle-shape is grown in darkness — a different look, same species.
+Look at a patch of broadleaf woodland during a thaw. On an old stump, several caps may overlap like roof tiles. In damp weather they look varnished. Under the caps the gills are pale. The lower part of a mature stem is much darker, with fine hairs like velvet.
 
-## Edibility
+## What the fungus feeds on
 
-Edible cooked; the cultivated form is a staple. Wild velvet shank is a late-season prize.
+Most of the organism is inside the wood. Threads of mycelium spread through branches, trunks and roots, breaking down the wood. The amber clusters outside are the fruiting bodies. Compare them with the broad fans of an [oyster mushroom](/en/griby/veshenka/) that can appear in the same season.
 
-## Safety note
+## Is it the same as enoki?
 
-Cultivated enoki has caused documented listeriosis outbreaks (US, 2020s) — the risk is in ready-to-eat handling, not the species; cook before eating.
+The word **enoki** is a trade name. Much of the enoki grown in East Asia belongs to *Flammulina filiformis*. Older publications often called it *F. velutipes*. Cultivation also affects stem length and colour. The look of a supermarket bunch alone cannot establish its species. Cook commercial enoki thoroughly.
 
-## In practice
+## The deadly lookalike
 
-- Brown velvet stem + winter + wood = velvet shank.
+The [funeral bell](/en/griby/galerina-okaymlennaya/) grows on wood too and contains amatoxins. It has a rusty brown spore print and a ring that can disappear. Velvet shank produces white spores. Neither the season nor the absence of a ring is enough to identify a find for food.

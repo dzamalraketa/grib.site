@@ -1,6 +1,7 @@
 ---
 layout: layouts/mushroom.njk
 title: Вёшенка обыкновенная (устричная)
+aliases: [вёшенки, устричные грибы]
 latin_name: Pleurotus ostreatus
 slug: veshenka
 status: edible

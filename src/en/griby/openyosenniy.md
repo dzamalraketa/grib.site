@@ -2,6 +2,7 @@
 layout: layouts/mushroom.njk
 lang: en
 title: 'Autumn honey fungus'
+aliases: [honey mushrooms]
 latin_name: Armillaria mellea
 status: conditional
 ecology: wood
@@ -27,8 +28,8 @@ image_alt: 'Autumn honey fungus (Armillaria mellea) — clustered brown-ringed c
 sources:
   - title: 'Wikipedia: Armillaria mellea'
     url: 'https://en.wikipedia.org/wiki/Armillaria_mellea'
-  - title: 'Forest Pathology: Armillaria species'
-    url: 'https://www.fs.usda.gov'
+  - title: 'USDA Forest Service · Root Diseases in Coniferous Forests (PDF)'
+    url: 'https://www.fs.usda.gov/rm/pubs/rmrs_gtr141.pdf#page=16'
   - title: 'First Nature: Armillaria mellea'
     url: 'https://www.first-nature.com/fungi/armillaria-mellea.php'
   - title: 'MushroomExpert.Com (M. Kuo): Armillaria mellea'

@@ -5,13 +5,13 @@ latin_name: Ganoderma lucidum
 slug: reishi
 status: medicinal
 ecology: wood
-year_round: true
+months: [6, 7, 8, 9, 10, 11]
 tags:
   - лечебные
   - древесные
   - иммунитет
 habitat: 'Мёртвая и ослабленная древесина лиственных пород, особенно дуба и бука.'
-season: 'Лето — осень, многолетний вид'
+season: Лето и осень. Однолетние плодовые тела могут сохраняться на древесине несколько месяцев.
 image: /assets/img/mushrooms/reishi.jpg
 image_alt: Трутовик лакированный (Ganoderma lucidum) — блестящая лакированная ножка и шляпка с белым краем
 image_author: gailhampshire
@@ -41,8 +41,8 @@ gallery:
 sources:
   - title: 'Wikipedia: Ganoderma lucidum'
     url: 'https://en.wikipedia.org/wiki/Ganoderma_lucidum'
-  - title: 'PubMed: Immunomodulatory effects of Ganoderma lucidum'
-    url: 'https://pubmed.ncbi.nlm.nih.gov'
+  - title: 'Immunomodulating Effect of Ganoderma (Lingzhi) and Possible Mechanism'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/31777013/'
   - title: 'First Nature: Ganoderma lucidum'
     url: 'https://www.first-nature.com/fungi/ganoderma-lucidum.php'
   - title: 'MSKCC About Herbs: Reishi Mushroom'

@@ -34,10 +34,6 @@ summary: >-
   spectacular, unforgettable; absent from Russia but mandatory in the catalogue
   as proof that "all milk caps" need not be white.
 ---
-image: /assets/img/mushrooms/mlechnik-indigo.jpg
-image_author: Dan Molter
-image_license: CC BY-SA 3.0
-image_source_url: 'https://commons.wikimedia.org/wiki/File:Lactarius%20indigo%2048568%20edit.jpg'
 
 ## Description
 
